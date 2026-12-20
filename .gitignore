@@ -1,0 +1,7 @@
+# never commit firmware or dumps
+*.bin
+*.BIN
+out/
+stock/
+restore/
+__pycache__/
