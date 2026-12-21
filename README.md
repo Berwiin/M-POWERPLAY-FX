@@ -65,7 +65,15 @@ Both *IPL* and *main program* must say `IDENTICAL`. If not, do not flash anythin
 python3 tools/dumptools.py restore DumpNor2SD.bin restore/powerplay.bin
 ```
 
-## Build
+## Easiest way: patch in your browser
+
+Open **https://berwiin.github.io/M-powerplay-FX/**, drop your own stock `powerplay.bin` and download the
+modified one. The page also checks your `DumpNor2SD.bin` backup (step 0) and can build a restore file.
+Everything runs locally in the browser, nothing is uploaded. The modified firmware itself is not stored in
+this repository because the original firmware belongs to ImmersionRC.
+
+## Build with Python
+
 
 ```
 pip install -r requirements.txt
