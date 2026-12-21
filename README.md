@@ -109,7 +109,8 @@ which menu items appear, what each effect looks like (photos welcome).
 [`engine/`](engine/) contains 18 live effects (THERMAL ECHO, PRISM ECHO, RF, BLOOM, VHS, GLITCH and more)
 and camcorder overlays (blinking REC, timecode, date stamp, battery, audio meter, vignette, tape rewind,
 frame guides, icons, blue CAMERA SET menu), each with its own switch and level 0 to 10.
-It runs on a computer for previews; hooking it into the PowerPlay firmware is the next big step.
+It runs on a computer for previews; hooking it into the PowerPlay firmware is the next big step
+(candidate hook points: [docs/HOOKS.md](docs/HOOKS.md)).
 
 ![effects](docs/img/effects.jpg)
 

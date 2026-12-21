@@ -9,3 +9,4 @@ fxdemo
 fxbench
 *.nv12
 *.mp4
+fx_arm.o
