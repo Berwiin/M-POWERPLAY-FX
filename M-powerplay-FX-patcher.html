@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M-powerplay-FX patcher</title>
+<style>
+  :root { --bg:#0b0f1a; --panel:#12193a; --blue:#1f3fbf; --line:#2a3570; --text:#e8ecff; --dim:#9aa3c7; --ok:#4ade80; --bad:#f87171; --warn:#fbbf24; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 28px; margin: 8px 0 4px; letter-spacing: .04em; }
+  h1 .rec { display:inline-block; width:14px; height:14px; border-radius:50%; background:#e11d48; margin-right:10px; vertical-align:middle; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .sub { color: var(--dim); margin: 0 0 20px; }
+  .warn { border: 2px solid var(--warn); background: #2a2108; padding: 14px 16px; border-radius: 8px; margin-bottom: 24px; }
+  .warn b { color: var(--warn); }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin: 18px 0; }
+  section h2 { margin: 0 0 10px; font-size: 18px; background: var(--blue); margin: -18px -18px 14px; padding: 10px 18px; border-radius: 10px 10px 0 0; }
+  .drop { border: 2px dashed var(--line); border-radius: 8px; padding: 18px; text-align: center; color: var(--dim); cursor: pointer; }
+  .drop.over { border-color: var(--text); color: var(--text); }
+  input[type=file] { display: none; }
+  button, .btn { background: var(--text); color: var(--bg); border: 0; border-radius: 6px; padding: 10px 14px; font: inherit; font-weight: 700; cursor: pointer; margin: 6px 6px 0 0; }
+  button:disabled { opacity: .4; cursor: default; }
+  .out { margin-top: 10px; white-space: pre-wrap; }
+  .ok { color: var(--ok); } .bad { color: var(--bad); }
+  label.opt { display: block; margin: 6px 0; }
+  ol { padding-left: 20px; } li { margin: 4px 0; }
+  a { color: #93c5fd; }
+  code { background: #0b1230; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<main>
+  <h1><span class="rec"></span>M-powerplay-FX</h1>
+  <p class="sub">Unofficial camera menu and effects for the white ImmersionRC PowerPlay, firmware v2.0032.01.</p>
+
+  <div class="warn">
+    <b>TESTING ONLY. NOT TRIED ON A REAL DEVICE YET.</b> Flashing modified firmware can brick your PowerPlay. Your own risk, no warranty. Not affiliated with ImmersionRC.<br>
+    <b>POUZE PRO TESTOVÁNÍ. ZATÍM NEVYZKOUŠENO NA SKUTEČNÉM ZAŘÍZENÍ.</b> Může PowerPlay nevratně poškodit. Na vlastní riziko.<br><br>
+    Everything runs in your browser. No file is uploaded anywhere.
+  </div>
+
+  <section>
+    <h2>STEP 0 &nbsp; BACK UP AND CHECK YOUR DEVICE</h2>
+    <ol>
+      <li>FAT32 SD card, <b>no</b> <code>powerplay.bin</code> on it.</li>
+      <li>Create an empty file named exactly <code>DumpNor2SD.bin</code> in the root of the card.</li>
+      <li>Power on. The PowerPlay copies its whole flash (about 8 MB) into that file and stops. Wait a minute, power off.</li>
+      <li>Copy the file to your computer, keep two copies, then <b>delete it from the card</b>.</li>
+      <li>Drop it here:</li>
+    </ol>
+    <div class="drop" id="dumpDrop">Drop <code>DumpNor2SD.bin</code> or click</div>
+    <input type="file" id="dumpFile">
+    <div class="out" id="dumpOut"></div>
+    <button id="restoreBtn" disabled>Download restore file (puts back your exact current firmware)</button>
+  </section>
+
+  <section>
+    <h2>STEP 1 &nbsp; MAKE THE MODIFIED FIRMWARE</h2>
+    <p>You need the stock <code>powerplay.bin</code> v2.0032.01 for the white PowerPlay (from ImmersionRC). The page checks it byte for byte and refuses anything else.</p>
+    <div class="drop" id="stockDrop">Drop stock <code>powerplay.bin</code> or click</div>
+    <input type="file" id="stockFile">
+    <div class="out" id="stockOut"></div>
+    <label class="opt"><input type="radio" name="v" value="main" checked> <b>main</b>: camera settings on the Dvr page, Effect menu with 14 entries</label>
+    <label class="opt"><input type="radio" name="v" value="scan"> <b>scan</b>: same, Effect lists the other 10 effects of the chip (for testers)</label>
+    <button id="patchBtn" disabled>Download modified powerplay.bin</button>
+  </section>
+
+  <section>
+    <h2>STEP 2 &nbsp; FLASH</h2>
+    <ol>
+      <li>Only after step 0 says <span class="ok">COMPATIBLE</span>.</li>
+      <li>Fully charged PowerPlay, FAT32 card, only <code>powerplay.bin</code> in the root.</li>
+      <li>Power on, let the update finish. Do not switch off or remove the card.</li>
+      <li>Menu settings reset to defaults. Do not put a file named <code>mcu.bin</code> on the card.</li>
+      <li>To go back, flash the stock <code>powerplay.bin</code> or your restore file the same way.</li>
+    </ol>
+    <p>Tried it? Please report on <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">GitHub issues</a>. Source and details: <a href="https://github.com/Berwiin/M-powerplay-FX">github.com/Berwiin/M-powerplay-FX</a></p>
+  </section>
+</main>
+<script>
+/* M-powerplay-FX browser patcher. Works offline, nothing is uploaded.
+ * EXPERIMENTAL, untested on hardware. */
+(function (root) {
+  'use strict';
+  const DATA = {"main":{"patch":[[16,"c93ff79137962a2e802701eb2931c740"],[393392,"0d0051e30f00008a08208fe20110d2e7080000ea00000000000211030f101213160104050814000000000000000000000000000000000000"],[431012,"0000e0e31eff2fe10000000068fd3620f8f9362064f93620bcf73620c8430620ec4306201044062034440620584406207c440620a0440620c4440620e84406200c4506203a00000094372a204100000000000000a4310620000000000100000000000000000000003b00000094372a204400000000000000a4310620000000000100000000000000000000003c00000094372a204300000000000000a4310620000000000100000000000000000000003d00000094372a204500000000000000a4310620000000000100000000000000000000003e00000094372a203b00000000000000a4310620000000000100000000000000000000003f00000094372a20f801000000000000a4310620000000000100000000000000000000004000000094372a20f901000000000000a4310620000000000100000000000000000000004100000094372a20fa01000000000000a4310620000000000100000000000000000000004200000094372a20fb01000000000000a4310620000000000100000000000000000000004300000094372a20fc01000000000000a43106200000000001000000000000000000000014cf362014d9362064d73620e0f7362004fb362040f9362024fa362070f8362088f936203ce6362048eb362074e236207ce33620d4df3620000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"],[3614496,"0e000000304506"],[3623940,"0e000000904306"]],"sha256":"800d61660ed41ae6624e5815a8fa644d03286df0ffabdf320678f4b8e4e3e486"},"scan":{"patch":[[16,"89d9cb2e21a8b497823753bbf928c7c8"],[393392,"0a0051e30f00008a08208fe20110d2e7080000ea00000000000607090a0b0c0d0e1517000000000000000000000000000000000000000000"],[431012,"0000e0e31eff2fe10000000068fd3620f8f9362064f93620bcf73620c8430620ec4306201044062034440620584406207c440620a04406200000000000000000000000003a00000094372a20fb01000000000000a4310620000000000100000000000000000000003b00000094372a20fc01000000000000a4310620000000000100000000000000000000003c00000094372a20f601000000000000a4310620000000000100000000000000000000003d00000094372a20f701000000000000a4310620000000000100000000000000000000003e00000094372a202f00000000000000a4310620000000000100000000000000000000003f00000094372a200900000000000000a4310620000000000100000000000000000000004000000094372a200a00000000000000a43106200000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000014cf362014d9362064d73620e0f7362004fb362040f9362024fa362070f8362088f936203ce6362048eb362074e236207ce33620d4df3620000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"],[3614496,"0e000000304506"],[3622884,"fa01"],[3623308,"f901"],[3623456,"f801"],[3623940,"0b000000904306"]],"sha256":"b6cb5da8ba013858f9830ad9aab55c70c09b7cd2e5326ab15514da9f3f0479e2"},"regions":[{"name":"IPL / bootloader","flash":[0,53216],"sha256":"41543ef77a8782961e1292f5fcaeda292b2393c799f16b67fed382e8dd460600"},{"name":"main program","flash":[53216,4491824],"sha256":"d8386ed9356a53f9967935c7934810942e0c992ea939b2087bde866012643636"}],"stock_sha256":"efea521a9413a7db880700b5e6173b7d390c046be023580fdceeccae04475c54","stock_size":8133462};
+
+  function hexToBytes(h) {
+    const b = new Uint8Array(h.length / 2);
+    for (let i = 0; i < b.length; i++) b[i] = parseInt(h.substr(i * 2, 2), 16);
+    return b;
+  }
+  function toHex(buf) {
+    return Array.from(new Uint8Array(buf), x => x.toString(16).padStart(2, '0')).join('');
+  }
+  /* SHA-256: browser crypto when available (https), else plain JS
+     (Safari can hide crypto.subtle on a page opened from disk) */
+  function sha256js(bytes) {
+    const K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
+      0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
+      0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
+      0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
+      0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
+      0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
+      0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
+      0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+    const H = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    const n = bytes.length, total = ((n + 9 + 63) >> 6) << 6, m = new Uint8Array(total);
+    m.set(bytes); m[n] = 0x80;
+    const bits = n * 8, dv = new DataView(m.buffer);
+    dv.setUint32(total - 8, Math.floor(bits / 4294967296)); dv.setUint32(total - 4, bits >>> 0);
+    const w = new Uint32Array(64);
+    const r = (x, k) => (x >>> k) | (x << (32 - k));
+    for (let o = 0; o < total; o += 64) {
+      for (let i = 0; i < 16; i++) w[i] = dv.getUint32(o + i * 4);
+      for (let i = 16; i < 64; i++) {
+        const s0 = r(w[i-15], 7) ^ r(w[i-15], 18) ^ (w[i-15] >>> 3), s1 = r(w[i-2], 17) ^ r(w[i-2], 19) ^ (w[i-2] >>> 10);
+        w[i] = (w[i-16] + s0 + w[i-7] + s1) >>> 0;
+      }
+      let [a, b, c, d, e, f, g, h] = H;
+      for (let i = 0; i < 64; i++) {
+        const t1 = (h + (r(e, 6) ^ r(e, 11) ^ r(e, 25)) + ((e & f) ^ (~e & g)) + K[i] + w[i]) >>> 0;
+        const t2 = ((r(a, 2) ^ r(a, 13) ^ r(a, 22)) + ((a & b) ^ (a & c) ^ (b & c))) >>> 0;
+        h = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+      }
+      H[0] = (H[0] + a) >>> 0; H[1] = (H[1] + b) >>> 0; H[2] = (H[2] + c) >>> 0; H[3] = (H[3] + d) >>> 0;
+      H[4] = (H[4] + e) >>> 0; H[5] = (H[5] + f) >>> 0; H[6] = (H[6] + g) >>> 0; H[7] = (H[7] + h) >>> 0;
+    }
+    return H.map(x => x.toString(16).padStart(8, '0')).join('');
+  }
+  async function sha256(bytes) {
+    try {
+      if (root.crypto && root.crypto.subtle) return toHex(await root.crypto.subtle.digest('SHA-256', bytes));
+    } catch (e) { /* fall through */ }
+    return sha256js(bytes);
+  }
+
+  /* MD5 (RFC 1321), needed only to build a restore file from a flash dump */
+  function md5(bytes) {
+    const K = new Uint32Array(64), S = [7, 12, 17, 22, 5, 9, 14, 20, 4, 11, 16, 23, 6, 10, 15, 21];
+    for (let i = 0; i < 64; i++) K[i] = Math.floor(Math.abs(Math.sin(i + 1)) * 4294967296) >>> 0;
+    const n = bytes.length, total = ((n + 8) >>> 6) + 1, words = new Uint32Array(total * 16);
+    for (let i = 0; i < n; i++) words[i >> 2] |= bytes[i] << ((i % 4) * 8);
+    words[n >> 2] |= 0x80 << ((n % 4) * 8);
+    words[total * 16 - 2] = (n * 8) >>> 0;
+    words[total * 16 - 1] = Math.floor(n / 0x20000000);
+    let a0 = 0x67452301, b0 = 0xefcdab89, c0 = 0x98badcfe, d0 = 0x10325476;
+    for (let o = 0; o < words.length; o += 16) {
+      let a = a0, b = b0, c = c0, d = d0;
+      for (let i = 0; i < 64; i++) {
+        let f, g;
+        if (i < 16) { f = (b & c) | (~b & d); g = i; }
+        else if (i < 32) { f = (d & b) | (~d & c); g = (5 * i + 1) % 16; }
+        else if (i < 48) { f = b ^ c ^ d; g = (3 * i + 5) % 16; }
+        else { f = c ^ (b | ~d); g = (7 * i) % 16; }
+        const t = d; d = c; c = b;
+        const x = (a + f + K[i] + words[o + g]) >>> 0, s = S[(i >> 4) * 4 + (i % 4)];
+        b = (b + ((x << s) | (x >>> (32 - s)))) >>> 0; a = t;
+      }
+      a0 = (a0 + a) >>> 0; b0 = (b0 + b) >>> 0; c0 = (c0 + c) >>> 0; d0 = (d0 + d) >>> 0;
+    }
+    const out = new Uint8Array(16), v = [a0, b0, c0, d0];
+    for (let i = 0; i < 16; i++) out[i] = (v[i >> 2] >>> ((i % 4) * 8)) & 255;
+    return out;
+  }
+
+  /* stock file -> patched file, or throws with a message */
+  async function patch(stock, variant) {
+    if (stock.length !== DATA.stock_size || await sha256(stock) !== DATA.stock_sha256)
+      throw new Error('This is not the stock powerplay.bin v2.0032.01 (white ImmersionRC PowerPlay). Nothing was changed.');
+    const v = DATA[variant];
+    const out = new Uint8Array(stock);
+    for (const [off, hex] of v.patch) out.set(hexToBytes(hex), off);
+    if (await sha256(out) !== v.sha256) throw new Error('Internal check failed, output discarded.');
+    return out;
+  }
+
+  /* DumpNor2SD.bin -> list of {name, ok} */
+  async function checkDump(dump) {
+    const res = [];
+    for (const r of DATA.regions) {
+      const part = dump.subarray(r.flash[0], r.flash[1]);
+      res.push({ name: r.name, ok: part.length === r.flash[1] - r.flash[0] && await sha256(part) === r.sha256 });
+    }
+    return res;
+  }
+
+  /* DumpNor2SD.bin -> update file that restores this exact flash */
+  function restoreFromDump(dump) {
+    const SALT = new TextEncoder().encode('VDRAC999');
+    const out = new Uint8Array(0x20 + dump.length);
+    out.set([0x41, 0x49, 0x54, 0x53, 1, 0, 0, 0], 0);
+    out.set(dump, 0x20);
+    const m = new Uint8Array(SALT.length + dump.length);
+    m.set(SALT, 0); m.set(dump, SALT.length);
+    out.set(md5(m), 0x10);
+    return out;
+  }
+
+  root.PPFX = { patch, checkDump, restoreFromDump, md5, sha256, sha256js, DATA };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+  const $ = id => document.getElementById(id);
+  let dump = null, stock = null;
+  function wire(dropId, fileId, onFile) {
+    const drop = $(dropId), input = $(fileId);
+    drop.onclick = () => input.click();
+    input.onchange = () => input.files[0] && onFile(input.files[0]);
+    drop.ondragover = e => { e.preventDefault(); drop.classList.add('over'); };
+    drop.ondragleave = () => drop.classList.remove('over');
+    drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over'); e.dataTransfer.files[0] && onFile(e.dataTransfer.files[0]); };
+  }
+  function save(bytes, name) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([bytes], { type: 'application/octet-stream' }));
+    a.download = name; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
+  wire('dumpDrop', 'dumpFile', async f => {
+    $('dumpOut').textContent = 'Checking ' + f.name + ' ...';
+    dump = new Uint8Array(await f.arrayBuffer());
+    const res = await PPFX.checkDump(dump);
+    const all = res.every(r => r.ok);
+    $('dumpOut').innerHTML = res.map(r => `${r.name}: <span class="${r.ok ? 'ok' : 'bad'}">${r.ok ? 'IDENTICAL' : 'DIFFERENT'}</span>`).join('\n') +
+      `\n\nRESULT: <span class="${all ? 'ok' : 'bad'}">${all ? 'COMPATIBLE, your PowerPlay runs exactly the firmware this patch is made for.' : 'NOT COMPATIBLE. Do not flash anything from this project.'}</span>`;
+    $('restoreBtn').disabled = false;
+  });
+  $('restoreBtn').onclick = () => { if (dump) save(PPFX.restoreFromDump(dump), 'powerplay.bin'); };
+  wire('stockDrop', 'stockFile', async f => {
+    stock = new Uint8Array(await f.arrayBuffer());
+    try {
+      await PPFX.patch(stock, 'main');
+      $('stockOut').innerHTML = '<span class="ok">Stock firmware v2.0032.01 recognised.</span>';
+      $('patchBtn').disabled = false;
+    } catch (e) { $('stockOut').innerHTML = `<span class="bad">${e.message}</span>`; $('patchBtn').disabled = true; }
+  });
+  $('patchBtn').onclick = async () => {
+    const v = document.querySelector('input[name=v]:checked').value;
+    try { save(await PPFX.patch(stock, v), 'powerplay.bin'); $('stockOut').innerHTML = `<span class="ok">Downloaded modified powerplay.bin (${v}).</span>`; }
+    catch (e) { $('stockOut').innerHTML = `<span class="bad">${e.message}</span>`; }
+  };
+</script>
+</body>
+</html>

@@ -65,12 +65,19 @@ Both *IPL* and *main program* must say `IDENTICAL`. If not, do not flash anythin
 python3 tools/dumptools.py restore DumpNor2SD.bin restore/powerplay.bin
 ```
 
-## Easiest way: patch in your browser
+## Easiest way: patch it yourself, no install
 
-Open **https://berwiin.github.io/M-powerplay-FX/**, drop your own stock `powerplay.bin` and download the
-modified one. The page also checks your `DumpNor2SD.bin` backup (step 0) and can build a restore file.
-Everything runs locally in the browser, nothing is uploaded. The modified firmware itself is not stored in
-this repository because the original firmware belongs to ImmersionRC.
+You bring your own stock `powerplay.bin`, the patcher turns it into the modified one.
+Everything runs locally, nothing is uploaded. The modified firmware itself is not stored in this
+repository because the original firmware belongs to ImmersionRC.
+
+| System | How |
+|---|---|
+| **Windows, macOS** (offline) | Download [`M-powerplay-FX-patcher.html`](M-powerplay-FX-patcher.html) (on GitHub: *Download raw file*), double click it, it opens in your browser |
+| **Any system** (online) | Open **https://berwiin.github.io/M-powerplay-FX/** |
+| **iPhone, iPad, Android** | Open the online page in Safari or Chrome, pick `powerplay.bin` from Files, the result lands in Downloads. Copy it to the SD card with a USB-C card reader |
+
+The patcher also checks your `DumpNor2SD.bin` backup (step 0) and can build a restore file from it.
 
 ## Build with Python
 
