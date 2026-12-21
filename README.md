@@ -104,12 +104,14 @@ Details and the safety audit: [docs/FINDINGS.md](docs/FINDINGS.md).
 If you try it, please open an issue with the **Test report** template: device, does it boot,
 which menu items appear, what each effect looks like (photos welcome).
 
-## Roadmap (ideas, not started)
+## FX engine (desktop preview, not in the firmware yet)
 
-* Display overlay: blinking REC, timecode, battery, icons, frame guides, vignette
-* Date stamp in recordings (SDK stamp feature)
-* Own per frame effects: VHS noise and rewind, thermal, RF interference, false color, zebra
-* Every feature as its own menu item with on/off and level 0 to 10
+[`engine/`](engine/) contains 18 live effects (THERMAL ECHO, PRISM ECHO, RF, BLOOM, VHS, GLITCH and more)
+and camcorder overlays (blinking REC, timecode, date stamp, battery, audio meter, vignette, tape rewind,
+frame guides, icons, blue CAMERA SET menu), each with its own switch and level 0 to 10.
+It runs on a computer for previews; hooking it into the PowerPlay firmware is the next big step.
+
+![effects](docs/img/effects.jpg)
 
 ## License
 

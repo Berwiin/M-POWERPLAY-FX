@@ -5,3 +5,7 @@ out/
 stock/
 restore/
 __pycache__/
+fxdemo
+fxbench
+*.nv12
+*.mp4
