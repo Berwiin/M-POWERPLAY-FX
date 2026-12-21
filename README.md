@@ -9,6 +9,8 @@
 > **POUZE PRO TESTOVÁNÍ. NIC Z TOHO ZATÍM NEBYLO VYZKOUŠENO NA SKUTEČNÉM ZAŘÍZENÍ.**
 > Nahrání upraveného firmwaru může PowerPlay nevratně poškodit. Na vlastní riziko.
 
+> **Step by step manual (backup, install, going back):** [English](docs/MANUAL.md) · [Česky](docs/NAVOD.md)
+
 Unofficial patch tools for the **white ImmersionRC PowerPlay SD DVR**, firmware **v2.0032.01**.
 They unlock camera features that already exist inside the stock firmware but are hidden on PowerPlay.
 
