@@ -1,130 +1,123 @@
-# M-powerplay-FX (experimental)
+<div align="center">
+
+# M-powerplay-FX
+
+**Live effects, film looks, frames and titles for the white ImmersionRC PowerPlay.**
+On the screen and in the recording, switched with the wheel.
+
+<img src="docs/img/demo.gif" width="600" alt="Effects changing one after another">
+
+### [Open the step by step guide](https://berwiin.github.io/M-powerplay-FX/) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-powerplay-FX/releases) &nbsp;|&nbsp; [Česky](docs/NAVOD.md) &nbsp;|&nbsp; [Manual](docs/MANUAL.md)
+
+</div>
+
+> [!NOTE]
+> **It works.** Version 0.5 was flashed to a real white PowerPlay on 22 December 2026 and the live effects run on it.
+> **Version 0.6** (everything new below) is fresh: it passes all tests in the CPU emulator, but nobody has confirmed it on a device yet.
+> If you want to play safe, take [v0.5](https://github.com/Berwiin/M-powerplay-FX/releases/tag/v0.5).
 
 > [!WARNING]
-> **TESTING ONLY.** Flashing modified firmware can **brick** your PowerPlay. Use at your own risk.
-> No warranty of any kind. Not affiliated with or endorsed by ImmersionRC.
->
-> **Status 22 Dec 2026:** version 0.4 (menus only) was flashed to one real white PowerPlay. It starts,
-> shows the picture and records. **Version 0.5 with the live effects has only run in a CPU emulator, not on a device yet.**
->
-> **POUZE PRO TESTOVÁNÍ.** Verze 0.4 (jen menu) už na jednom skutečném bílém PowerPlayi běžela.
-> **Verze 0.5 s živými efekty zatím běžela jen v emulátoru procesoru.** Na vlastní riziko.
+> Modified firmware can damage the device. You use it at your own risk, without any warranty. Make the backup from step 2 of the guide, it takes three minutes.
+> Not affiliated with ImmersionRC.
 
-> **Step by step manual (backup, install, going back):** [English](docs/MANUAL.md) · [Česky](docs/NAVOD.md)
+## 29 effects, up to three at once
 
-Unofficial patch tools for the **white ImmersionRC PowerPlay SD DVR**, firmware **v2.0032.01**:
-live video effects on the screen and in the recording, switched with the wheel.
+![All effects](docs/img/effects.jpg)
 
-**No firmware is included.** The tools patch your own copy of the stock `powerplay.bin`
-and refuse to run on anything else (SHA256 check).
+Choose *Effect*, *Effect 2* and *Effect 3* and they are put on top of each other. Every effect has its own styles, four strengths and it can change by itself (*Auto FX*) after some seconds or with every clip.
 
-**Where to get the original firmware:** https://orqafpv.freshdesk.com/support/solutions
-(section *Software & Firmware*, [PowerPlay](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)).
-This is only a link, the files belong to their owners.
+<table><tr><td width="50%">
 
-## What version 0.5 does
+**Mosaic, 12 shapes**
 
-![effects](docs/img/device_fx.jpg)
+![Mosaic](docs/img/mosaic.jpg)
 
-* **23 live effects**: Crush, Thermal, Thermal Echo, Prism Echo, RF, Bloom, Solar, Tube, Flip, Acid, VHS, Night,
-  Glitch, Neon, Ghost, Grain, Pop, Kaleido, Sepia, B&W, Negative, Mosaic, Old Film.
-* **Wheel in the live picture**: down = next effect, up = previous effect, hold up or down = stronger or weaker.
-  The name shows on the screen for a moment (not in the recording). Can be switched off in the menu.
-* New entries on the menu page **Dvr**, every one on its own:
+</td><td>
 
-| Entry | Values |
+**Kaleido, 12 mirrors**
+
+![Kaleido](docs/img/kaleido.jpg)
+
+</td></tr></table>
+
+**Infrared, film stocks and dithering**
+
+![Looks](docs/img/looks.jpg)
+
+## Frames
+
+![Frames](docs/img/frames.jpg)
+
+Film gates shake, flicker and burn. Cameras and the TV are pictures rendered for this project, the live picture sits inside their screen.
+
+<p align="center"><img src="docs/img/burning.gif" width="32%" alt="Burning film"> <img src="docs/img/title.gif" width="32%" alt="Title"> <img src="docs/img/glitch.gif" width="32%" alt="Glitch"></p>
+
+## Your own titles
+
+![Titles](docs/img/titles.jpg)
+
+Write 30 lines in the web guide, in any language and with a font of your choice. In the menu you pick the line, one of 12 styles and the place.
+
+## Menu in seven languages, in your colours
+
+![Menu](docs/img/menu.png)
+
+English, Čeština, Español, Deutsch, Français, Polski, 中文. 18 colours for the menu and for the selected row. Icons in a corner of your choice show what is switched on.
+
+## And the useful things
+
+| | |
 |---|---|
-| Effect | Off and the 23 effects |
-| FX Strength | Normal, Max, Soft, Light |
-| Look | Normal, Vivid, Pale, Warm, Cold, Retro 80, Retro 90, Teal, Pink, Forest, Faded, Noir |
-| Contrast | Normal, Soft, Strong, Max, Darker, Brighter |
-| Vignette | Off, 1 to 5 |
-| Overlay | REC, REC + Time, PLAY, Rewind, Fast Forward, Viewfinder, 16:9 Bars, Cinema Bars, Thirds, Cross, Info |
-| Wheel | Effects, Off |
-| Movie Quality, Sound Record, MIC Sensitivity, Movie Clip Time, Video Time Lapse | hidden entries of the stock firmware |
+| **Bitrate** | 4, 8, 16, 24, 30 Mbps or stock |
+| **Frame rate** | 60P / 50P or 30P / 25P |
+| **Microphone** | +18 to −18 dB, mute, automatic |
+| **Picture** | 12 looks, contrast, vignette, zoom up to 4×, histogram |
+| **Overlays** | REC, timecode, PLAY, rewind, viewfinder, cinema bars, thirds, info |
+| **Wheel** | in the live picture: turn = effect, hold = strength |
+| **FX Reset** | everything off with one press |
 
-* Two bugs of the stock menu are fixed: long lists did not scroll (main page and submenus).
-* **After switching off and on, all effects are off.** This is on purpose while the project is being tested:
-  an effect that misbehaves can never survive a restart.
+After switching off, all effects are off again. That is on purpose: an effect that misbehaves can never survive a restart. Language, colours, icons, bitrate, frame rate, microphone, strength and wheel are remembered.
 
-The *Info* overlay shows picture size and milliseconds per frame for recording and screen. Please include it in test reports.
+## How to get it
 
-![looks, contrast, vignette](docs/img/device_look.jpg)
-![overlays](docs/img/device_ovl.jpg)
+1. Open the **[guide](https://berwiin.github.io/M-powerplay-FX/)** and go step by step: backup, check, your titles, firmware, flashing. It speaks the same seven languages.
+2. No internet at the workbench? Download [`M-powerplay-FX-patcher.html`](M-powerplay-FX-patcher.html) and open it with a double click. Same guide, works offline on Windows and macOS.
 
-The effect names and the idea of a wheel and a strength knob follow camcorder style firmware such as INVIZ REPLAY.
-All code and artwork here is our own.
+You need the original `powerplay.bin` **2.0032.01** from the [maker's download page](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). It is not part of this project. The guide adds the effects to your copy inside the browser, nothing is uploaded.
 
-## Supported hardware
-
-| Model | Supported |
+| Model | |
 |---|---|
-| White ImmersionRC PowerPlay, firmware v2.0032.01 (update file `powerplay.bin`) | Yes, experimental |
-| Black PowerPlay SE / Gen2 HDMI (update file `SigmastarUpgradeSD.bin`) | **No.** Different chip |
+| White ImmersionRC PowerPlay, firmware 2.0032.01 | supported |
+| Black PowerPlay SE, Gen2 HDMI (`SigmastarUpgradeSD.bin`) | **no**, different chip |
 
-## Step 0: back up and verify first (read only)
+**Way back:** flash the original `powerplay.bin` in the same manner, or the file the guide makes from your backup.
 
-The stock firmware can dump the whole SPI flash to the SD card by itself.
+## Tried it?
 
-1. FAT32 card, **no** `powerplay.bin` on it.
-2. Create an empty file named exactly `DumpNor2SD.bin` in the card root.
-3. Power on. After a while the screen says the dump is OK and then stays like that (a green letter D). The power button
-   does not work in this state: **pull the battery** to switch off.
-4. The file must have exactly 8,388,608 bytes. Keep 2 copies on your computer. **Delete it from the card**, otherwise the device dumps and stops on every start.
-5. Drop the file into the patcher (below), it must say *COMPATIBLE*. Or with Python:
+Please [tell us](https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md), even one line helps. Useful numbers: *Overlay, Info*.
+
+<details>
+<summary><b>For developers</b></summary>
 
 ```
-python3 tools/dumptools.py check DumpNor2SD.bin stock/powerplay.bin
-python3 tools/dumptools.py restore DumpNor2SD.bin restore/powerplay.bin
+python3 build.py stock/powerplay.bin              # writes out/powerplay.bin, only from the exact original (SHA256)
+make -C engine/device && make -C engine/device host   # rebuild the engine, needs arm-none-eabi-gcc
+python3 tools/emutest.py out/powerplay.bin        # runs the patched firmware code on an emulated Cortex-A7
 ```
 
-## Easiest way: patch it yourself, no install
-
-| System | How |
+| Where | What |
 |---|---|
-| **Windows, macOS** (offline) | Download [`M-powerplay-FX-patcher.html`](M-powerplay-FX-patcher.html) (on GitHub: *Download raw file*), double click it, it opens in your browser |
-| **Any system** (online) | Open **https://berwiin.github.io/M-powerplay-FX/** |
-| **iPhone, iPad, Android** | Open the online page in Safari or Chrome, pick `powerplay.bin` from Files, the result lands in Downloads. Copy it to the SD card with a USB-C card reader |
+| `engine/device/fx.c`, `deco.c`, `ui.c` | effects, frames and titles, menu |
+| `engine/device/hook.c`, `stubs.S` | loader and hooks in the firmware |
+| `assets/` | sources of frames (Blender scripts), icons, texts, demo clip |
+| `docs/` | web guide, manual, [how it is hooked in](docs/HOOKS.md), [findings](docs/FINDINGS.md) |
 
-Everything runs locally, nothing is uploaded.
+**What is changed in the file:** a small resident part over the vendor's self test functions (only reachable from a serial console), 11 branches into it, the lists of two menu pages, value ranges of 8 unused settings, and the engine with its data in an area of the flash that is empty (`0x460000` to `0x560000`). The engine is copied to RAM one second after the picture appears and checked by CRC. If anything is wrong it is not used and the camera works like the original. The boot code and the SD update are not touched.
 
-## Build with Python
+**Tested before every release:** over 2000 combinations of effects, frames, titles and picture sizes with memory checks, 200 settings byte for byte on the emulated CPU, every menu entry in the real menu code, damaged flash data, full memory.
 
-```
-pip install -r requirements.txt
-python3 build.py stock/powerplay.bin        # writes out/powerplay.bin
-```
+</details>
 
-The effect engine is already compiled in `engine/device/fxdev.json`. To change it you need `arm-none-eabi-gcc`:
-`make -C engine/device`, then build again. See [engine/README.md](engine/README.md).
+## Thanks and licence
 
-## Flash (only after step 0)
-
-1. Fully charged device, FAT32 card, only `powerplay.bin` in the root.
-2. Power on. The screen shows *Write ARM Firmware* with a progress bar. Do not switch off or remove the card.
-3. Menu settings reset to defaults after an update.
-4. To go back, flash the stock `powerplay.bin` (or your restore file) the same way.
-5. Do **not** put a file named `mcu.bin` on the card.
-
-## What is changed (and nothing else)
-
-| File offset | Change |
-|---|---|
-| `0x10` | MD5 header, recomputed |
-| `0x5F514`, `0x5F65C` | scaler task: finished frames (recording, screen) pass through the engine first |
-| `0x645EC`, `0x77B68` | text lookup accepts our own texts; wheel in the live picture |
-| `0x693A4` to `0x69A73` | MCU update routine (runs only if `SD:\mcu.bin` exists) returns at once, its space holds tables |
-| `0x7D33C`, `0x7D92C` | menu scrolling fixes |
-| `0x1EBEE0` to `0x1F1393` | engine and menus, over the vendor's OS self test functions (only reachable from a serial console) |
-| `0x1F2C40` | the console command that starts those self tests does nothing |
-| `0x3711C8`, `0x372720` | value range of the FX Strength setting; *Dvr* page list |
-
-The boot code, the SD update and the flash layout are not touched. Details: [docs/FINDINGS.md](docs/FINDINGS.md).
-
-## Help wanted: test reports
-
-If you try it, please open an issue with the **Test report** template.
-
-## License
-
-Scripts and engine: MIT, see [LICENSE](LICENSE). The PowerPlay firmware belongs to its owners and is not part of this repository.
+Scripts, engine and artwork: MIT, see [LICENSE](LICENSE). Menu font: Noto Sans and Noto Sans SC, page font: Saira, both SIL Open Font License. The idea of a wheel and a strength knob comes from camcorder style firmware such as INVIZ REPLAY, all code and pictures here are our own. The PowerPlay firmware belongs to its owners and is not part of this repository.

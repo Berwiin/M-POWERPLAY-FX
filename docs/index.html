@@ -3,123 +3,188 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>M-powerplay-FX patcher</title>
+<title>M-powerplay-FX</title>
+<meta name="description" content="Live effects, titles and frames for the white ImmersionRC PowerPlay. Step by step in the browser.">
 <style>
-  :root { --bg:#0b0f1a; --panel:#12193a; --blue:#1f3fbf; --line:#2a3570; --text:#e8ecff; --dim:#9aa3c7; --ok:#4ade80; --bad:#f87171; --warn:#fbbf24; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
-  h1 { font-size: 28px; margin: 8px 0 4px; letter-spacing: .04em; }
-  h1 .rec { display:inline-block; width:14px; height:14px; border-radius:50%; background:#e11d48; margin-right:10px; vertical-align:middle; animation: blink 1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity: 0; } }
-  .sub { color: var(--dim); margin: 0 0 20px; }
-  .warn { border: 2px solid var(--warn); background: #2a2108; padding: 14px 16px; border-radius: 8px; margin-bottom: 24px; }
-  .warn b { color: var(--warn); }
-  section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin: 18px 0; }
-  section h2 { margin: 0 0 10px; font-size: 18px; background: var(--blue); margin: -18px -18px 14px; padding: 10px 18px; border-radius: 10px 10px 0 0; }
-  .drop { border: 2px dashed var(--line); border-radius: 8px; padding: 18px; text-align: center; color: var(--dim); cursor: pointer; }
-  .drop.over { border-color: var(--text); color: var(--text); }
-  input[type=file] { display: none; }
-  button, .btn { background: var(--text); color: var(--bg); border: 0; border-radius: 6px; padding: 10px 14px; font: inherit; font-weight: 700; cursor: pointer; margin: 6px 6px 0 0; }
-  button:disabled { opacity: .4; cursor: default; }
-  .out { margin-top: 10px; white-space: pre-wrap; }
-  .ok { color: var(--ok); } .bad { color: var(--bad); }
-  label.opt { display: block; margin: 6px 0; }
-  ol { padding-left: 20px; } li { margin: 4px 0; }
-  a { color: #93c5fd; }
-  code { background: #0b1230; padding: 1px 5px; border-radius: 4px; }
+@font-face { font-family: Saira; src: url(web/saira.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Saira; src: url(web/saira-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20C0, U+2C60-2C7F; }
+:root { --shell:#e6e9ee; --shell2:#f6f7f9; --ink:#131a33; --soft:#56607c; --line:#c3c9d6; --blue1:#12306f; --blue2:#3c6fd4; --yel:#eadb2c; --red:#cf1f2b; --ok:#176b38; --scr:#15171c; }
+* { box-sizing: border-box; }
+html { background: var(--shell); }
+body { margin: 0; color: var(--ink); font: 400 18px/1.5 Saira, "Avenir Next", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+a { color: #1d4fb4; }
+.page { max-width: 1240px; margin: 0 auto; padding: 28px 28px 60px; }
+header { display: flex; gap: 24px; align-items: flex-start; justify-content: space-between; margin-bottom: 34px; }
+h1 { font-size: 40px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; margin: 0 0 8px; max-width: 18ch; text-wrap: balance; }
+header p { margin: 0; color: var(--soft); max-width: 56ch; }
+select { background: var(--shell2); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; }
+.grid { display: grid; grid-template-columns: 236px minmax(0, 1fr) 372px; gap: 40px; align-items: start; }
+/* steps look like the menu of the camera */
+nav ol { list-style: none; margin: 0; padding: 0; border: 1px solid #0b1d47; }
+nav button { width: 100%; display: flex; gap: 10px; align-items: center; justify-content: space-between; text-align: left; border: 0; border-bottom: 1px solid #0b1d47; padding: 10px 12px; min-height: 46px; line-height: 1.2; font-weight: 600; color: #fff; background: linear-gradient(var(--blue1) 0 46%, #1a4190 46%, var(--blue2)); cursor: pointer; }
+nav li:last-child button { border-bottom: 0; }
+nav button:disabled { color: #9fb4e2; cursor: default; background: linear-gradient(#16265050, #16265050), linear-gradient(var(--blue1), #234c9f); }
+nav li[aria-current] button { background: var(--yel); color: #111; }
+nav small { font-size: 14px; font-weight: 500; opacity: .85; white-space: nowrap; }
+nav svg { width: 16px; height: 16px; flex: none; }
+h2 { font-size: 30px; line-height: 1.15; font-weight: 700; margin: 0 0 10px; text-wrap: balance; }
+main p { margin: 0 0 18px; max-width: 58ch; }
+.act { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; align-items: center; }
+.btn { border: 0; border-radius: 4px; padding: 12px 22px; font-weight: 700; cursor: pointer; background: var(--ink); color: #fff; text-decoration: none; display: inline-block; }
+.btn:hover { background: #24305c; } .btn:disabled { background: #a7aec0; cursor: default; }
+.btn.go { background: var(--yel); color: #111; box-shadow: inset 0 0 0 1px #b8ab12; } .btn.go:hover { background: #f5e84a; } .btn.go:disabled { background: #dcdcb8; color: #77775a; box-shadow: none; }
+.btn.plain { background: none; color: var(--soft); padding: 12px 6px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+.tick { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.tick li { border-bottom: 1px solid var(--line); }
+.tick label { display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding: 13px 2px; cursor: pointer; align-items: start; }
+.tick input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--blue1); }
+.tick input:checked + span { color: var(--soft); }
+.tick .btn { margin: 8px 0 0; padding: 7px 14px; font-weight: 600; }
+.plainlist { padding-left: 20px; margin: 0; } .plainlist li { margin: 6px 0; max-width: 58ch; }
+.drop { width: 100%; border: 2px dashed #8b95ae; background: var(--shell2); border-radius: 4px; padding: 34px 20px; text-align: center; cursor: pointer; color: var(--soft); }
+.drop.over, .drop:hover { border-color: var(--blue1); color: var(--ink); }
+.msg { margin-top: 16px; padding: 12px 16px; border-left: 5px solid var(--line); background: var(--shell2); max-width: 62ch; }
+.msg.ok { border-color: var(--ok); } .msg.bad { border-color: var(--red); } .msg:empty { display: none; }
+.save { margin-top: 18px; } .save span { display: block; margin-top: 8px; color: var(--soft); font-size: 16px; }
+.tools { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-bottom: 14px; }
+.lines { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+.lines label { display: grid; grid-template-columns: 26px 1fr; align-items: center; font-size: 16px; color: var(--soft); }
+.lines input { width: 100%; background: var(--shell2); border: 1px solid var(--line); border-radius: 3px; padding: 6px 9px; color: var(--ink); min-width: 0; }
+/* the camera itself */
+aside { position: sticky; top: 24px; }
+.cam { background: linear-gradient(160deg, #fff, #eceef2 55%, #d9dde5); border-radius: 26px 26px 34px 34px; padding: 26px 24px 30px; box-shadow: 0 1px 0 #fff inset, 0 18px 40px -22px #1c274f88, 0 0 0 1px #cfd4de; position: relative; }
+.lip { background: #c9ced8; border-radius: 8px; padding: 9px; box-shadow: inset 0 2px 5px #0003; }
+.screen { position: relative; aspect-ratio: 4/3; background: var(--scr); overflow: hidden; border-radius: 2px; color: #fff; font-weight: 600; font-size: 15px; }
+.screen img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.scr-c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 16px; font-size: 17px; }
+.scr-c i { font-style: normal; color: #37e05b; font-size: 44px; line-height: 1; font-weight: 700; }
+.bar { width: 72%; height: 14px; border: 1px solid #fff; } .bar b { display: block; height: 100%; background: var(--yel); width: 0; }
+.menu { position: absolute; left: 8%; top: 12%; width: 84%; display: grid; grid-template-columns: 1fr 1fr; }
+@media (max-width: 720px) { .screen { font-size: 11px; } .menu div { height: 21px !important; line-height: 21px !important; } }
+.menu div { height: 28px; line-height: 28px; text-align: center; white-space: nowrap; overflow: hidden; } .menu .k { background: linear-gradient(#12306f, #3c6fd4); border-bottom: 1px solid #0b1d47; } .menu .s { background: var(--yel); color: #111; } .menu .v { background: #202227e0; border-bottom: 1px solid #000; }
+.ttl { position: absolute; left: 0; right: 0; bottom: 8%; text-align: center; font-size: 27px; line-height: 1.1; text-shadow: 2px 2px 0 #000a; padding: 0 12px; }
+.name { position: absolute; left: 0; right: 0; bottom: 5%; text-align: center; font-weight: 700; text-shadow: 1px 1px 2px #000, 0 0 6px #000; font-size: 18px; }
+.knob { display: flex; align-items: center; justify-content: space-between; margin-top: 20px; gap: 14px; }
+.wheel { width: 92px; height: 34px; border: 0; border-radius: 8px; cursor: pointer; background: repeating-linear-gradient(90deg, #aab1bf 0 3px, #f5f6f8 3px 7px), #ccc; background-position-x: var(--r, 0); box-shadow: inset 12px 0 12px -8px #0006, inset -12px 0 12px -8px #0006; transition: background-position-x .18s; }
+.led { width: 12px; height: 12px; border-radius: 50%; background: #7d2228; } .led.on { background: #ff2b38; box-shadow: 0 0 10px #ff2b38; }
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; display: grid; gap: 6px; } footer p { margin: 0; max-width: 90ch; }
+@media (max-width: 1080px) { .grid { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; } aside { grid-column: 2; grid-row: 1; position: static; max-width: 340px; } nav { grid-row: 1 / span 2; } }
+@media (max-width: 720px) {
+  .page { padding: 18px 16px 48px; } header { flex-direction: column-reverse; gap: 14px; margin-bottom: 22px; } h1 { font-size: 31px; } h2 { font-size: 26px; }
+  .grid { display: flex; flex-direction: column; align-items: stretch; gap: 22px; } nav { order: 1; } aside { order: 2; width: 270px; max-width: 100%; margin: 0 auto; } main { order: 3; }
+  nav ol { display: grid; grid-template-columns: repeat(8, 1fr); } nav button { min-height: 40px; padding: 4px; justify-content: center; border-right: 1px solid #0b1d47; border-bottom: 0; } nav button span, nav small { display: none; } nav button::before { content: attr(data-n); } nav button svg { display: none; }
+  .cam { padding: 14px 14px 16px; border-radius: 18px; } .lines { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>
 <body>
-<main>
-  <h1><span class="rec"></span>M-powerplay-FX</h1>
-  <p class="sub">Unofficial camera menu and effects for the white ImmersionRC PowerPlay, firmware v2.0032.01.</p>
-
-  <div class="warn">
-    <b>TESTING ONLY.</b> Version 0.5 with live effects has not run on a real device yet (0.4 with menus only has). Flashing modified firmware can brick your PowerPlay. Your own risk, no warranty. Not affiliated with ImmersionRC.<br>
-    <b>POUZE PRO TESTOVÁNÍ.</b> Verze 0.5 s živými efekty ještě na skutečném zařízení neběžela (0.4 jen s menu ano). Může PowerPlay nevratně poškodit. Na vlastní riziko.<br><br>
-    Everything runs in your browser. No file is uploaded anywhere.<br><br>
-    <b>Read the step by step manual first:</b> <a href="https://github.com/Berwiin/M-powerplay-FX/blob/main/docs/MANUAL.md">English</a> · <a href="https://github.com/Berwiin/M-powerplay-FX/blob/main/docs/NAVOD.md">Česky</a>
+<div class="page">
+  <header><div><h1 id="head"></h1><p id="lead"></p></div><select id="lang" aria-label="Language"></select></header>
+  <div class="grid">
+    <nav><ol id="steps"></ol></nav>
+    <main id="main" tabindex="-1"></main>
+    <aside><div class="cam"><div class="lip"><div class="screen" id="screen"></div></div><div class="knob"><span class="led" id="led"></span><button class="wheel" id="wheel" aria-label="Wheel"></button></div></div></aside>
   </div>
-
-  <section>
-    <h2>STEP 0 &nbsp; BACK UP AND CHECK YOUR DEVICE</h2>
-    <ol>
-      <li>FAT32 SD card, <b>no</b> <code>powerplay.bin</code> on it.</li>
-      <li>Create an empty file named exactly <code>DumpNor2SD.bin</code> in the root of the card.</li>
-      <li>Power on. After a while the screen says the dump is OK and stays like that (green D). The button does not work now: <b>pull the battery</b> to switch off.</li>
-      <li>Copy the file to your computer, keep two copies, then <b>delete it from the card</b>.</li>
-      <li>Drop it here:</li>
-    </ol>
-    <div class="drop" id="dumpDrop">Drop <code>DumpNor2SD.bin</code> or click</div>
-    <input type="file" id="dumpFile">
-    <div class="out" id="dumpOut"></div>
-    <button id="restoreBtn" disabled>Download restore file (puts back your exact current firmware)</button>
-  </section>
-
-  <section>
-    <h2>STEP 1 &nbsp; MAKE THE MODIFIED FIRMWARE</h2>
-    <p>You need the stock <code>powerplay.bin</code> v2.0032.01 for the white PowerPlay (<a href="https://orqafpv.freshdesk.com/support/solutions">original firmware download</a>, section Software &amp; Firmware, <a href="https://orqafpv.freshdesk.com/support/solutions/folders/48000703544">PowerPlay</a>). The page checks it byte for byte and refuses anything else.</p>
-    <div class="drop" id="stockDrop">Drop stock <code>powerplay.bin</code> or click</div>
-    <input type="file" id="stockFile">
-    <div class="out" id="stockOut"></div>
-    <button id="patchBtn" disabled>Download modified powerplay.bin</button>
-  </section>
-
-  <section>
-    <h2>STEP 2 &nbsp; FLASH</h2>
-    <ol>
-      <li>Only after step 0 says <span class="ok">COMPATIBLE</span>.</li>
-      <li>Fully charged PowerPlay, FAT32 card, only <code>powerplay.bin</code> in the root.</li>
-      <li>Power on, let the update finish (<i>Write ARM Firmware</i> with a progress bar). Do not switch off or remove the card.</li>
-      <li>Menu settings reset to defaults. Do not put a file named <code>mcu.bin</code> on the card.</li>
-      <li>In the live picture: wheel down or up = next or previous effect, hold = stronger or weaker. More in the menu, page Dvr.</li>
-      <li>After switching off and on, all effects are off. If something misbehaves, pull the battery and start again.</li>
-      <li>To go back, flash the stock <code>powerplay.bin</code> or your restore file the same way.</li>
-    </ol>
-    <p>Tried it? Please report on <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">GitHub issues</a>. Source and details: <a href="https://github.com/Berwiin/M-powerplay-FX">github.com/Berwiin/M-powerplay-FX</a></p>
-  </section>
-</main>
+  <footer><p id="risk"></p><p id="state"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-powerplay-FX"></a></p></footer>
+</div>
+<script src="texts.js"></script>
 <script src="patcher.js"></script>
 <script>
-  const $ = id => document.getElementById(id);
-  let dump = null, stock = null;
-  function wire(dropId, fileId, onFile) {
-    const drop = $(dropId), input = $(fileId);
-    drop.onclick = () => input.click();
-    input.onchange = () => input.files[0] && onFile(input.files[0]);
-    drop.ondragover = e => { e.preventDefault(); drop.classList.add('over'); };
-    drop.ondragleave = () => drop.classList.remove('over');
-    drop.ondrop = e => { e.preventDefault(); drop.classList.remove('over'); e.dataTransfer.files[0] && onFile(e.dataTransfer.files[0]); };
-  }
-  function save(bytes, name) {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([bytes], { type: 'application/octet-stream' }));
-    a.download = name; a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-  }
-  wire('dumpDrop', 'dumpFile', async f => {
-    $('dumpOut').textContent = 'Checking ' + f.name + ' ...';
-    dump = new Uint8Array(await f.arrayBuffer());
-    const res = await PPFX.checkDump(dump);
-    const all = res.every(r => r.ok);
-    $('dumpOut').innerHTML = res.map(r => `${r.name}: <span class="${r.ok ? 'ok' : 'bad'}">${r.ok ? 'IDENTICAL' : 'DIFFERENT'}</span>`).join('\n') +
-      `\n\nRESULT: <span class="${all ? 'ok' : 'bad'}">${all ? 'COMPATIBLE, your PowerPlay runs exactly the firmware this patch is made for.' : 'NOT COMPATIBLE. Do not flash anything from this project.'}</span>`;
-    $('restoreBtn').disabled = false;
-  });
-  $('restoreBtn').onclick = () => { if (dump) save(PPFX.restoreFromDump(dump), 'powerplay.bin'); };
-  wire('stockDrop', 'stockFile', async f => {
-    stock = new Uint8Array(await f.arrayBuffer());
-    try {
-      await PPFX.patch(stock, 'main');
-      $('stockOut').innerHTML = '<span class="ok">Stock firmware v2.0032.01 recognised.</span>';
-      $('patchBtn').disabled = false;
-    } catch (e) { $('stockOut').innerHTML = `<span class="bad">${e.message}</span>`; $('patchBtn').disabled = true; }
-  });
-  $('patchBtn').onclick = async () => {
-    try { save(await PPFX.patch(stock, 'main'), 'powerplay.bin'); $('stockOut').innerHTML = '<span class="ok">Downloaded modified powerplay.bin (version 0.5).</span>'; }
-    catch (e) { $('stockOut').innerHTML = `<span class="bad">${e.message}</span>`; }
-  };
+'use strict';
+const $ = i => document.getElementById(i), REPO = 'https://github.com/Berwiin/M-powerplay-FX';
+const el = (t, a = {}, ...c) => { const e = document.createElement(t); for (const k in a) k.startsWith('on') ? e[k] = a[k] : a[k] !== false && a[k] != null && e.setAttribute(k, a[k]); e.append(...c.filter(x => x != null)); return e; };
+const FX = [['Thermal', 'web/thermal.jpg'], ['Mosaic', 'web/mosaic.jpg'], ['Kaleido', 'web/kaleido.jpg'], ['Old TV', 'web/tv.jpg'], ['8 mm Film', 'web/8mm.jpg'], ['Infrared', 'web/infrared.jpg'], ['Dither', 'web/dither.jpg'], ['Toy Phone', 'web/toyphone.jpg'], ['Comic', 'web/comic.jpg'], ['Fisheye', 'web/fisheye.jpg']];
+const FONTS = ['800 %px "Arial Black", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '600 %px Verdana, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '700 %px Georgia, "Times New Roman", "Songti SC", SimSun, serif', '700 %px "Courier New", Courier, "PingFang SC", "Microsoft YaHei", monospace', '700 %px "Bradley Hand", "Segoe Print", "Ink Free", "Comic Sans MS", "Kaiti SC", KaiTi, cursive', '700 %px Impact, "Haettenschweiler", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif'];
+let mem = {}; try { mem = JSON.parse(localStorage.getItem('mpfx') || '{}'); } catch (e) { }
+const S = { lang: mem.lang, step: 0, done: Array(8).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, stop: false, font: mem.font || 0, phr: mem.phr || null, own: !!mem.phr, line: 0, fx: 0 };
+if (!TX[S.lang]) { const n = (navigator.language || 'en').slice(0, 2); S.lang = TX[n] ? n : n === 'sk' ? 'cs' : 'en'; }
+const t = () => TX[S.lang], keep = () => { try { localStorage.setItem('mpfx', JSON.stringify({ lang: S.lang, font: S.font, phr: S.own ? S.phr : null })); } catch (e) { } };
+if (!S.phr) S.phr = PHR[S.lang].split('|');
+
+function save(bytes, name) { const a = el('a', { href: URL.createObjectURL(new Blob([bytes], { type: 'application/octet-stream' })), download: name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 8000); }
+function go(i) { S.step = i; draw(); $('main').focus({ preventScroll: true }); if (innerWidth < 720) scrollTo({ top: 0, behavior: 'smooth' }); }
+function finish(how = 1) { S.done[S.step] = how; go(Math.min(7, S.step + 1)); }
+const open = i => i === 0 || S.done[i - 1] || i <= S.step;
+
+/* ---- building blocks ---- */
+const actions = (...b) => el('div', { class: 'act' }, ...b);
+const nextBtn = (on, label) => el('button', { class: 'btn go', disabled: on ? null : '', onclick: () => finish() }, label || t().next);
+const skipBtn = label => el('button', { class: 'btn plain', onclick: () => finish(2) }, label || t().skip);
+const backBtn = () => S.step ? el('button', { class: 'btn plain', onclick: () => go(S.step - 1) }, t().back) : null;
+function ticks(id, list, extra) {
+  const v = S.ticks[id] = S.ticks[id] || list.map(() => false);
+  return el('ul', { class: 'tick' }, ...list.map((x, i) => { const c = el('input', { type: 'checkbox', onchange: () => { v[i] = c.checked; draw(true); } }); c.checked = v[i]; return el('li', {}, el('label', {}, c, el('span', {}, x)), i in (extra || {}) ? extra[i] : null); }));
+}
+const all = id => (S.ticks[id] || [false]).every(Boolean);
+function drop(onFile) {
+  const i = el('input', { type: 'file', hidden: '', onchange: () => i.files[0] && onFile(i.files[0]) });
+  const b = el('button', { class: 'drop', onclick: () => i.click(), ondragover: e => { e.preventDefault(); b.classList.add('over'); }, ondragleave: () => b.classList.remove('over'), ondrop: e => { e.preventDefault(); b.classList.remove('over'); e.dataTransfer.files[0] && onFile(e.dataTransfer.files[0]); } }, t().drop);
+  return el('div', {}, b, i);
+}
+const msg = (kind, text) => el('div', { class: 'msg ' + kind, role: 'status' }, text);
+
+/* ---- the eight steps ---- */
+const V = [
+  () => [actions(el('button', { class: 'btn go', onclick: () => { S.stop = false; finish(); } }, t().yes1), el('button', { class: 'btn', onclick: () => { S.stop = true; draw(); } }, t().no1)), S.stop ? msg('bad', t().stop1) : null],
+  () => { const f = el('button', { class: 'btn', onclick: () => save(new Uint8Array(0), 'DumpNor2SD.bin') }, t().get2); f.style.margin = '0 0 14px 42px';
+    return [ticks('b', t().l2, { 1: f }), actions(nextBtn(all('b')), skipBtn(t().skip2), backBtn())]; },
+  () => [drop(async f => { S.dump = new Uint8Array(await f.arrayBuffer()); S.dumpOk = 'wait'; draw(); const r = await PPFX.checkDump(S.dump); S.dumpOk = S.dump.length < 8000000 ? 'size' : r.every(x => x.ok); draw(); }),
+    S.dumpOk === 'wait' ? msg('', t().wait) : S.dumpOk === true ? msg('ok', t().ok3) : S.dumpOk === 'size' ? msg('bad', t().size3) : S.dumpOk === false ? msg('bad', t().bad3) : null,
+    S.dump && S.dumpOk !== 'size' && S.dumpOk !== 'wait' ? el('div', { class: 'save' }, el('button', { class: 'btn', onclick: () => save(PPFX.restoreFromDump(S.dump), 'powerplay-original.bin') }, t().save3), el('span', {}, t().hint3)) : null,
+    actions(nextBtn(S.dumpOk === true), S.dumpOk === false || S.dumpOk === true ? null : skipBtn(), backBtn()), S.dumpOk == null ? el('p', { style: 'margin-top:14px;color:var(--soft)' }, t().warn3) : null],
+  () => [el('p', {}, el('a', { class: 'btn', href: 'https://orqafpv.freshdesk.com/support/solutions/folders/48000703544', target: '_blank', rel: 'noopener' }, t().link4)),
+    drop(async f => { S.stock = new Uint8Array(await f.arrayBuffer()); S.stockOk = 'wait'; draw(); S.stockOk = await PPFX.checkStock(S.stock); S.made = null; draw(); }),
+    S.stockOk === 'wait' ? msg('', t().wait) : S.stockOk ? msg('ok', t().ok4) : S.stockOk === false ? msg('bad', t().bad4) : null, actions(nextBtn(S.stockOk === true), backBtn())],
+  () => { const f = el('select', { id: 'font', onchange: () => { S.font = +f.value; S.made = null; keep(); screen(); } }, ...t().fonts.map((n, i) => el('option', { value: i }, n))); f.value = S.font;
+    return [el('div', { class: 'tools' }, el('label', { for: 'font' }, t().font), f, el('button', { class: 'btn plain', onclick: () => { S.phr = PHR[S.lang].split('|'); S.own = false; keep(); draw(); } }, t().fill), el('button', { class: 'btn plain', onclick: () => { S.phr = Array(30).fill(''); S.own = true; keep(); draw(); } }, t().clear)),
+      el('div', { class: 'lines' }, ...S.phr.map((x, i) => { const n = el('input', { value: x, maxlength: 40, 'aria-label': i + 1, onfocus: () => { S.line = i; screen(); }, oninput: () => { S.phr[i] = n.value; S.line = i; S.own = true; S.made = null; keep(); screen(); } }); return el('label', {}, i + 1, n); })), actions(nextBtn(true, S.own ? t().next : t().keep5), backBtn())]; },
+  () => [S.stockOk !== true ? msg('bad', t().need6) : null, S.err ? msg('bad', t().err6) : S.made ? msg('ok', t().done6) : null,
+    actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
+  () => [ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
+  () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + (S.lang === 'cs' ? 'NAVOD.md' : 'MANUAL.md') }, t().manual), backBtn())]
+];
+async function make() {
+  if (S.made) return save(S.made, 'powerplay.bin');
+  S.busy = true; S.err = false; draw(); await new Promise(r => setTimeout(r, 60));
+  try { S.made = await PPFX.patch(S.stock, PPFX.titleChunk(S.phr, FONTS[S.font])); save(S.made, 'powerplay.bin'); } catch (e) { S.err = true; console.error(e); }
+  S.busy = false; draw();
+}
+
+/* ---- what the camera shows ---- */
+const menu = (rows, sel) => el('div', { class: 'menu' }, ...rows.flatMap(([k, v], i) => [el('div', { class: i === sel ? 'k s' : 'k' }, k), el('div', { class: v ? 'v' : '' }, v || '')]));
+const centre = (...c) => el('div', { class: 'scr-c' }, ...c);
+const bar = p => { const b = el('b'); b.style.width = p + '%'; return el('div', { class: 'bar' }, b); };
+const n = id => (S.ticks[id] || []).filter(Boolean).length;
+function screen() {
+  const s = S.step, live = () => el('img', { src: 'web/plain.jpg', alt: '' }); let c;
+  if (s === 0) c = [live(), menu([['Clock Setup'], ['Beep', 'Off'], ['Reset'], ['Firmware Version', '2.0032.01']], 3)];
+  else if (s === 1) c = [n('b') > 2 ? centre(el('i', {}, 'D'), 'Dump NOR to SD OK') : n('b') === 2 ? centre('Dump NOR to SD', bar(60)) : centre('SD', '32 GB, FAT32')];
+  else if (s === 2) c = [S.dumpOk === true ? centre(el('i', {}, 'OK'), '2.0032.01') : centre('DumpNor2SD.bin', S.dumpOk === 'wait' ? bar(50) : '')];
+  else if (s === 3) c = [S.stockOk === true ? centre(el('i', {}, 'OK'), 'powerplay.bin 2.0032.01') : centre('powerplay.bin')];
+  else if (s === 4) { const x = el('div', { class: 'ttl' }, S.phr[S.line] || ''); x.style.font = FONTS[S.font].replace('%', 27); c = [live(), x]; }
+  else if (s === 5) c = [live(), centre(S.busy ? bar(70) : S.made ? el('i', {}, 'OK') : '')];
+  else if (s === 6) c = [n('f') >= 3 ? el('img', { src: FX[0][1], alt: '' }) : centre('Write ARM Firmware', bar([4, 12, 35][n('f')]))];
+  else c = [el('img', { src: FX[S.fx][1], alt: FX[S.fx][0] }), el('div', { class: 'name' }, FX[S.fx][0])];
+  $('screen').replaceChildren(...c); $('led').className = 'led' + (s === 6 || s === 1 ? ' on' : '');
+}
+function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.setProperty('--r', (parseInt($('wheel').style.getPropertyValue('--r') || 0) + 14 * d) + 'px'); if (S.step < 7) { $('screen').replaceChildren(el('img', { src: FX[S.fx][1], alt: '' }), el('div', { class: 'name' }, FX[S.fx][0])); } else screen(); }
+$('wheel').onclick = () => turn(1);
+let wt = 0; $('wheel').parentNode.parentNode.addEventListener('wheel', e => { e.preventDefault(); if (Date.now() - wt > 160 && Math.abs(e.deltaY) > 2) { wt = Date.now(); turn(e.deltaY > 0 ? 1 : -1); } }, { passive: false });
+
+const CHECK = '<svg viewBox="0 0 16 16"><path d="M2 8.500l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.600"/></svg>';
+function draw(light) {
+  const T = t(); document.documentElement.lang = S.lang; $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('state').textContent = T.state; $('lsrc').textContent = T.source;
+  $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
+  const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
+  $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();
+  screen();
+}
+for (const l in TX) $('lang').append(el('option', { value: l }, TX[l].name)); $('lang').value = S.lang;
+$('lang').onchange = () => { S.lang = $('lang').value; if (!S.own) { S.phr = PHR[S.lang].split('|'); S.made = null; } keep(); draw(); };
+draw();
 </script>
 </body>
 </html>

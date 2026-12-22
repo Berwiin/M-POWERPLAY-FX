@@ -7,8 +7,10 @@ labels: test-report
 
 **Device:** white ImmersionRC PowerPlay / other:
 **Firmware before (General > Firmware Version):**
-**Step 0 dump check result (IPL / main program):**
-**Version flashed (0.5):**
+**Did the guide say your backup matches:**
+**Version flashed (0.5 or 0.6):**
+
+**If the menu shows "FX: ...", what exactly:**
 
 - [ ] Update finished
 - [ ] Device boots with live picture

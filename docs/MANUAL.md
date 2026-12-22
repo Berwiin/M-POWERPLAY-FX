@@ -1,12 +1,13 @@
 # M-powerplay-FX: step by step manual
 
-> [!WARNING]
-> **This is a testing project.** Version 0.4 (menus only) has run on one real PowerPlay.
-> **Nobody has tried version 0.5 with the live effects on a real device yet**, it has only run in a CPU emulator.
-> Modified firmware can permanently brick your device. You do this at your own risk.
-> Not affiliated with ImmersionRC.
+> [!NOTE]
+> The **[web guide](https://berwiin.github.io/M-powerplay-FX/)** takes you through all steps. This page has the details.
 >
-> The manual has five steps. **Do not skip any of them, especially step 2 (backup).**
+> **Version 0.5 is proven on a real white PowerPlay.** Version 0.6 is new: it passed all tests in the emulator, nobody has confirmed it on a device yet.
+
+> [!WARNING]
+> Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
+> **Whatever you do, do not skip step 2 (backup).**
 
 Česká verze: [NAVOD.md](NAVOD.md)
 
@@ -89,27 +90,26 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 
 ## 3. Check that it fits your PowerPlay
 
-1. Open the patcher.
-2. In **STEP 0** drop your backup into the box (or click it and choose the file).
-3. The patcher compares your backup with the firmware this mod is made for:
+1. Open the guide (web page, or double click `M-powerplay-FX-patcher.html`) and go to **Check the backup**.
+2. Drop your backup into the box.
 
 | Result | What to do |
 |---|---|
-| **COMPATIBLE**, both lines IDENTICAL | Go on. |
-| **NOT COMPATIBLE** | **Stop. Do not flash anything.** Your PowerPlay has different firmware or hardware. |
+| **It matches** | Go on. |
+| **It does not match** | **Stop. Do not flash anything.** Your PowerPlay has different firmware or hardware. |
 
-4. Right now click **Download restore file**. You get a `powerplay.bin` that puts your PowerPlay back **exactly as it is today**, settings included. Rename it `powerplay-RESTORE.bin` and keep it with the backup.
+3. Right now click **Save my way back**. You get `powerplay-original.bin`, which puts your PowerPlay back **exactly as it is today**, settings included. Keep it with the backup.
 
 ---
 
 ## 4. Make the modified firmware
 
-1. In **STEP 1** drop the **stock** `powerplay.bin` v2.0032.01.
-2. You must see the green *Stock firmware v2.0032.01 recognised*. Red means a different file (other version, or already modified).
-3. Click **Download modified powerplay.bin**.
+1. Step **Original firmware**: drop the stock `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one.
+2. Step **Titles**: 30 lines you can put on the picture. Change them in any language, choose the lettering, or leave them.
+3. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
 
 > [!NOTE]
-> The patcher runs only in your browser, nothing is uploaded. It works offline.
+> The guide runs only in your browser, nothing is uploaded. It works offline.
 
 ---
 
@@ -135,7 +135,8 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 ### 5.3 Check after installing
 1. Does the PowerPlay start and show the live camera picture?
 2. Menu settings return to defaults after an update. Check **date, time and video quality**.
-3. On the **Dvr** page scroll below *Format SD*. You should find: Effect, FX Strength, Look, Contrast, Vignette, Overlay, Wheel, Movie Quality, Sound Record, MIC Sensitivity, Movie Clip Time, Video Time Lapse.
+3. The effects load about a second after the picture. The **Dvr** page has *Effect* and more below it (30 entries), the **General** page has *Language*, *Menu Colour*, *Select Colour* and *Icons*.
+   If you see **FX: ...** instead of *Effect*, the effects did not load and the camera works like the original. Please send us that text.
 4. Start with something light: **Effect → B&W**. Record a short clip and play it back.
 5. Then try the other effects.
 
@@ -156,6 +157,27 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 
 If something does not work, go back to stock (chapter 6) and tell us in **GitHub Issues → Test report**.
 
+### 5.5 What is in the menu
+
+| Entry | What it does |
+|---|---|
+| **Effect, FX Style** | the effect and its variant. Mosaic has 12 shapes, Kaleido 12 mirrors, Glitch 6 kinds |
+| **Effect 2, Effect 3** | more effects, put on top in this order. Each has its own style |
+| **FX Strength** | for all of them |
+| **Auto FX** | changes the effect by itself after 5 s to 1 min, or with every clip |
+| **FX Reset → Yes** | everything off |
+| **Look, Contrast, Vignette, Zoom** | colours, contrast, dark corners, closer |
+| **Overlay** | REC, time, rewind, viewfinder, bars |
+| **Frame** | films (35, 16, 8 mm, 1950s, burning), old cameras, TV, toy camera and phone |
+| **Title, Title Style, Title Place** | your lines, 12 styles, the place. The animation starts again when a recording starts |
+| **Histogram** | on the screen only |
+| **Bitrate, Frame Rate, Mic Volume** | quality of the recording, 60P/50P or 30P/25P, microphone in dB. Bitrate and frame rate count from the next recording |
+| **Icons** (General) | the corner that shows what is on |
+| **Menu Colour, Select Colour** (General) | colour of the menu and of the selected row |
+
+> [!TIP]
+> Three effects at once are a lot of work for the chip. When it cannot keep up it lowers the detail by itself. **30P / 25P** gives it twice the time.
+
 ---
 
 ## 6. Go back to the original state
@@ -165,7 +187,7 @@ Both options are flashed exactly like the install in chapter 5.
 | File | Result |
 |---|---|
 | **Stock `powerplay.bin` v2.0032.01** | Original firmware back, settings to defaults. |
-| **`powerplay-RESTORE.bin`** from step 3 | Exactly the state of the backup, settings included. **Rename it back to `powerplay.bin`** before copying. |
+| **`powerplay-original.bin`** from step 3 | Exactly the state of the backup, settings included. **Rename it back to `powerplay.bin`** before copying. |
 
 Steps:
 1. Format the card as FAT32.
@@ -192,7 +214,7 @@ Steps:
 * The file must be named exactly `powerplay.bin` and be in the root of the card.
 * The card must be FAT32. Try a card of 32 GB or less.
 
-**The PowerPlay does not accept `powerplay-RESTORE.bin`**
+**The PowerPlay does not accept `powerplay-original.bin`**
 * Use the stock `powerplay.bin` v2.0032.01 instead and set your settings by hand.
 
 **No new menu items after installing**

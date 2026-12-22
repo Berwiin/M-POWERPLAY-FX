@@ -1,12 +1,13 @@
 # M-powerplay-FX: návod krok za krokem
 
-> [!WARNING]
-> **Tohle je zatím jen testovací projekt.** Verze 0.4 (jen menu) na jednom skutečném PowerPlayi běžela.
-> **Verzi 0.5 s živými efekty zatím nikdo na skutečném zařízení nevyzkoušel**, běžela jen v emulátoru procesoru.
-> Upravený firmware může zařízení nevratně poškodit (brick). Děláš to na vlastní riziko.
-> Projekt nemá nic společného s firmou ImmersionRC.
+> [!NOTE]
+> Všechny kroky tě provede **[webový průvodce](https://berwiin.github.io/M-powerplay-FX/)** (umí česky). Tady je totéž podrobněji.
 >
-> Návod má pět kroků. **Žádný nepřeskakuj, hlavně ne krok 2 (záloha).**
+> **Verze 0.5 je ověřená na skutečném bílém PowerPlayi.** Verze 0.6 je nová, prošla všemi testy v emulátoru, ale na zařízení ji zatím nikdo nepotvrdil.
+
+> [!WARNING]
+> Upravený firmware může zařízení poškodit. Děláš to na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
+> **Hlavně nepřeskakuj krok 2 (záloha).**
 
 English version: [MANUAL.md](MANUAL.md)
 
@@ -92,27 +93,26 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 
 ## 3. Kontrola, že to je pro tvůj PowerPlay
 
-1. Otevři patcher (dvojklik na `M-powerplay-FX-patcher.html`, nebo webová stránka).
-2. V sekci **STEP 0** přetáhni do rámečku svou zálohu (nebo na rámeček klikni a vyber ji).
-3. Patcher porovná zálohu s firmwarem, pro který je úprava udělaná:
+1. Otevři průvodce (webová stránka, nebo dvojklik na `M-powerplay-FX-patcher.html`) a dojdi na krok **Kontrola zálohy**.
+2. Přetáhni do rámečku svou zálohu.
 
 | Výsledek | Co dělat |
 |---|---|
-| **COMPATIBLE**, obě řádky IDENTICAL | Můžeš pokračovat. |
-| **NOT COMPATIBLE** | **Konec. Nic nenahrávej.** Tvůj PowerPlay má jiný firmware nebo jiný hardware. |
+| **Sedí** | Můžeš pokračovat. |
+| **Nesedí** | **Konec. Nic nenahrávej.** Tvůj PowerPlay má jiný firmware nebo jiný hardware. |
 
-4. Hned teď si v patcheru klikni na **Download restore file**. Stáhne se `powerplay.bin`, který vrací tvůj PowerPlay **přesně do dnešního stavu**, včetně nastavení. Přejmenuj ho na `powerplay-NAVRAT.bin` a ulož k záloze.
+3. Hned teď klikni na **Uložit cestu zpátky**. Stáhne se `powerplay-original.bin`, který vrací tvůj PowerPlay **přesně do dnešního stavu**, včetně nastavení. Ulož ho k záloze.
 
 ---
 
 ## 4. Výroba upraveného firmwaru
 
-1. V patcheru v sekci **STEP 1** přetáhni do rámečku **originální** `powerplay.bin` v2.0032.01.
-2. Musí se objevit zelená zpráva *Stock firmware v2.0032.01 recognised*. Když se objeví červená, máš jiný soubor (jinou verzi, nebo už upravený).
-3. Klikni na **Download modified powerplay.bin**. Stáhne se soubor `powerplay.bin`.
+1. Krok **Originální firmware**: přetáhni do rámečku originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený.
+2. Krok **Titulky**: 30 nápisů, které půjde pustit do obrazu. Přepiš je v jakémkoli jazyce, vyber písmo, nebo je nech.
+3. Krok **Výroba firmwaru**: jedno kliknutí a stáhne se nový `powerplay.bin`.
 
 > [!NOTE]
-> Patcher běží jen v tvém prohlížeči, nic se nikam neodesílá. Funguje i bez internetu.
+> Průvodce běží jen v tvém prohlížeči, nic se nikam neodesílá. Funguje i bez internetu.
 
 ---
 
@@ -138,9 +138,11 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 ### 5.3 Co zkontrolovat po instalaci
 1. Naběhne PowerPlay a vidíš živý obraz z kamery?
 2. Nastavení menu se po aktualizaci vrací na výchozí hodnoty. Zkontroluj **datum, čas a kvalitu videa**.
-3. Na stránce **Dvr** sjeď kolečkem pod *Format SD*. Mají tam být: Effect, FX Strength, Look, Contrast, Vignette, Overlay, Wheel, Movie Quality, Sound Record, MIC Sensitivity, Movie Clip Time, Video Time Lapse.
-4. Nejdřív zkus něco lehkého: **Effect → B&W**. Pak nahraj krátké video a pusť si ho.
-5. Potom zkoušej další efekty.
+3. Asi sekundu po obraze se načtou efekty. Na stránce **Dvr** má být *Effect* a pod ním další položky (30 celkem), na stránce **General** přibyl *Language*, *Menu Colour*, *Select Colour* a *Icons*.
+   Kdyby místo *Effect* svítilo **FX: ...**, efekty se nenačetly a krabička funguje jako originál. Pošli nám ten text.
+4. Češtinu zapneš v **General → Language → Čeština**.
+5. Nejdřív zkus něco lehkého: **Effect → B&W**. Pak nahraj krátké video a pusť si ho.
+6. Potom zkoušej další efekty.
 
 ### 5.4 Ovládání
 
@@ -157,6 +159,27 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 * **Po vypnutí a zapnutí jsou všechny efekty vypnuté.** Je to schválně: kdyby nějaký efekt zlobil, stačí vytáhnout baterii a znovu zapnout.
 * **Overlay → Info** ukáže velikost obrazu a kolik milisekund zabere jeden snímek. Tenhle údaj nám prosím pošli.
 
+### 5.5 Co je v menu
+
+| Položka | Co dělá |
+|---|---|
+| **Effect, FX Style** | efekt a jeho podoba. Mozaika má 12 tvarů, kaleidoskop 12 zrcadlení, glitch 6 druhů |
+| **Effect 2, Effect 3** | další efekty, skládají se na sebe v tomhle pořadí. Každý má svůj styl |
+| **FX Strength** | síla pro všechny najednou |
+| **Auto FX** | střídá efekty sám po 5 s až 1 min, nebo s každým klipem |
+| **FX Reset → Yes** | vypne všechno |
+| **Look, Contrast, Vignette, Zoom** | barvy, kontrast, tmavé rohy, přiblížení |
+| **Overlay** | REC, čas, přetáčení, hledáček, pruhy |
+| **Frame** | filmy (35, 16, 8 mm, 50. léta, hořící), staré kamery, televize, dětský foťák a telefon |
+| **Title, Title Style, Title Place** | tvoje titulky, 12 podob, umístění. Animace začne znovu se začátkem nahrávání |
+| **Histogram** | jen na displeji |
+| **Bitrate, Frame Rate, Mic Volume** | kvalita nahrávky, 60P/50P nebo 30P/25P, mikrofon v dB. Bitrate a snímky platí od další nahrávky |
+| **Icons** (General) | roh, ve kterém se ukazuje, co je zapnuté |
+| **Menu Colour, Select Colour** (General) | barva menu a vybraného řádku |
+
+> [!TIP]
+> Tři efekty najednou jsou pro čip hodně práce. Když nestíhá, sám ubere na jemnosti. Přepnutím na **30P / 25P** má dvakrát víc času.
+
 Když něco z toho nefunguje, vrať se k originálu (kapitola 6) a napiš nám přes **GitHub Issues → Test report**. Pomůže to všem.
 
 ---
@@ -168,7 +191,7 @@ Máš dvě možnosti. Obě se nahrávají úplně stejně jako instalace v kapit
 | Soubor | Co udělá |
 |---|---|
 | **Originální `powerplay.bin` v2.0032.01** | Vrátí originální firmware. Nastavení se vrátí na výchozí. |
-| **`powerplay-NAVRAT.bin`** z kroku 3 | Vrátí přesně stav z doby zálohy, včetně nastavení. Před nahráním ho **přejmenuj zpět na `powerplay.bin`**. |
+| **`powerplay-original.bin`** z kroku 3 | Vrátí přesně stav z doby zálohy, včetně nastavení. Před nahráním ho **přejmenuj zpět na `powerplay.bin`**. |
 
 Postup:
 1. Naformátuj kartu na FAT32.
@@ -188,14 +211,14 @@ Postup:
 **PowerPlay se po zapnutí se zálohou zastavil a nereaguje**
 * To je správně, po záloze se zastaví a tlačítkem vypnout nejde. Odpoj nabíječku, vytáhni baterii, vyndej kartu a smaž z ní `DumpNor2SD.bin`.
 
-**Patcher hlásí, že to není originální firmware**
+**Průvodce hlásí, že je to jiný soubor**
 * Máš jinou verzi než 2.0032.01, nebo soubor, který už někdo upravil (třeba INVIZ REPLAY). Potřebuješ přesně originál v2.0032.01.
 
 **Aktualizace se nespustí**
 * Soubor se musí jmenovat přesně `powerplay.bin` a ležet přímo na kartě, ne ve složce.
 * Karta musí být FAT32. Zkus menší kartu (32 GB a méně).
 
-**PowerPlay nepřijme `powerplay-NAVRAT.bin`**
+**PowerPlay nepřijme `powerplay-original.bin`**
 * Použij místo něj originální `powerplay.bin` v2.0032.01. Nastavení si pak nastav ručně.
 
 **Po instalaci nejsou nové položky v menu**
