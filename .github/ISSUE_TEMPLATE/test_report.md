@@ -8,15 +8,21 @@ labels: test-report
 **Device:** white ImmersionRC PowerPlay / other:
 **Firmware before (General > Firmware Version):**
 **Step 0 dump check result (IPL / main program):**
-**Image flashed:** out/main / out/scan / custom (effect list):
+**Version flashed (0.5):**
 
 - [ ] Update finished
 - [ ] Device boots with live picture
 - [ ] New items visible on the Dvr page
 - [ ] Recording works
 
-**Effects (what each one looks like, photos welcome):**
+**Overlay > Info, numbers on the screen (with an effect on):**
 
-**Contrast / Saturation / Sharpness / Gamma / Color:**
+**PAL or NTSC camera:**
+
+**Effects that work / do not work (photos welcome):**
+
+**Are effects visible on the screen, in the recording, or both:**
+
+**Look / Contrast / Vignette / Overlay / wheel:**
 
 **Anything else (crashes, freezes, odd menus):**

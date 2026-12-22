@@ -1,7 +1,8 @@
 # M-powerplay-FX: step by step manual
 
 > [!WARNING]
-> **This is a testing project. Nobody has tried it on a real PowerPlay yet.**
+> **This is a testing project.** Version 0.4 (menus only) has run on one real PowerPlay.
+> **Nobody has tried version 0.5 with the live effects on a real device yet**, it has only run in a CPU emulator.
 > Modified firmware can permanently brick your device. You do this at your own risk.
 > Not affiliated with ImmersionRC.
 >
@@ -30,7 +31,7 @@
 |---|---|
 | **White ImmersionRC PowerPlay** | Only this model. Black PowerPlay SE and Gen2 HDMI are **not supported**, they use a different chip. |
 | **Firmware v2.0032.01** on the PowerPlay | Check it in **General → Firmware Version**. |
-| **Stock `powerplay.bin` v2.0032.01** | The modified firmware is made from it. Get it from ImmersionRC or use the copy you already have. |
+| **Stock `powerplay.bin` v2.0032.01** | The modified firmware is made from it. Download it here: https://orqafpv.freshdesk.com/support/solutions (section *Software & Firmware*, [PowerPlay](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)), or use the copy you already have. |
 | **microSD card**, ideally 32 GB or smaller | Must be **FAT32**. Formatting erases it, so nothing important on it. |
 | **SD card reader** | To copy files. |
 | **Charger or a charged battery** | Power must not drop during an update. |
@@ -74,12 +75,13 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 2. With the PowerPlay **switched off**, insert the card.
 3. Connect the charger or a charged battery.
 4. **Switch the PowerPlay on.** It starts copying its memory to the card.
-5. **Wait at least 2 minutes** and do not touch anything. The screen may stay black or frozen, that is normal. The device stops by itself when done.
-6. Switch it off and take the card out.
+5. **Wait at least 2 minutes** and do not touch anything. After a while the screen says the dump is OK.
+6. The screen then **stays like that** (a green letter D) and the PowerPlay **cannot be switched off with the button**. That is normal.
+7. To switch it off, **unplug the charger and pull the battery**. Then take the card out.
 
 ### 2.4 Keep the backup safe
 1. Put the card in your computer.
-2. `DumpNor2SD.bin` should now be about **8 MB**. If it has 0 bytes the backup did not run (see [chapter 7](#7-troubleshooting)).
+2. `DumpNor2SD.bin` must now have exactly **8,388,608 bytes** (8 MB). If it has 0 bytes the backup did not run (see [chapter 7](#7-troubleshooting)).
 3. **Copy it to two different places** (computer and cloud or a USB stick). Rename the copies, for example `my-powerplay-backup.bin`.
 4. **Delete `DumpNor2SD.bin` from the card.** Otherwise the PowerPlay backs up and stops on every start.
 
@@ -104,10 +106,7 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 
 1. In **STEP 1** drop the **stock** `powerplay.bin` v2.0032.01.
 2. You must see the green *Stock firmware v2.0032.01 recognised*. Red means a different file (other version, or already modified).
-3. Choose:
-   * **main**: recommended. Camera settings on the Dvr page and an Effect menu with 14 effects.
-   * **scan**: for testers. Same menu, Effect lists the other 10 effects of the chip so all 24 can be checked.
-4. Click **Download modified powerplay.bin**.
+3. Click **Download modified powerplay.bin**.
 
 > [!NOTE]
 > The patcher runs only in your browser, nothing is uploaded. It works offline.
@@ -128,7 +127,7 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 
 ### 5.2 Flashing
 1. PowerPlay switched off, insert the card.
-2. Switch it on. The update starts.
+2. Switch it on. The update starts: the screen shows *Write ARM Firmware* and a progress bar.
 3. **Do nothing during the update:** do not switch off, do not remove the card, do not unplug power. Wait until it starts or switches off by itself (allow 2 to 5 minutes).
 4. If it switches off after the update, switch it on again.
 5. Switch off, take the card out and **delete `powerplay.bin`** from it so the update does not run again.
@@ -136,9 +135,24 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 ### 5.3 Check after installing
 1. Does the PowerPlay start and show the live camera picture?
 2. Menu settings return to defaults after an update. Check **date, time and video quality**.
-3. The **Dvr** page has new items: Effect, Color, Contrast, Saturation, Sharpness, Gamma, Movie Quality, Sound Record, MIC Sensitivity, Movie Clip Time, Video Time Lapse.
-4. Try **Effect** and the effects.
-5. Record a short clip and play it back.
+3. On the **Dvr** page scroll below *Format SD*. You should find: Effect, FX Strength, Look, Contrast, Vignette, Overlay, Wheel, Movie Quality, Sound Record, MIC Sensitivity, Movie Clip Time, Video Time Lapse.
+4. Start with something light: **Effect → B&W**. Record a short clip and play it back.
+5. Then try the other effects.
+
+### 5.4 Controls
+
+| In the live picture | Result |
+|---|---|
+| Wheel down | next effect |
+| Wheel up | previous effect |
+| Hold the wheel up | stronger |
+| Hold the wheel down | weaker |
+
+* The name of the effect shows on the screen for a moment, it is not recorded.
+* Effects, Look, Contrast, Vignette and Overlay are visible **on the screen and in the recording**.
+* To switch the wheel function off: **Dvr → Wheel → Off**.
+* **After switching off and on, all effects are off.** This is on purpose: if an effect misbehaves, pull the battery and start again.
+* **Overlay → Info** shows the picture size and how many milliseconds one frame takes. Please send us these numbers.
 
 If something does not work, go back to stock (chapter 6) and tell us in **GitHub Issues → Test report**.
 
@@ -169,7 +183,7 @@ Steps:
 * A `powerplay.bin` was also on the card. It wins; delete it.
 
 **After the backup the PowerPlay stopped and does not react**
-* Expected. Switch off, take the card out, delete `DumpNor2SD.bin` from it.
+* Expected, it stops after the backup and the button does not work. Unplug the charger, pull the battery, take the card out and delete `DumpNor2SD.bin` from it.
 
 **The patcher says it is not the stock firmware**
 * Different version than 2.0032.01, or an already modified file (for example INVIZ REPLAY). You need the exact stock v2.0032.01.
@@ -183,6 +197,10 @@ Steps:
 
 **No new menu items after installing**
 * Check **General → Firmware Version** and repeat the install.
+
+**The picture stutters, freezes or an effect misbehaves**
+* Pull the battery and start again. All effects are off after a start.
+* Tell us which effect it was and what **Overlay → Info** shows.
 
 **The PowerPlay does not start after installing (black screen)**
 1. **Do not panic and do not open it yet.**

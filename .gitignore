@@ -10,3 +10,6 @@ fxbench
 *.nv12
 *.mp4
 fx_arm.o
+obj/
+engine/device/host
+host_asan

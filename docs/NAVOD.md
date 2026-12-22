@@ -1,7 +1,8 @@
 # M-powerplay-FX: návod krok za krokem
 
 > [!WARNING]
-> **Tohle je zatím jen testovací projekt. Na skutečném PowerPlayi to nikdo nevyzkoušel.**
+> **Tohle je zatím jen testovací projekt.** Verze 0.4 (jen menu) na jednom skutečném PowerPlayi běžela.
+> **Verzi 0.5 s živými efekty zatím nikdo na skutečném zařízení nevyzkoušel**, běžela jen v emulátoru procesoru.
 > Upravený firmware může zařízení nevratně poškodit (brick). Děláš to na vlastní riziko.
 > Projekt nemá nic společného s firmou ImmersionRC.
 >
@@ -30,7 +31,7 @@ English version: [MANUAL.md](MANUAL.md)
 |---|---|
 | **Bílý ImmersionRC PowerPlay** | Jen pro něj to je. Černý PowerPlay SE ani Gen2 HDMI **nejsou podporované**, mají jiný čip. |
 | **Firmware v2.0032.01** na PowerPlayi | Verzi zjistíš v menu **General → Firmware Version**. |
-| **Originální soubor `powerplay.bin` v2.0032.01** | Z něj si upravený firmware vyrobíš. Stáhni ho od ImmersionRC nebo použij ten, který už máš. |
+| **Originální soubor `powerplay.bin` v2.0032.01** | Z něj si upravený firmware vyrobíš. Stáhneš ho tady: https://orqafpv.freshdesk.com/support/solutions (sekce *Software & Firmware*, [PowerPlay](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)), nebo použij ten, který už máš. |
 | **microSD kartu**, ideálně 32 GB nebo menší | Musí být naformátovaná na **FAT32**. Na kartě nesmí být nic důležitého, formátování ji smaže. |
 | **Čtečku SD karet** do počítače nebo telefonu | Na kopírování souborů. |
 | **Nabíječku nebo nabitou baterii** | Během aktualizace se nesmí vypnout napájení. |
@@ -76,13 +77,14 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 2. PowerPlay musí být **vypnutý**. Zasuň do něj kartu.
 3. Připoj nabíječku nebo nasaď nabitou baterii.
 4. **Zapni PowerPlay.** Teď začne kopírovat paměť na kartu.
-5. **Počkej aspoň 2 minuty** a na nic nesahej. Obrazovka může zůstat černá nebo zamrzlá, to je v pořádku. Po zálohování se zařízení samo zastaví.
-6. Vypni PowerPlay a vyndej kartu.
+5. **Počkej aspoň 2 minuty** a na nic nesahej. Na displeji se po chvíli objeví, že záloha (dump) proběhla v pořádku.
+6. Displej pak **zůstane stát** (svítí zelené písmeno D) a PowerPlay **nejde vypnout tlačítkem**. To je normální.
+7. Vypneš ho tak, že **odpojíš nabíječku a vytáhneš baterii**. Potom vyndej kartu.
 
 ### 2.4 Ulož si zálohu na bezpečné místo
 
 1. Vlož kartu do počítače.
-2. Soubor `DumpNor2SD.bin` musí mít teď kolem **8 MB**. Když má 0 bajtů, záloha neproběhla (viz [kapitola 7](#7-když-něco-nejde)).
+2. Soubor `DumpNor2SD.bin` musí mít teď přesně **8 388 608 bajtů** (8 MB). Když má 0 bajtů, záloha neproběhla (viz [kapitola 7](#7-když-něco-nejde)).
 3. **Zkopíruj ho na dvě různá místa**, třeba do počítače a na cloud nebo flashku. Přejmenuj kopie třeba na `muj-powerplay-zaloha.bin`.
 4. **Smaž `DumpNor2SD.bin` z karty.** Pokud ho tam necháš, PowerPlay při každém zapnutí znovu zálohuje a zastaví se.
 
@@ -107,10 +109,7 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 
 1. V patcheru v sekci **STEP 1** přetáhni do rámečku **originální** `powerplay.bin` v2.0032.01.
 2. Musí se objevit zelená zpráva *Stock firmware v2.0032.01 recognised*. Když se objeví červená, máš jiný soubor (jinou verzi, nebo už upravený).
-3. Vyber verzi:
-   * **main**: doporučená. Přidá nastavení kamery na stránku Dvr a menu Effect se 14 efekty.
-   * **scan**: pro testery. Stejné menu, ale v Effect je zbylých 10 efektů čipu, aby šlo projít všech 24.
-4. Klikni na **Download modified powerplay.bin**. Stáhne se soubor `powerplay.bin`.
+3. Klikni na **Download modified powerplay.bin**. Stáhne se soubor `powerplay.bin`.
 
 > [!NOTE]
 > Patcher běží jen v tvém prohlížeči, nic se nikam neodesílá. Funguje i bez internetu.
@@ -131,7 +130,7 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 
 ### 5.2 Nahrání
 1. Vypnutý PowerPlay, zasuň kartu.
-2. Zapni ho. Začne aktualizace.
+2. Zapni ho. Začne aktualizace: na displeji je *Write ARM Firmware* a ukazatel průběhu.
 3. **Během aktualizace nic nedělej:** nevypínej, nevytahuj kartu, neodpojuj napájení. Počkej, dokud se zařízení samo nespustí nebo nevypne (počítej klidně 2 až 5 minut).
 4. Pokud se PowerPlay po aktualizaci vypne, zapni ho znovu.
 5. Vypni ho, vyndej kartu a na počítači z ní **smaž `powerplay.bin`**, aby se aktualizace neopakovala.
@@ -139,9 +138,24 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 ### 5.3 Co zkontrolovat po instalaci
 1. Naběhne PowerPlay a vidíš živý obraz z kamery?
 2. Nastavení menu se po aktualizaci vrací na výchozí hodnoty. Zkontroluj **datum, čas a kvalitu videa**.
-3. Na stránce **Dvr** jsou nové položky: Effect, Color, Contrast, Saturation, Sharpness, Gamma, Movie Quality, Sound Record, MIC Sensitivity, Movie Clip Time, Video Time Lapse.
-4. Zkus **Effect** a jednotlivé efekty.
-5. Nahraj krátké video a pusť si ho.
+3. Na stránce **Dvr** sjeď kolečkem pod *Format SD*. Mají tam být: Effect, FX Strength, Look, Contrast, Vignette, Overlay, Wheel, Movie Quality, Sound Record, MIC Sensitivity, Movie Clip Time, Video Time Lapse.
+4. Nejdřív zkus něco lehkého: **Effect → B&W**. Pak nahraj krátké video a pusť si ho.
+5. Potom zkoušej další efekty.
+
+### 5.4 Ovládání
+
+| Co uděláš v živém obraze | Co se stane |
+|---|---|
+| Kolečko dolů | další efekt |
+| Kolečko nahoru | předchozí efekt |
+| Podržet kolečko nahoru | silnější efekt |
+| Podržet kolečko dolů | slabší efekt |
+
+* Název efektu se na chvíli ukáže jen na displeji, do nahrávky se nedostane.
+* Efekty, Look, Contrast, Vignette i Overlay jsou vidět **na displeji i v nahrávce**.
+* Kdyby ti kolečko překáželo, vypni ho v menu: **Dvr → Wheel → Off**.
+* **Po vypnutí a zapnutí jsou všechny efekty vypnuté.** Je to schválně: kdyby nějaký efekt zlobil, stačí vytáhnout baterii a znovu zapnout.
+* **Overlay → Info** ukáže velikost obrazu a kolik milisekund zabere jeden snímek. Tenhle údaj nám prosím pošli.
 
 Když něco z toho nefunguje, vrať se k originálu (kapitola 6) a napiš nám přes **GitHub Issues → Test report**. Pomůže to všem.
 
@@ -172,7 +186,7 @@ Postup:
 * Na kartě byl i `powerplay.bin`. Ten má přednost, smaž ho.
 
 **PowerPlay se po zapnutí se zálohou zastavil a nereaguje**
-* To je správně, po záloze se zastaví. Vypni ho, vyndej kartu a smaž z ní `DumpNor2SD.bin`.
+* To je správně, po záloze se zastaví a tlačítkem vypnout nejde. Odpoj nabíječku, vytáhni baterii, vyndej kartu a smaž z ní `DumpNor2SD.bin`.
 
 **Patcher hlásí, že to není originální firmware**
 * Máš jinou verzi než 2.0032.01, nebo soubor, který už někdo upravil (třeba INVIZ REPLAY). Potřebuješ přesně originál v2.0032.01.
@@ -186,6 +200,10 @@ Postup:
 
 **Po instalaci nejsou nové položky v menu**
 * Zkontroluj verzi ve **General → Firmware Version** a zkus instalaci zopakovat.
+
+**Obraz se seká, zamrzl nebo efekt zlobí**
+* Vytáhni baterii a znovu zapni. Všechny efekty jsou po zapnutí vypnuté.
+* Napiš nám, který efekt to byl a co ukazuje **Overlay → Info**.
 
 **Po instalaci PowerPlay nenaběhne (černá obrazovka)**
 1. **Nepanikař a nic nerozebírej.**

@@ -36,8 +36,8 @@
   <p class="sub">Unofficial camera menu and effects for the white ImmersionRC PowerPlay, firmware v2.0032.01.</p>
 
   <div class="warn">
-    <b>TESTING ONLY. NOT TRIED ON A REAL DEVICE YET.</b> Flashing modified firmware can brick your PowerPlay. Your own risk, no warranty. Not affiliated with ImmersionRC.<br>
-    <b>POUZE PRO TESTOVÁNÍ. ZATÍM NEVYZKOUŠENO NA SKUTEČNÉM ZAŘÍZENÍ.</b> Může PowerPlay nevratně poškodit. Na vlastní riziko.<br><br>
+    <b>TESTING ONLY.</b> Version 0.5 with live effects has not run on a real device yet (0.4 with menus only has). Flashing modified firmware can brick your PowerPlay. Your own risk, no warranty. Not affiliated with ImmersionRC.<br>
+    <b>POUZE PRO TESTOVÁNÍ.</b> Verze 0.5 s živými efekty ještě na skutečném zařízení neběžela (0.4 jen s menu ano). Může PowerPlay nevratně poškodit. Na vlastní riziko.<br><br>
     Everything runs in your browser. No file is uploaded anywhere.<br><br>
     <b>Read the step by step manual first:</b> <a href="https://github.com/Berwiin/M-powerplay-FX/blob/main/docs/MANUAL.md">English</a> · <a href="https://github.com/Berwiin/M-powerplay-FX/blob/main/docs/NAVOD.md">Česky</a>
   </div>
@@ -47,7 +47,7 @@
     <ol>
       <li>FAT32 SD card, <b>no</b> <code>powerplay.bin</code> on it.</li>
       <li>Create an empty file named exactly <code>DumpNor2SD.bin</code> in the root of the card.</li>
-      <li>Power on. The PowerPlay copies its whole flash (about 8 MB) into that file and stops. Wait a minute, power off.</li>
+      <li>Power on. After a while the screen says the dump is OK and stays like that (green D). The button does not work now: <b>pull the battery</b> to switch off.</li>
       <li>Copy the file to your computer, keep two copies, then <b>delete it from the card</b>.</li>
       <li>Drop it here:</li>
     </ol>
@@ -59,12 +59,10 @@
 
   <section>
     <h2>STEP 1 &nbsp; MAKE THE MODIFIED FIRMWARE</h2>
-    <p>You need the stock <code>powerplay.bin</code> v2.0032.01 for the white PowerPlay (from ImmersionRC). The page checks it byte for byte and refuses anything else.</p>
+    <p>You need the stock <code>powerplay.bin</code> v2.0032.01 for the white PowerPlay (<a href="https://orqafpv.freshdesk.com/support/solutions">original firmware download</a>, section Software &amp; Firmware, <a href="https://orqafpv.freshdesk.com/support/solutions/folders/48000703544">PowerPlay</a>). The page checks it byte for byte and refuses anything else.</p>
     <div class="drop" id="stockDrop">Drop stock <code>powerplay.bin</code> or click</div>
     <input type="file" id="stockFile">
     <div class="out" id="stockOut"></div>
-    <label class="opt"><input type="radio" name="v" value="main" checked> <b>main</b>: camera settings on the Dvr page, Effect menu with 14 entries</label>
-    <label class="opt"><input type="radio" name="v" value="scan"> <b>scan</b>: same, Effect lists the other 10 effects of the chip (for testers)</label>
     <button id="patchBtn" disabled>Download modified powerplay.bin</button>
   </section>
 
@@ -73,8 +71,10 @@
     <ol>
       <li>Only after step 0 says <span class="ok">COMPATIBLE</span>.</li>
       <li>Fully charged PowerPlay, FAT32 card, only <code>powerplay.bin</code> in the root.</li>
-      <li>Power on, let the update finish. Do not switch off or remove the card.</li>
+      <li>Power on, let the update finish (<i>Write ARM Firmware</i> with a progress bar). Do not switch off or remove the card.</li>
       <li>Menu settings reset to defaults. Do not put a file named <code>mcu.bin</code> on the card.</li>
+      <li>In the live picture: wheel down or up = next or previous effect, hold = stronger or weaker. More in the menu, page Dvr.</li>
+      <li>After switching off and on, all effects are off. If something misbehaves, pull the battery and start again.</li>
       <li>To go back, flash the stock <code>powerplay.bin</code> or your restore file the same way.</li>
     </ol>
     <p>Tried it? Please report on <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">GitHub issues</a>. Source and details: <a href="https://github.com/Berwiin/M-powerplay-FX">github.com/Berwiin/M-powerplay-FX</a></p>
@@ -117,8 +117,7 @@
     } catch (e) { $('stockOut').innerHTML = `<span class="bad">${e.message}</span>`; $('patchBtn').disabled = true; }
   });
   $('patchBtn').onclick = async () => {
-    const v = document.querySelector('input[name=v]:checked').value;
-    try { save(await PPFX.patch(stock, v), 'powerplay.bin'); $('stockOut').innerHTML = `<span class="ok">Downloaded modified powerplay.bin (${v}).</span>`; }
+    try { save(await PPFX.patch(stock, 'main'), 'powerplay.bin'); $('stockOut').innerHTML = '<span class="ok">Downloaded modified powerplay.bin (version 0.5).</span>'; }
     catch (e) { $('stockOut').innerHTML = `<span class="bad">${e.message}</span>`; }
   };
 </script>
