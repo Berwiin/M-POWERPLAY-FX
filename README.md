@@ -126,12 +126,6 @@ You need the original `powerplay.bin` **2.0032.01** from the [maker's download p
 
 **Way back:** flash the original `powerplay.bin` in the same manner, or the file the guide makes from your backup.
 
-## Support the project
-
-<p align="center"><a href="https://ko-fi.com/martinfilip"><img src="docs/img/kofi.svg" width="760" alt="This project runs on coffee. Support it on Ko-fi, ko-fi.com/martinfilip"></a></p>
-
-The same code is in the camera: *General, Support Me*. Point your phone at the screen. A star on GitHub or a test report helps too.
-
 ## Tried it?
 
 Please [tell us](https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md), even one line helps. Useful numbers: *General, Speed Info*.
@@ -162,3 +156,11 @@ python3 tools/emutest.py out/powerplay.bin        # runs the patched firmware co
 ## Thanks and licence
 
 Scripts, engine and artwork: MIT, see [LICENSE](LICENSE). Fonts: Saira and Noto Sans SC, both SIL Open Font License. The idea of a wheel and a strength knob comes from camcorder style firmware such as INVIZ REPLAY, all code and pictures here are our own. The PowerPlay firmware belongs to its owners and is not part of this repository.
+
+## Support the project
+
+<p align="center"><a href="https://ko-fi.com/martinfilip"><img src="docs/img/kofi.svg" width="760" alt="This project runs on coffee. Support it on Ko-fi, ko-fi.com/martinfilip"></a></p>
+
+<p align="center">Click the picture or point your phone at the code. The same code is in the camera: <i>General, Support Me</i>.</p>
+
+<h3 align="center"><a href="https://github.com/Berwiin/M-powerplay-FX/stargazers">★</a> &nbsp;A star on GitHub helps too.</h3>

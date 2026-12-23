@@ -207,6 +207,10 @@ Když něco z toho nefunguje, vrať se k originálu (kapitola 6) a napiš nám p
 
 Udělalo ti to radost? Firmware je zadarmo, ale kafe potěší: **[ko-fi.com/martinfilip](https://ko-fi.com/martinfilip)**. QR kód najdeš i v krabičce: *Obecné → Podpoř mě*.
 
+<a href="https://ko-fi.com/martinfilip"><img src="web/kofi-qr.svg" width="150" alt="QR kód na ko-fi.com/martinfilip"></a>
+
+★ [Hvězdička na GitHubu](https://github.com/Berwiin/M-powerplay-FX) taky pomůže.
+
 ---
 
 ## 6. Návrat zpět do původního stavu

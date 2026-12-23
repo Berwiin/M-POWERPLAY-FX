@@ -196,6 +196,10 @@ Recipes with moving pictures are in the [README](../README.md#try-this).
 
 Did it make you happy? The firmware is free, a coffee is welcome: **[ko-fi.com/martinfilip](https://ko-fi.com/martinfilip)**. The QR code is in the camera too: *General → Support Me*.
 
+<a href="https://ko-fi.com/martinfilip"><img src="web/kofi-qr.svg" width="150" alt="QR code for ko-fi.com/martinfilip"></a>
+
+★ [A star on GitHub](https://github.com/Berwiin/M-powerplay-FX) helps too.
+
 ---
 
 ## 6. Go back to the original state

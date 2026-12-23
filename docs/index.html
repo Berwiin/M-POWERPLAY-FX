@@ -69,8 +69,7 @@ aside { position: sticky; top: 24px; }
 .knob { display: flex; align-items: center; justify-content: space-between; margin-top: 20px; gap: 14px; }
 .wheel { width: 92px; height: 34px; border: 0; border-radius: 8px; cursor: pointer; background: repeating-linear-gradient(90deg, #aab1bf 0 3px, #f5f6f8 3px 7px), #ccc; background-position-x: var(--r, 0); box-shadow: inset 12px 0 12px -8px #0006, inset -12px 0 12px -8px #0006; transition: background-position-x .18s; }
 .led { width: 12px; height: 12px; border-radius: 50%; background: #7d2228; } .led.on { background: #ff2b38; box-shadow: 0 0 10px #ff2b38; }
-.coffee { display: grid; grid-template-columns: 40px 1fr auto; gap: 14px; align-items: center; margin-top: 34px; padding: 14px 16px; background: #161b26; color: #e4ebf3; border-radius: 6px; } .coffee p { margin: 0; } .coffee a { background: #ffb21e; color: #101318; font-weight: 700; text-decoration: none; padding: 10px 16px; border-radius: 5px; white-space: nowrap; } .coffee a:hover { background: #ffc557; } .cup { color: #ffb21e; } .cup svg { display: block; width: 40px; height: 40px; }
-@media (max-width: 1240px) { .coffee { grid-template-columns: 40px 1fr; } .coffee a { grid-column: 1 / -1; text-align: center; } }
+.coffee { display: grid; grid-template-columns: 112px 1fr; gap: 10px 20px; align-items: center; margin-top: 34px; padding: 16px; background: #161b26; color: #e4ebf3; border-radius: 6px; } .coffee p { margin: 0; display: flex; gap: 12px; align-items: center; } .coffee .qr { grid-row: 1 / span 2; line-height: 0; } .coffee .go { justify-self: start; background: #ffb21e; color: #101318; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 5px; } .coffee .go:hover { background: #ffc557; } .coffee .star { grid-column: 1 / -1; color: #e4ebf3; text-decoration: none; border-top: 1px solid #38415a; padding-top: 12px; margin-top: 6px; } .coffee .star:hover { color: #ffc557; } .cup { color: #ffb21e; } .cup svg { display: block; width: 34px; height: 34px; }
 footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; display: grid; gap: 6px; } footer p { margin: 0; max-width: 90ch; }
 @media (max-width: 1080px) { .grid { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; } aside { grid-column: 2; grid-row: 1; position: static; max-width: 340px; } nav { grid-row: 1 / span 2; } }
 @media (max-width: 720px) {
@@ -149,7 +148,7 @@ const V = [
     actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
   () => [ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
   () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + (S.lang === 'cs' ? 'NAVOD.md' : 'MANUAL.md') }, t().manual), backBtn()),
-    el('div', { class: 'coffee' }, cup(), el('p', {}, t().kofip), el('a', { href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi))]
+    el('div', { class: 'coffee' }, el('a', { class: 'qr', href: KOFI, target: '_blank', rel: 'noopener' }, el('img', { src: 'web/kofi-qr.svg', alt: 'QR ko-fi.com/martinfilip', width: 112, height: 112 })), el('p', {}, cup(), t().kofip), el('a', { class: 'go', href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi), el('a', { class: 'star', href: REPO, target: '_blank', rel: 'noopener' }, '★ ', t().star))]
 ];
 async function make() {
   if (S.made) return save(S.made, 'powerplay.bin');
