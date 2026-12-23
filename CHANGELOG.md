@@ -1,0 +1,56 @@
+# Changelog
+
+Only what was added or fixed. The newest version is on top.
+
+## v0.9 (23 December 2026)
+
+**New**
+* **Files** is the first tab: list of videos with a preview, play, lock, delete, delete all, free space. The player has a bar in the style of the menu and returns to the list.
+* Up to **five effects** at once.
+* Effects of old Sony, Canon and Panasonic camcorders: Strobe, Flash, Slow Shutter, Delay, 4, 9 and 16 pictures, Still in Picture, Ball, Cube, Flag, Colour Mask, Lumi Key, Art, Pastel, Oil Paint, Relief, Slim, Stretch, Funhouse.
+* **Bad Tape**: Tracking, Rewind, Fast Forward, Dropouts, Crumpled, Dirty Heads.
+* **Disturbance**: digital glitches or tape noise that come by themselves, every time different. You choose how often and how strong.
+* **Clip Fade**: ten ways to open and close a clip.
+* **Start picture** that runs through a few effects. Your own one can be put in with the web guide.
+* **Start Melody**: twenty well known tunes, or off.
+* RGB histogram and a **sound level** in dB for left and right.
+* New REC sign and recording time, each of them can be moved or switched off.
+* **Auto Power Off** after 1 to 60 minutes without a picture and without a button.
+* Slider for the **transparency** of the menu.
+* Page with the version, QR code and link to this project.
+* Film styles Super 8 and Home Movie.
+
+**Better**
+* Film, glitch and tape look much closer to the real thing, without blocks.
+* All texts of the menu have the same size.
+* The wheel turned to the right always means more, also on sliders and for the strength of an effect.
+* Start and stop beeps are no longer in the video.
+* The histogram is not shown when no camera is connected.
+
+**Fixed**
+* Wrong colours of the menu, QR code that let the picture shine through.
+
+## v0.8 (23 December 2026)
+
+* Sliders for strength, brightness, contrast, saturation, vignette, zoom, microphone and bitrate.
+* Icons in the corner carry the number of the effect.
+* Language, colours and all settings of the camera stay after switching off. Remember Effects decides about the effects.
+* Frame Zoom.
+* Support Me with a QR code.
+
+## v0.7 (23 December 2026)
+
+* New menu with tabs, the picture changes while you scroll.
+* Beeps at the start and at the end of a recording.
+* CRT television, softer old film, frames in 4:3.
+
+## v0.6 (22 December 2026)
+
+* 29 effects with styles, three at once.
+* Frames, titles, seven languages, colours of the menu.
+* Bitrate, 30P / 60P, microphone in dB, histogram.
+* Step by step guide in the browser.
+
+## v0.5 (22 December 2026)
+
+* First version with our own live effects, switched with the wheel.

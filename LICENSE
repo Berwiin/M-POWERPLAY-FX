@@ -1,0 +1,37 @@
+M-POWERPLAY-FX licence
+Copyright (c) 2026 Martin Filip (Berwiin). All rights reserved.
+
+M-POWERPLAY-FX is free to use, but it is not open source.
+
+"The Work" means everything in this repository and in its releases: the web
+guide, the effect engine and its data in compiled form, the menu, the frames,
+pictures, videos, texts and manuals.
+
+You may, free of charge:
+  1. download the Work and make modified firmware for your own devices with it,
+  2. use these devices for anything, also for paid work. The videos you record
+     are yours,
+  3. change the titles and the start picture in the web guide,
+  4. share links to this repository and show the Work in reviews and videos.
+
+Without written permission you may not:
+  1. change the Work or parts of it, or make other works from it,
+  2. publish, mirror or hand on the Work or firmware made with it,
+  3. sell the Work, or devices with the Work installed on them,
+  4. take code, data, pictures or texts out of the Work and use them elsewhere,
+  5. remove or change the name of the author, the links or this licence.
+
+If you want any of this, or if you want something changed, write to the author:
+https://github.com/Berwiin/M-POWERPLAY-FX/issues
+
+Things that belong to others:
+  * Fonts: Saira and Noto Sans SC, SIL Open Font License 1.1. Their licence
+    texts are part of this repository, their terms are not limited by this one.
+  * The firmware of the ImmersionRC PowerPlay belongs to its owners. It is not
+    part of the Work. This project is not affiliated with ImmersionRC.
+  * Versions up to 0.8 were published under the MIT licence. This licence is
+    for version 0.9 and everything after it.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. MODIFIED FIRMWARE
+CAN DAMAGE A DEVICE. YOU USE THE WORK AT YOUR OWN RISK. THE AUTHOR IS NOT LIABLE
+FOR ANY DAMAGE THAT COMES FROM USING IT OR FROM NOT BEING ABLE TO USE IT.

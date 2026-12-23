@@ -1,6 +1,6 @@
 ---
 name: Test report
-about: Report how PowerPlay FX behaved on a real device
+about: Report how M-POWERPLAY-FX behaved on a real device
 title: "[Test] "
 labels: test-report
 ---
@@ -8,7 +8,7 @@ labels: test-report
 **Device:** white ImmersionRC PowerPlay / other:
 **Firmware before (General > Firmware Version):**
 **Did the guide say your backup matches:**
-**Version flashed (0.6 or 0.8):**
+**Version flashed (0.6, 0.8 or 0.9):**
 
 **If the menu shows "FX: ...", what exactly:**
 

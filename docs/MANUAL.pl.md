@@ -1,9 +1,9 @@
-# M-powerplay-FX: instrukcja krok po kroku
+# M-POWERPLAY-FX: instrukcja krok po kroku
 
 <b>Wybierz język:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <b>Polski</b> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Przez wszystkie kroki przeprowadzi cię **[przewodnik](https://berwiin.github.io/M-powerplay-FX/?lang=pl)**. Tutaj są szczegóły. **Wersja 0.6 działa na prawdziwym białym PowerPlayu.** Wersja 0.8 przeszła wszystkie testy w emulatorze, na urządzeniu nikt jej jeszcze nie potwierdził.
+> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki. Tu są szczegóły. **Wersja 0.8 działa na prawdziwym białym PowerPlayu.** Wersja 0.9 przeszła wszystkie testy w emulatorze, na urządzeniu nikt jej jeszcze nie potwierdził.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Robisz to na własne ryzyko. Projekt nie jest związany z firmą ImmersionRC.
@@ -34,7 +34,7 @@
 | **Karta microSD 32 GB lub mniejsza** | Musi być w **FAT32**. Formatowanie ją kasuje, więc nie trzymaj na niej nic ważnego. |
 | **Czytnik kart SD** | Do kopiowania plików. |
 | **Ładowarka lub naładowana bateria** | Podczas aktualizacji nie może zabraknąć zasilania. |
-| **Przewodnik** | W [przeglądarce](https://berwiin.github.io/M-powerplay-FX/?lang=pl) (każdy system, także telefon) albo jako plik [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) do pracy bez internetu (Windows, macOS). |
+| **Przewodnik** | W [przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl) (każdy system, także telefon) albo jako plik [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) do pracy bez internetu (Windows, macOS). |
 
 > [!TIP]
 > W Windows włącz rozszerzenia plików: w Eksploratorze **Wyświetl → Pokaż → Rozszerzenia nazw plików**. Inaczej plik może nazywać się `DumpNor2SD.bin.txt`, a ty tego nie zauważysz.
@@ -111,7 +111,8 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 1. Krok z oryginalnym firmware: przeciągnij oryginalny `powerplay.bin` v2.0032.01. Jeśli strona powie, że to inny plik, masz inną wersję albo już zmieniony.
 2. Krok z tytułami: 30 linijek, które możesz pokazać na obrazie. Zmień je w dowolnym języku, wybierz czcionkę albo zostaw.
-3. Ostatni krok: jedno kliknięcie i zapisuje się nowy `powerplay.bin`.
+3. Krok **Obraz startowy**: co zobaczysz po włączeniu. Zostaw nasz albo upuść tam własny obraz.
+4. Ostatni krok: jedno kliknięcie i zapisuje się nowy `powerplay.bin`.
 
 > [!NOTE]
 > Przewodnik działa tylko w twojej przeglądarce, nic nie jest wysyłane.
@@ -145,7 +146,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 1. Czy PowerPlay się uruchamia i pokazuje obraz na żywo?
 2. Po aktualizacji ustawienia wracają do domyślnych. Sprawdź **datę, godzinę i jakość wideo**.
-3. Efekty ładują się około sekundy po obrazie, a z nimi nowe menu: siedem ikon po lewej, obok wiersze. Jeśli otworzy się oryginalne niebieskie menu z wierszem **FX: ...**, efekty się nie załadowały i urządzenie działa jak oryginał. Przyślij mi proszę ten tekst.
+3. Najpierw pojawia się obraz startowy z kilkoma efektami (każdy przycisk go pomija), potem obraz na żywo. W menu jest osiem ikon po lewej i wiersze obok. Jeśli otworzy się oryginalne niebieskie menu z wierszem **FX: ...**, efekty się nie wczytały i kamera działa jak oryginał. Wyślij mi proszę ten tekst.
 4. **Ustaw swój język:** ostatnia zakładka (koło zębate), pierwszy wiersz **Language → Polski**. Możesz go zmienić w każdej chwili.
 5. Zacznij od czegoś lekkiego: *Efekt 1* → *Czarno-białe*. Nagraj krótki klip i odtwórz go. Potem próbuj innych.
 
@@ -153,14 +154,14 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 | W obrazie na żywo | Co się stanie |
 |---|---|
-| Kółko w dół | następny efekt |
-| Kółko w górę | poprzedni efekt |
-| Przytrzymanie kółka w górę | mocniej |
-| Przytrzymanie kółka w dół | słabiej |
+| Kółko w prawo | następny efekt |
+| Kółko w lewo | poprzedni efekt |
+| Przytrzymaj kółko w prawo | mocniej |
+| Przytrzymaj kółko w lewo | słabiej |
 | Przytrzymanie kółka zaraz po włączeniu | start bez zapamiętanych efektów |
 
 * Nazwa efektu pojawia się na chwilę na ekranie, nie trafia do nagrania.
-* Efekty, kolory, ramki i tytuły widać **na ekranie i w nagraniu**. Histogram, ikony i informację o prędkości tylko na ekranie.
+* Efekty, kolory, ramki, tytuły, zakłócenia i początki klipów widać **na ekranie i w nagraniu**. Histogram, poziom dźwięku, ikony, REC, czas i informacja o szybkości tylko na ekranie.
 * Jeśli kółko ci przeszkadza: *Ogólne* → *Kółko*.
 * **Ustawienia urządzenia zostają zawsze:** język, kolory, ikony, dźwięki, mikrofon, bitrate i tak dalej.
 * **Przy efektach decydujesz sam:** *Ogólne* → *Pamiętaj efekty*.
@@ -180,26 +181,35 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka pokazuje, co jest teraz ustawione. Menu otwiera się tam, gdzie skończyłeś. Kropka przy ikonie zakładki oznacza, że coś w niej jest włączone.
 
-**Suwaki** otwierają się jako pasek na dole, więc widzisz cały obraz. Kółko w górę to więcej, w dół mniej, naciśnięcie potwierdza, wstecz przywraca starą wartość.
+**Suwaki** otwierają się jako pasek na dole, więc widzisz cały obraz. Kółko w prawo to więcej, w lewo mniej, naciśnij, aby potwierdzić, wstecz przywraca starą wartość.
 
-**Ikony na obrazie.** Róg pokazuje, co jest włączone. Numer 1, 2 lub 3 na ikonie to numer efektu w menu. Wybierz róg albo je wyłącz: *Ogólne* → *Ikony*.
+**Ikony na obrazie.** Róg pokazuje, co jest włączone. Liczba od 1 do 5 na ikonie to numer efektu w menu. Wybierz róg albo je wyłącz: *Wyświetlacz* → *Ikony*.
 
 **Ramki kamer, telefonu i telewizora** mają *Zoom ramki*: od całego urządzenia po samą ramkę wokół jego ekranu.
 
 | Zakładka | Co w niej jest |
 |---|---|
-| **Efekty** | trzy efekty jeden na drugim, styl i siła tuż pod każdym, automatyczna zmiana, wyłącz wszystko |
+| **Pliki** | twoje filmy z podglądem: odtwórz, zablokuj, usuń. Oryginalny odtwarzacz, usuń wszystko, format, wolne miejsce |
+| **Efekty** | pięć efektów jeden na drugim, styl i siła zaraz pod każdym, automatyczna zmiana, wyłącz wszystko |
 | **Obraz** | kolory, jasność, kontrast, nasycenie, winieta, zoom |
-| **Nakładki** | ramka i jej zoom, ekran telewizora na wszystkim, znaki na obrazie (REC, czas, wizjer, pasy), tytuł, jego styl i miejsce |
+| **Nakładki** | ramka i jej zoom, ekran telewizora na wszystkim, znaki na obrazie, losowe zakłócenia, początek i koniec klipu, tytuł, jego styl i miejsce |
 | **Nagrywanie** | tryb, jakość, bitrate, 60P/50P lub 30P/25P, długość klipu, timelapse. Bitrate i klatki liczą się od następnego nagrania |
-| **Dźwięk** | nagrywanie dźwięku, mikrofon w dB, sygnał na początku i na końcu, przypomnienie podczas nagrywania, dźwięk przycisków |
-| **Karta SD** | odtwarzanie, formatowanie |
-| **Ogólne** | język, kolory menu, ikony, histogram, kółko, pamiętaj efekty, zegar, prędkość, wersja, wesprzyj mnie (kod QR), reset |
+| **Dźwięk** | nagrywanie dźwięku, mikrofon w dB, sygnały, przypomnienie w trakcie nagrania, dźwięk klawiszy, melodia startowa |
+| **Wyświetlacz** | ikony, histogram (także w RGB), poziom dźwięku w dB, miejsce na REC i czas nagrania, informacja o szybkości |
+| **Ogólne** | język, kolory i przezroczystość menu, kółko, pamiętaj efekty, pokaz startowy, automatyczne wyłączanie, zegar, wersja z kodem QR, wesprzyj mnie, reset |
 
-**Sygnały.** Dwa krótkie oznaczają początek, jeden długi koniec. W zakładce *Dźwięk* wybierzesz inne i od razu je usłyszysz.
+**Pliki.** Najnowszy film jest na górze. Naciśnij na nim kółko i wybierz *Odtwórz*, *Zablokuj* albo *Usuń*. Zablokowany film przetrwa *Usuń wszystko*. Po wyjściu z odtwarzacza wracasz do listy.
+
+**Sygnały.** Dwa krótkie oznaczają start, jeden długi koniec. Słychać je przed początkiem i po końcu nagrania, więc nie ma ich w filmie. W zakładce *Dźwięk* wybierzesz inny i od razu go usłyszysz.
+
+**Zakłócenia.** Cyfrowe błędy albo szum z taśmy pojawiają się same i za każdym razem wyglądają inaczej. *Jak często* sięga od kilku sekund do kilku minut, na przykład co 5 do 15 s, a *Jak mocne* to suwak.
+
+**Histogram i poziom dźwięku.** Po lewej ciemne, po prawej jasne. Czerwony słupek na prawym końcu oznacza przepaloną biel, na lewym utraconą czerń. Poziom dźwięku ma skalę jak w kamerze: zielony jest dobry, żółty głośny, czerwony to za dużo.
+
+**Automatyczne wyłączanie.** *Ogólne* → *Auto wyłącz.*. Po wybranym czasie bez obrazu z kamery i bez przycisków PowerPlay sam się wyłącza. Ostrzega dziesięć sekund wcześniej i nigdy nie robi tego podczas nagrywania.
 
 > [!TIP]
-> Trzy efekty naraz to dużo pracy dla układu. Gdy nie nadąża, liczy mniej linii albo tylko co drugą klatkę. **30P / 25P** daje mu dwa razy więcej czasu. Ile to kosztuje, pokaże *Ogólne* → *Info szybkości*, przyślij mi proszę te liczby.
+> Pięć efektów naraz to dużo pracy dla układu. Gdy nie nadąża, liczy mniej linii albo tylko co drugi obraz. **30P / 25P** daje mu dwa razy więcej czasu. *Wyświetlacz* → *Info szybkości* pokazuje, ile to kosztuje, wyślij mi proszę te liczby.
 
 ### 5.6 Co wypróbować
 
@@ -253,7 +263,7 @@ Obie możliwości wgrywa się dokładnie tak jak w rozdziale 5.
 
 **Obraz się zacina, zamarza albo efekt sprawia kłopoty**
 * Wyjmij baterię i włącz ponownie. Gdy *Pamiętaj efekty* jest włączone, przytrzymaj kółko zaraz po włączeniu.
-* Napisz mi, jaki to był efekt i co pokazuje *Ogólne* → *Info szybkości*.
+* Napisz, który to był efekt i co pokazuje *Wyświetlacz* → *Info szybkości*.
 
 **PowerPlay nie uruchamia się po instalacji (czarny ekran)**
 1. **Nie panikuj i jeszcze niczego nie rozkręcaj.**
@@ -267,7 +277,7 @@ Obie możliwości wgrywa się dokładnie tak jak w rozdziale 5.
 
 **Coś innego albo życzenie? Napisz do mnie na GitHubie, wystarczy kilka słów:**
 
-<b><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Zgłoś problem</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Poproś o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Napisz, jak poszło</a></b>
+<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Zgłoś problem</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Poproś o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Napisz, jak poszło</a></b>
 
 ---
 
@@ -295,4 +305,4 @@ Obie możliwości wgrywa się dokładnie tak jak w rozdziale 5.
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/pl/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/pl/star.svg" width="760" alt="Gwiazdka na GitHubie też pomaga."></a></p>
+<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/pl/star.svg" width="760" alt="Gwiazdka na GitHubie też pomaga."></a></p>

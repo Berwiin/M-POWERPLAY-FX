@@ -1,9 +1,9 @@
-# M-powerplay-FX: návod krok za krokem
+# M-POWERPLAY-FX: návod krok za krokem
 
 <b>Vyber si jazyk:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Všechny kroky tě provede **[webový průvodce](https://berwiin.github.io/M-powerplay-FX/?lang=cs)**. Tady je totéž podrobněji. **Verze 0.6 běží na skutečném bílém PowerPlayi.** Verze 0.8 prošla všemi testy v emulátoru, na zařízení ji zatím nikdo nepotvrdil.
+> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** tě provede všemi kroky. Tady jsou podrobnosti. **Verze 0.8 běží na skutečném bílém PowerPlayi.** Verze 0.9 prošla všemi testy v emulátoru, na zařízení ji zatím nikdo nepotvrdil.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Děláš to na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD karta, 32 GB nebo menší** | Musí být na **FAT32**. Formátování ji smaže, takže na ní nesmí být nic důležitého. |
 | **Čtečka SD karet** | Na kopírování souborů. |
 | **Nabíječka nebo nabitá baterie** | Během aktualizace se nesmí vypnout napájení. |
-| **Průvodce** | Na [webu](https://berwiin.github.io/M-powerplay-FX/?lang=cs) (každý systém včetně telefonu), nebo jako soubor [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) pro práci bez internetu (Windows, macOS). |
+| **Průvodce** | Na [webu](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs) (každý systém včetně telefonu), nebo jako soubor [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) pro práci bez internetu (Windows, macOS). |
 
 > [!TIP]
 > Na Windows si zapni přípony souborů: v Průzkumníkovi **Zobrazit → Zobrazit → Přípony názvů souborů**. Jinak se snadno stane, že soubor bude ve skutečnosti `DumpNor2SD.bin.txt` a nic nebude fungovat.
@@ -111,7 +111,8 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 1. Krok **Originální firmware**: přetáhni originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený.
 2. Krok **Titulky**: 30 nápisů, které půjde pustit do obrazu. Přepiš je v jakémkoli jazyce, vyber písmo, nebo je nech.
-3. Krok **Výroba firmwaru**: jedno kliknutí a uloží se nový `powerplay.bin`.
+3. Krok **Úvodní obrázek**: co uvidíš po zapnutí. Nech náš, nebo tam přetáhni vlastní obrázek.
+4. Krok **Výroba firmwaru**: jedno kliknutí a uloží se nový `powerplay.bin`.
 
 > [!NOTE]
 > Průvodce běží jen v tvém prohlížeči, nic se nikam neodesílá.
@@ -145,7 +146,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 1. Naběhne PowerPlay a vidíš živý obraz?
 2. Nastavení se po aktualizaci vrací na výchozí hodnoty. Zkontroluj **datum, čas a kvalitu videa**.
-3. Asi sekundu po obraze se načtou efekty a s nimi nové menu: vlevo sedm ikon, vedle nich řádky. Kdyby se otevřelo původní modré menu a v něm řádek **FX: ...**, efekty se nenačetly a krabička funguje jako originál. Pošli mi ten text.
+3. Nejdřív se ukáže úvodní obrázek s pár efekty (kterékoli tlačítko ho přeskočí), pak živý obraz. V menu je vlevo osm ikon a vedle nich řádky. Když se místo toho otevře původní modré menu s řádkem **FX: ...**, efekty se nenačetly a krabička funguje jako originál. Pošli mi prosím ten text.
 4. **Nastav si jazyk:** poslední záložka (ozubené kolečko), první řádek **Language → Čeština**. Změnit ho můžeš kdykoli.
 5. Nejdřív zkus něco lehkého: *Efekt 1* → *Černobílá*. Nahraj krátké video a pusť si ho. Potom zkoušej další.
 
@@ -153,14 +154,14 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 | V živém obraze | Co se stane |
 |---|---|
-| Kolečko dolů | další efekt |
-| Kolečko nahoru | předchozí efekt |
-| Podržet kolečko nahoru | silnější efekt |
-| Podržet kolečko dolů | slabší efekt |
+| Kolečko doprava | další efekt |
+| Kolečko doleva | předchozí efekt |
+| Podržet kolečko doprava | silnější efekt |
+| Podržet kolečko doleva | slabší efekt |
 | Podržet kolečko hned po zapnutí | nastartuje bez zapamatovaných efektů |
 
 * Název efektu se na chvíli ukáže na displeji, do nahrávky se nedostane.
-* Efekty, barvy, rámečky a titulky jsou vidět **na displeji i v nahrávce**. Histogram, ikony a informace o rychlosti jen na displeji.
+* Efekty, barvy, rámečky, titulky, rušení i začátky klipů jsou vidět **na displeji i v nahrávce**. Histogram, úroveň zvuku, ikony, REC, časomíra a info o rychlosti jen na displeji.
 * Kdyby ti kolečko překáželo: *Obecné* → *Kolečko*.
 * **Nastavení krabičky zůstane vždycky:** jazyk, barvy, ikony, zvuky, mikrofon, datový tok a tak dál.
 * **U efektů si vybereš sám:** *Obecné* → *Pamatovat efekty*.
@@ -180,26 +181,35 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka značí, co je právě nastavené. Menu se otevře tam, kde jsi skončil. Tečka u ikony záložky znamená, že je v ní něco zapnuté.
 
-**Posuvníky** se otevřou jako proužek dole, takže vidíš celý obraz. Kolečko nahoru přidává, dolů ubírá, stisk potvrdí, zpět vrátí původní hodnotu.
+**Posuvníky** se otevřou jako proužek dole, takže vidíš celý obraz. Kolečko doprava je víc, doleva míň, stisknutím potvrdíš, zpět vrátí původní hodnotu.
 
-**Ikony na obraze.** V rohu vidíš, co je zapnuté. Číslo 1, 2 nebo 3 na ikoně je číslo efektu v menu. Roh si vybereš, nebo je vypneš: *Obecné* → *Ikony*.
+**Ikony v obraze.** V rohu vidíš, co je zapnuté. Číslo 1 až 5 na ikoně je číslo efektu v menu. Roh si vybereš, nebo je vypneš: *Displej* → *Ikony*.
 
 **Rámečky kamer, telefonu a televize** mají *Přiblížení*: od celého přístroje až po samotný rámeček kolem jeho displeje.
 
 | Záložka | Co v ní je |
 |---|---|
-| **Efekty** | tři efekty na sobě, pod každým hned jeho styl a síla, automatické střídání, vypnout vše |
+| **Soubory** | tvoje videa s náhledem: přehrát, zamknout, smazat. Původní přehrávač, smazat vše, formát, volné místo |
+| **Efekty** | pět efektů na sobě, styl a síla hned pod každým, automatické střídání, vypnout vše |
 | **Obraz** | barvy, jas, kontrast, sytost, vinětace, zoom |
-| **Překryvy** | rámeček a jeho přiblížení, obrazovka televize přes všechno, značky na obraze (REC, čas, hledáček, pruhy), titulek a jeho styl a místo |
+| **Překryvy** | rámeček a jeho přiblížení, obrazovka televize přes všechno, nápisy v obraze, náhodné rušení, začátek a konec klipu, titulek, jeho styl a místo |
 | **Nahrávání** | režim, kvalita, datový tok, 60P/50P nebo 30P/25P, délka klipu, časosběr. Datový tok a snímky platí od další nahrávky |
-| **Zvuk** | nahrávání zvuku, mikrofon v dB, pípnutí na startu a na konci, připomínka při nahrávání, pípání tlačítek |
-| **Karta SD** | přehrávání, formátování |
-| **Obecné** | jazyk, barvy menu, ikony, histogram, kolečko, pamatovat efekty, čas, info o rychlosti, verze, podpoř mě (QR kód), reset |
+| **Zvuk** | nahrávání zvuku, mikrofon v dB, pípání, připomínka při nahrávání, pípání tlačítek, znělka při startu |
+| **Displej** | ikony, histogram (i v RGB), úroveň zvuku v dB, místo pro REC a časomíru, info o rychlosti |
+| **Obecné** | jazyk, barvy a průhlednost menu, kolečko, pamatovat efekty, úvodní show, automatické vypnutí, hodiny, verze s QR kódem, podpoř mě, reset |
 
-**Pípání.** Dvě krátká pípnutí znamenají začátek, jedno dlouhé konec. V záložce *Zvuk* si vybereš jiné a hned ho uslyšíš.
+**Soubory.** Nejnovější video je nahoře. Stiskni na něm kolečko a vyber *Přehrát*, *Zamknout* nebo *Smazat*. Zamčené video přežije i *Smazat vše*. Když odejdeš z přehrávače, jsi zpátky v seznamu.
+
+**Pípání.** Dvě krátká znamenají start, jedno dlouhé konec. Ozvou se před začátkem nahrávání a po jeho konci, takže ve videu nejsou. V záložce *Zvuk* si vybereš jiné a hned ho uslyšíš.
+
+**Rušení.** Digitální glitch nebo šum z kazety přijde sám a pokaždé vypadá jinak. *Jak často* jde od pár vteřin po několik minut, třeba každých 5 až 15 s, a *Jak silné* je posuvník.
+
+**Histogram a úroveň zvuku.** Vlevo je tma, vpravo světlo. Červený sloupec úplně vpravo znamená vypálenou bílou, úplně vlevo ztracenou černou. Úroveň zvuku má stupnici jako na kameře: zelená je v pořádku, žlutá je hlasitá, červená už moc.
+
+**Automatické vypnutí.** *Obecné* → *Automat. vypnutí*. Po zvolené době bez obrazu z kamery a bez tlačítek se PowerPlay sám vypne. Deset vteřin předtím tě upozorní a při nahrávání to nikdy neudělá.
 
 > [!TIP]
-> Tři efekty najednou jsou pro čip hodně práce. Když nestíhá, počítá méně řádků nebo jen každý druhý snímek. **30P / 25P** mu dá dvakrát víc času. Kolik to stojí, ukáže *Obecné* → *Info o rychlosti*, tahle čísla mi prosím pošli.
+> Pět efektů najednou je pro čip hodně práce. Když nestíhá, počítá míň řádků nebo jen každý druhý snímek. **30P / 25P** mu dá dvakrát víc času. *Displej* → *Info o rychlosti* ukáže, kolik to stojí, pošli mi prosím ta čísla.
 
 ### 5.6 Co zkusit
 
@@ -253,7 +263,7 @@ Obě možnosti se nahrávají úplně stejně jako instalace v kapitole 5.
 
 **Obraz se seká, zamrzl nebo efekt zlobí**
 * Vytáhni baterii a znovu zapni. Když máš zapnuté *Pamatovat efekty*, podrž hned po zapnutí kolečko.
-* Napiš mi, který efekt to byl a co ukazuje *Obecné* → *Info o rychlosti*.
+* Napiš mi, který efekt to byl a co ukazuje *Displej* → *Info o rychlosti*.
 
 **Po instalaci PowerPlay nenaběhne (černá obrazovka)**
 1. **Nepanikař a nic nerozebírej.**
@@ -267,7 +277,7 @@ Obě možnosti se nahrávají úplně stejně jako instalace v kapitole 5.
 
 **Něco jiného, nebo máš přání? Napiš mi na GitHub, stačí pár slov:**
 
-<b><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Nahlásit problém</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Požádat o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Napsat, jak to dopadlo</a></b>
+<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Nahlásit problém</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Požádat o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Napsat, jak to dopadlo</a></b>
 
 ---
 
@@ -295,4 +305,4 @@ Obě možnosti se nahrávají úplně stejně jako instalace v kapitole 5.
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/cs/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/cs/star.svg" width="760" alt="Hvězdička na GitHubu taky pomůže."></a></p>
+<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/cs/star.svg" width="760" alt="Hvězdička na GitHubu taky pomůže."></a></p>

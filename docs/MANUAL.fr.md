@@ -1,9 +1,9 @@
-# M-powerplay-FX : manuel pas à pas
+# M-POWERPLAY-FX : manuel pas à pas
 
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-powerplay-FX/?lang=fr)** t’accompagne à chaque étape. Ici se trouvent les détails. **La version 0.6 tourne sur un vrai PowerPlay blanc.** La version 0.8 a réussi tous les tests dans l’émulateur, mais personne ne l’a encore confirmée sur un appareil.
+> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes. Cette page donne les détails. **La version 0.8 tourne sur un vrai PowerPlay blanc.** La 0.9 a passé tous les tests dans l’émulateur, personne ne l’a encore confirmée sur un appareil.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -34,7 +34,7 @@
 | **Carte microSD de 32 Go ou moins** | Elle doit être en **FAT32**. Le formatage l’efface, donc rien d’important dessus. |
 | **Lecteur de cartes SD** | Pour copier les fichiers. |
 | **Chargeur ou batterie chargée** | Le courant ne doit pas être coupé pendant la mise à jour. |
-| **Le guide** | Sur le [web](https://berwiin.github.io/M-powerplay-FX/?lang=fr) (tous les systèmes, téléphone compris) ou sous forme de fichier [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) pour travailler sans internet (Windows, macOS). |
+| **Le guide** | Sur le [web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr) (tous les systèmes, téléphone compris) ou sous forme de fichier [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) pour travailler sans internet (Windows, macOS). |
 
 > [!TIP]
 > Sous Windows, affiche les extensions : dans l’Explorateur, **Affichage → Afficher → Extensions de noms de fichiers**. Sinon un fichier peut s’appeler `DumpNor2SD.bin.txt` sans que tu le voies.
@@ -111,7 +111,8 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié.
 2. Étape des titres : 30 lignes à mettre dans l’image. Change les dans n’importe quelle langue, choisis la police ou laisse les.
-3. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
+3. Étape **Image de départ** : ce que tu vois à l’allumage. Garde la nôtre ou dépose ta propre image.
+4. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
 
 > [!NOTE]
 > Le guide tourne seulement dans ton navigateur, rien n’est envoyé.
@@ -145,7 +146,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 1. Le PowerPlay démarre et montre l’image en direct ?
 2. Après une mise à jour, les réglages reviennent aux valeurs par défaut. Vérifie **la date, l’heure et la qualité vidéo**.
-3. Les effets se chargent environ une seconde après l’image, et le nouveau menu avec eux : sept icônes à gauche, les lignes à côté. Si le menu bleu d’origine s’ouvre avec une ligne **FX: ...**, les effets ne sont pas chargés et l’appareil fonctionne comme l’original. Envoie moi ce texte, s’il te plaît.
+3. D’abord vient l’image de départ avec quelques effets (n’importe quel bouton la passe), puis l’image en direct. Dans le menu il y a huit icônes à gauche et les lignes à côté. Si le menu bleu d’origine s’ouvre avec une ligne **FX: ...**, les effets ne se sont pas chargés et la caméra fonctionne comme l’originale. Envoie-moi ce texte, s’il te plaît.
 4. **Règle ta langue :** dernier onglet (l’engrenage), première ligne **Language → Français**. Tu peux la changer à tout moment.
 5. Commence par quelque chose de léger : *Effet 1* → *Noir et blanc*. Enregistre un petit clip et regarde le. Essaie ensuite les autres.
 
@@ -153,14 +154,14 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 | Dans l’image en direct | Résultat |
 |---|---|
-| Molette vers le bas | effet suivant |
-| Molette vers le haut | effet précédent |
-| Maintenir la molette vers le haut | plus fort |
-| Maintenir la molette vers le bas | plus doux |
+| Molette à droite | effet suivant |
+| Molette à gauche | effet précédent |
+| Maintenir la molette à droite | plus fort |
+| Maintenir la molette à gauche | plus doux |
 | Maintenir la molette juste après l’allumage | démarre sans les effets retenus |
 
 * Le nom de l’effet s’affiche un instant à l’écran, il n’est pas enregistré.
-* Effets, couleurs, cadres et titres se voient **à l’écran et dans l’enregistrement**. Histogramme, icônes et infos de vitesse, seulement à l’écran.
+* Effets, couleurs, cadres, titres, parasites et fondus se voient **à l’écran et dans l’enregistrement**. Histogramme, niveau du son, icônes, REC, durée et vitesse seulement à l’écran.
 * Si la molette te gêne : *Général* → *Molette*.
 * **Les réglages de l’appareil restent toujours :** langue, couleurs, icônes, sons, micro, débit, etc.
 * **Pour les effets, c’est toi qui décides :** *Général* → *Garder les effets*.
@@ -180,26 +181,35 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de confirmer. Le point marque le réglage actuel. Le menu s’ouvre là où tu l’as laissé. Un point sur l’icône d’un onglet signifie que quelque chose y est actif.
 
-**Les curseurs** s’ouvrent en bande en bas, tu vois toute l’image. Molette vers le haut pour plus, vers le bas pour moins, appui pour confirmer, retour pour reprendre l’ancienne valeur.
+**Les curseurs** s’ouvrent en bande en bas, tu vois donc toute l’image. Molette à droite c’est plus, à gauche moins, appuie pour confirmer, retour rend l’ancienne valeur.
 
-**Icônes sur l’image.** Le coin montre ce qui est actif. Le numéro 1, 2 ou 3 sur l’icône est celui de l’effet dans le menu. Choisis le coin ou coupe les : *Général* → *Icônes*.
+**Icônes sur l’image.** Le coin montre ce qui est actif. Le chiffre de 1 à 5 sur une icône est le numéro de l’effet dans le menu. Choisis le coin ou éteins-les : *Affichage* → *Icônes*.
 
 **Les cadres des caméras, du téléphone et de la télé** ont *Zoom du cadre* : de l’appareil entier au seul cadre de son écran.
 
 | Onglet | Ce qu’il contient |
 |---|---|
-| **Effets** | trois effets superposés, chacun avec son style et son intensité juste en dessous, changement automatique, tout couper |
+| **Fichiers** | tes vidéos avec aperçu : lire, verrouiller, supprimer. Le lecteur d’origine, tout supprimer, formater, espace libre |
+| **Effets** | cinq effets superposés, style et force juste en dessous de chacun, changement automatique, tout éteindre |
 | **Image** | couleurs, luminosité, contraste, saturation, vignettage, zoom |
-| **Habillages** | cadre et son zoom, écran de télé par dessus tout, signes sur l’image (REC, heure, viseur, bandes), titre avec style et place |
+| **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip, titre avec style et position |
 | **Enregistrer** | mode, qualité, débit, 60P/50P ou 30P/25P, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
-| **Son** | enregistrement du son, micro en dB, bip au début et à la fin, rappel pendant l’enregistrement, bip des touches |
-| **Carte SD** | lecture, formatage |
-| **Général** | langue, couleurs du menu, icônes, histogramme, molette, garder les effets, horloge, vitesse, version, soutiens-moi (code QR), réinitialiser |
+| **Son** | enregistrement du son, micro en dB, bips, rappel pendant l’enregistrement, bip des touches, mélodie de départ |
+| **Affichage** | icônes, histogramme (aussi en RGB), niveau du son en dB, place de REC et de la durée, info vitesse |
+| **Général** | langue, couleurs et transparence du menu, molette, garder les effets, intro, arrêt automatique, horloge, version avec code QR, soutiens-moi, réinitialiser |
 
-**Bips.** Deux courts pour le début, un long pour la fin. Dans l’onglet *Son*, tu en choisis d’autres et tu les entends aussitôt.
+**Fichiers.** La vidéo la plus récente est en haut. Appuie sur la molette et choisis *Lire*, *Verrouiller* ou *Supprimer*. Une vidéo verrouillée survit à *Tout supprimer*. En quittant le lecteur tu reviens à la liste.
+
+**Bips.** Deux courts signifient début, un long signifie fin. Ils sonnent avant le début et après la fin de l’enregistrement, ils ne sont donc pas dans la vidéo. Choisis-en un autre dans l’onglet *Son* et tu l’entends tout de suite.
+
+**Parasites.** Des défauts numériques ou du bruit de bande arrivent tout seuls, chaque fois différents. *Fréquence* va de quelques secondes à quelques minutes, par exemple toutes les 5 à 15 s, et *Force* est un curseur.
+
+**Histogramme et niveau du son.** À gauche le sombre, à droite le clair. Une barre rouge tout à droite signifie un blanc brûlé, tout à gauche un noir perdu. Le niveau du son a les repères d’un caméscope : vert c’est bien, jaune c’est fort, rouge c’est trop.
+
+**Arrêt automatique.** *Général* → *Arrêt auto*. Après le temps choisi sans image de caméra et sans bouton, le PowerPlay s’éteint tout seul. Il prévient dix secondes avant et ne le fait jamais pendant un enregistrement.
 
 > [!TIP]
-> Trois effets à la fois, c’est beaucoup de travail pour la puce. Quand elle ne suit plus, elle calcule moins de lignes ou une image sur deux. **30P / 25P** lui donne deux fois plus de temps. *Général* → *Info vitesse* montre ce que ça coûte, envoie moi ces chiffres, s’il te plaît.
+> Cinq effets à la fois, c’est beaucoup de travail pour la puce. Quand elle ne suit plus, elle calcule moins de lignes ou seulement une image sur deux. **30P / 25P** lui donne deux fois plus de temps. *Affichage* → *Info vitesse* montre ce que ça coûte, envoie-moi ces chiffres, s’il te plaît.
 
 ### 5.6 À essayer
 
@@ -253,7 +263,7 @@ Les deux solutions s’installent exactement comme au chapitre 5.
 
 **L’image saccade, se fige ou un effet pose problème**
 * Retire la batterie et rallume. Si *Garder les effets* est activé, maintiens la molette juste après l’allumage.
-* Dis moi quel effet c’était et ce qu’affiche *Général* → *Info vitesse*.
+* Dis-moi quel effet c’était et ce que montre *Affichage* → *Info vitesse*.
 
 **Le PowerPlay ne démarre plus après l’installation (écran noir)**
 1. **Pas de panique et ne l’ouvre pas encore.**
@@ -267,7 +277,7 @@ Les deux solutions s’installent exactement comme au chapitre 5.
 
 **Autre chose, ou une envie ? Écris moi sur GitHub, quelques mots suffisent :**
 
-<b><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Signaler un problème</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Demander un effet</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Raconter comment ça s’est passé</a></b>
+<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Signaler un problème</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Demander un effet</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Raconter comment ça s’est passé</a></b>
 
 ---
 
@@ -295,4 +305,4 @@ Les deux solutions s’installent exactement comme au chapitre 5.
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/fr/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/fr/star.svg" width="760" alt="Une étoile sur GitHub aide aussi."></a></p>
+<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/fr/star.svg" width="760" alt="Une étoile sur GitHub aide aussi."></a></p>

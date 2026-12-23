@@ -1,9 +1,9 @@
-# M-powerplay-FX: Handbuch Schritt für Schritt
+# M-POWERPLAY-FX: Handbuch Schritt für Schritt
 
 <b>Wähle deine Sprache:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Die **[Web-Anleitung](https://berwiin.github.io/M-powerplay-FX/?lang=de)** führt dich durch alle Schritte. Hier stehen die Einzelheiten. **Version 0.6 läuft auf einem echten weißen PowerPlay.** Version 0.8 hat alle Tests im Emulator bestanden, auf einem Gerät hat sie noch niemand bestätigt.
+> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte. Hier stehen die Einzelheiten. **Version 0.8 läuft auf einem echten weißen PowerPlay.** Version 0.9 hat alle Tests im Emulator bestanden, auf einem Gerät hat sie noch niemand bestätigt.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du machst das auf eigenes Risiko. Keine Verbindung zu ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD-Karte, 32 GB oder kleiner** | Muss **FAT32** sein. Formatieren löscht sie, also nichts Wichtiges darauf lassen. |
 | **SD-Kartenleser** | Zum Kopieren der Dateien. |
 | **Ladegerät oder geladener Akku** | Während des Updates darf der Strom nicht ausfallen. |
-| **Die Anleitung** | Im [Web](https://berwiin.github.io/M-powerplay-FX/?lang=de) (jedes System, auch am Handy) oder als Datei [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) für die Arbeit ohne Internet (Windows, macOS). |
+| **Die Anleitung** | Im [Web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de) (jedes System, auch am Handy) oder als Datei [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) für die Arbeit ohne Internet (Windows, macOS). |
 
 > [!TIP]
 > Schalte unter Windows die Dateiendungen ein: im Explorer **Anzeigen → Einblenden → Dateinamenerweiterungen**. Sonst heißt eine Datei schnell `DumpNor2SD.bin.txt`, ohne dass du es merkst.
@@ -111,7 +111,8 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 1. Schritt zur originalen Firmware: Zieh die originale `powerplay.bin` v2.0032.01 hinein. Meldet die Seite eine andere Datei, hast du eine andere Version oder eine geänderte.
 2. Schritt zu den Titeln: 30 Zeilen, die du ins Bild setzen kannst. Ändere sie in jeder Sprache, wähle die Schrift oder lass sie so.
-3. Letzter Schritt: ein Klick und die neue `powerplay.bin` wird gespeichert.
+3. Schritt **Startbild**: was du nach dem Einschalten siehst. Behalte unseres oder zieh ein eigenes Bild hinein.
+4. Letzter Schritt: ein Klick und die neue `powerplay.bin` wird gespeichert.
 
 > [!NOTE]
 > Die Anleitung läuft nur in deinem Browser, nichts wird hochgeladen.
@@ -145,7 +146,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 1. Startet der PowerPlay und zeigt das Live-Bild?
 2. Nach einem Update stehen die Einstellungen auf Standard. Prüfe **Datum, Uhrzeit und Videoqualität**.
-3. Etwa eine Sekunde nach dem Bild laden die Effekte und mit ihnen das neue Menü: links sieben Symbole, daneben die Zeilen. Öffnet sich das blaue Originalmenü mit einer Zeile **FX: ...**, wurden die Effekte nicht geladen und das Gerät arbeitet wie das Original. Schick mir bitte diesen Text.
+3. Zuerst kommt das Startbild mit ein paar Effekten (jede Taste überspringt es), dann das Livebild. Im Menü sind links acht Symbole und daneben die Zeilen. Öffnet sich das originale blaue Menü mit einer Zeile **FX: ...**, wurden die Effekte nicht geladen und das Gerät arbeitet wie das Original. Schick mir bitte diesen Text.
 4. **Stell deine Sprache ein:** letzter Reiter (Zahnrad), erste Zeile **Language → Deutsch**. Du kannst sie jederzeit ändern.
 5. Fang mit etwas Leichtem an: *Effekt 1* → *Schwarzweiß*. Nimm einen kurzen Clip auf und spiel ihn ab. Dann probier die anderen.
 
@@ -153,14 +154,14 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 | Im Live-Bild | Ergebnis |
 |---|---|
-| Rad nach unten | nächster Effekt |
-| Rad nach oben | vorheriger Effekt |
-| Rad nach oben halten | stärker |
-| Rad nach unten halten | schwächer |
+| Rad nach rechts | nächster Effekt |
+| Rad nach links | vorheriger Effekt |
+| Rad rechts halten | stärker |
+| Rad links halten | schwächer |
 | Rad direkt nach dem Einschalten halten | startet ohne die gemerkten Effekte |
 
 * Der Name des Effekts erscheint kurz auf dem Bildschirm, er wird nicht aufgenommen.
-* Effekte, Farben, Rahmen und Titel sind **auf dem Bildschirm und in der Aufnahme** zu sehen. Histogramm, Symbole und Tempo-Info nur auf dem Bildschirm.
+* Effekte, Farben, Rahmen, Titel, Störungen und Clip-Blenden sind **auf dem Bildschirm und in der Aufnahme** zu sehen. Histogramm, Tonpegel, Symbole, REC, Zeit und Tempo-Info nur auf dem Bildschirm.
 * Wenn dich das Rad stört: *Allgemein* → *Rad*.
 * **Die Einstellungen des Geräts bleiben immer:** Sprache, Farben, Symbole, Töne, Mikrofon, Bitrate und so weiter.
 * **Bei den Effekten entscheidest du:** *Allgemein* → *Effekte merken*.
@@ -180,26 +181,35 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bestätigst. Der Punkt zeigt, was gerade eingestellt ist. Das Menü öffnet dort, wo du aufgehört hast. Ein Punkt am Symbol eines Reiters heißt, dass darin etwas an ist.
 
-**Schieberegler** öffnen sich als Streifen unten, so siehst du das ganze Bild. Rad nach oben ist mehr, nach unten weniger, Drücken bestätigt, Zurück stellt den alten Wert her.
+**Schieberegler** öffnen sich als Streifen unten, so siehst du das ganze Bild. Rad rechts ist mehr, links weniger, drücken bestätigt, zurück stellt den alten Wert wieder her.
 
-**Symbole im Bild.** Die Ecke zeigt, was an ist. Die Nummer 1, 2 oder 3 am Symbol ist die Nummer des Effekts im Menü. Ecke wählen oder ausschalten: *Allgemein* → *Symbole*.
+**Symbole im Bild.** Die Ecke zeigt, was an ist. Die Zahl 1 bis 5 auf einem Symbol ist die Nummer des Effekts im Menü. Wähle die Ecke oder schalte sie aus: *Anzeige* → *Symbole*.
 
 **Rahmen mit Kamera, Telefon oder Fernseher** haben *Rahmen-Zoom*: vom ganzen Gerät bis nur zum Rahmen um seinen Bildschirm.
 
 | Reiter | Was drin ist |
 |---|---|
-| **Effekte** | drei Effekte übereinander, Stil und Stärke direkt darunter, automatischer Wechsel, alles aus |
+| **Dateien** | deine Videos mit Vorschau: abspielen, sperren, löschen. Der Original-Player, alles löschen, formatieren, freier Platz |
+| **Effekte** | fünf Effekte übereinander, Stil und Stärke direkt darunter, automatischer Wechsel, alles aus |
 | **Bild** | Farben, Helligkeit, Kontrast, Sättigung, Vignette, Zoom |
-| **Einblendungen** | Rahmen und sein Zoom, Fernsehbild über allem, Zeichen im Bild (REC, Zeit, Sucher, Balken), Titel mit Stil und Platz |
+| **Einblendungen** | Rahmen und sein Zoom, Bildschirm eines Fernsehers über allem, Zeichen im Bild, zufällige Störungen, Anfang und Ende eines Clips, Titel mit Stil und Position |
 | **Aufnahme** | Modus, Qualität, Bitrate, 60P/50P oder 30P/25P, Cliplänge, Zeitraffer. Bitrate und Bildrate gelten ab der nächsten Aufnahme |
-| **Ton** | Tonaufnahme, Mikrofon in dB, Ton am Anfang und am Ende, Erinnerung während der Aufnahme, Tastenton |
-| **SD-Karte** | Wiedergabe, Formatieren |
-| **Allgemein** | Sprache, Menüfarben, Symbole, Histogramm, Rad, Effekte merken, Uhr, Tempo-Info, Version, unterstütze mich (QR-Code), Zurücksetzen |
+| **Ton** | Tonaufnahme, Mikrofon in dB, Pieptöne, Erinnerung bei der Aufnahme, Tastenton, Startmelodie |
+| **Anzeige** | Symbole, Histogramm (auch in RGB), Tonpegel in dB, Platz für REC und Aufnahmezeit, Tempo-Info |
+| **Allgemein** | Sprache, Farben und Transparenz des Menüs, Rad, Effekte merken, Startshow, automatisches Ausschalten, Uhr, Version mit QR-Code, unterstütze mich, zurücksetzen |
 
-**Töne.** Zwei kurze bedeuten Start, ein langer bedeutet Ende. Im Reiter *Ton* wählst du andere und hörst sie sofort.
+**Dateien.** Das neueste Video steht oben. Drück das Rad auf einem Video und wähle *Abspielen*, *Sperren* oder *Löschen*. Ein gesperrtes Video übersteht *Alle löschen*. Verlässt du den Player, bist du wieder in der Liste.
+
+**Pieptöne.** Zwei kurze bedeuten Start, ein langer Stopp. Sie klingen vor dem Beginn und nach dem Ende der Aufnahme, sind also nicht im Video. Wähle im Reiter *Ton* einen anderen, du hörst ihn sofort.
+
+**Störungen.** Digitale Fehler oder Bandrauschen kommen von selbst und sehen jedes Mal anders aus. *Wie oft* reicht von wenigen Sekunden bis zu einigen Minuten, zum Beispiel alle 5 bis 15 s, und *Wie stark* ist ein Regler.
+
+**Histogramm und Tonpegel.** Links ist dunkel, rechts hell. Ein roter Balken ganz rechts bedeutet ausgebranntes Weiß, ganz links verlorenes Schwarz. Der Tonpegel hat die Skala eines Camcorders: Grün ist gut, Gelb laut, Rot zu viel.
+
+**Automatisches Ausschalten.** *Allgemein* → *Abschaltung*. Nach der gewählten Zeit ohne Kamerabild und ohne Taste schaltet sich der PowerPlay selbst aus. Zehn Sekunden vorher warnt er dich, während einer Aufnahme passiert es nie.
 
 > [!TIP]
-> Drei Effekte gleichzeitig sind viel Arbeit für den Chip. Kommt er nicht nach, berechnet er weniger Zeilen oder nur jedes zweite Bild. **30P / 25P** gibt ihm doppelt so viel Zeit. Was es kostet, zeigt *Allgemein* → *Tempo-Info*, schick mir bitte diese Zahlen.
+> Fünf Effekte auf einmal sind viel Arbeit für den Chip. Kommt er nicht mit, rechnet er weniger Zeilen oder nur jedes zweite Bild. **30P / 25P** gibt ihm doppelt so viel Zeit. *Anzeige* → *Tempo-Info* zeigt, was es kostet, schick mir bitte diese Zahlen.
 
 ### 5.6 Was du probieren kannst
 
@@ -253,7 +263,7 @@ Beide Wege werden genauso aufgespielt wie in Kapitel 5.
 
 **Das Bild ruckelt, friert ein oder ein Effekt macht Ärger**
 * Akku herausnehmen und neu starten. Ist *Effekte merken* an, halte direkt nach dem Einschalten das Rad.
-* Schreib mir, welcher Effekt es war und was *Allgemein* → *Tempo-Info* zeigt.
+* Schreib mir, welcher Effekt es war und was *Anzeige* → *Tempo-Info* zeigt.
 
 **Der PowerPlay startet nach dem Aufspielen nicht (schwarzer Bildschirm)**
 1. **Keine Panik und noch nichts aufschrauben.**
@@ -267,7 +277,7 @@ Beide Wege werden genauso aufgespielt wie in Kapitel 5.
 
 **Etwas anderes oder ein Wunsch? Schreib mir auf GitHub, ein paar Worte genügen:**
 
-<b><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Problem melden</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Effekt wünschen</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Erzählen, wie es lief</a></b>
+<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Problem melden</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Effekt wünschen</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Erzählen, wie es lief</a></b>
 
 ---
 
@@ -295,4 +305,4 @@ Beide Wege werden genauso aufgespielt wie in Kapitel 5.
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/de/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/de/star.svg" width="760" alt="Ein Stern auf GitHub hilft auch."></a></p>
+<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/de/star.svg" width="760" alt="Ein Stern auf GitHub hilft auch."></a></p>

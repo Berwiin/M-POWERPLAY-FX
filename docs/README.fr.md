@@ -1,6 +1,6 @@
 <div align="center">
 
-# M-powerplay-FX
+<h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
 
 **Effets en direct, rendus de film, cadres et titres pour le PowerPlay blanc d’ImmersionRC.**<br>
 À l’écran et dans l’enregistrement, à changer avec la molette.
@@ -9,9 +9,9 @@
 
 <img src="img/fr/demo.webp" width="480" alt="Les effets changent l’un après l’autre">
 
-### [Ouvrir le guide pas à pas](https://berwiin.github.io/M-powerplay-FX/?lang=fr)
+### [Ouvrir le guide pas à pas](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)
 
-[Manuel](MANUAL.fr.md) &nbsp;|&nbsp; [Télécharger](https://github.com/Berwiin/M-powerplay-FX/releases) &nbsp;|&nbsp; [Soutenir](https://ko-fi.com/martinfilip)
+[Manuel](MANUAL.fr.md) &nbsp;|&nbsp; [Télécharger](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Soutenir](https://ko-fi.com/martinfilip)
 
 </div>
 
@@ -19,8 +19,8 @@
 > **Tu peux changer la langue partout.** Cette page : les liens en haut. Le guide web : les boutons en haut. Le menu de l’appareil : *Général* → *Langue*.
 
 > [!NOTE]
-> **Ça marche.** La version 0.6 a été installée sur un vrai PowerPlay blanc le 22 décembre 2026 : effets, cadres, titres, langues et enregistrement sont confirmés sur l’appareil.
-> **La version 0.8** apporte un nouveau menu avec curseurs, des icônes numérotées, des bips, un écran cathodique et un meilleur film, et elle garde ta langue et tes couleurs (la 0.6 et la 0.7 les oublient). Elle réussit tous les tests dans l’émulateur de processeur, mais personne ne l’a encore confirmée sur un appareil. Le guide crée la version 0.8. Pour jouer la sécurité, prends la [v0.6](https://github.com/Berwiin/M-powerplay-FX/releases/tag/v0.6).
+> **Ça marche.** La version 0.8 tourne sur un vrai PowerPlay blanc.
+> **La version 0.9 est nouvelle :** tes vidéos avec aperçu, cinq effets à la fois, les effets des vieux caméscopes, un film et une bande plus réalistes, une image de départ, histogramme RGB, niveau du son et plus encore ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, personne ne l’a encore confirmée sur un appareil. Pour jouer la sécurité, prends la [v0.8](https://berwiin.github.io/M-POWERPLAY-FX/v0.8.html).
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu l’utilises à tes risques, sans garantie. Fais la sauvegarde de l’étape 2 du guide, elle prend trois minutes. Aucun lien avec ImmersionRC.
@@ -29,25 +29,31 @@
 
 Trois clips, douze recettes. Chacune demande quelques tours de molette.
 
-**Au skatepark** ([vidéo](https://berwiin.github.io/M-powerplay-FX/video/skate.mp4))
+**Au skatepark** ([vidéo](https://berwiin.github.io/M-POWERPLAY-FX/video/skate.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-skate-1.webp" width="100%" alt="Cassette de skate années 90"><br><b>Cassette de skate années 90</b><br><sub>Effet 1: <i>Œil de poisson</i><br>Effet 2: <i>VHS</i>, Intensité 3<br>Couleurs: <i>Rétro 90</i><br>Cadre: <i>Caméscope 90</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-2.webp" width="100%" alt="Lignes de néon"><br><b>Lignes de néon</b><br><sub>Effet 1: <i>Néon</i>, Intensité 8</sub></td><td width="25%" valign="top"><img src="img/tip-skate-3.webp" width="100%" alt="BD"><br><b>BD</b><br><sub>Effet 1: <i>Dessin</i><br>Style: <i>BD</i><br>Couleurs: <i>Vif</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-4.webp" width="100%" alt="Été en 8 mm"><br><b>Été en 8 mm</b><br><sub>Effet 1: <i>Pellicule</i><br>Cadre: <i>Film 8 mm</i><br>Vignettage: <i>3</i></sub></td></tr></table>
 
-**Vol de nuit** ([vidéo](https://berwiin.github.io/M-powerplay-FX/video/city.mp4))
+**Vol de nuit** ([vidéo](https://berwiin.github.io/M-POWERPLAY-FX/video/city.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-city-1.webp" width="100%" alt="Rêve de néon"><br><b>Rêve de néon</b><br><sub>Effet 1: <i>Halo</i><br>Couleurs: <i>Vif</i><br>À l'image: <i>Bandes cinéma</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-2.webp" width="100%" alt="Caméra thermique"><br><b>Caméra thermique</b><br><sub>Effet 1: <i>Thermique</i><br>Style: <i>Arc-en-ciel</i><br>À l'image: <i>Viseur</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-3.webp" width="100%" alt="Kaléidoscope"><br><b>Kaléidoscope</b><br><sub>Effet 1: <i>Kaléidoscope</i><br>Style: <i>6 parts</i><br>Couleurs: <i>Vif</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-4.webp" width="100%" alt="Vieux tube"><br><b>Vieux tube</b><br><sub>Effet 1: <i>Glitch</i>, Intensité 3<br>Effet 2: <i>Télé CRT</i></sub></td></tr></table>
 
-**L’arrivée du train** ([vidéo](https://berwiin.github.io/M-powerplay-FX/video/train.mp4))
+**L’arrivée du train** ([vidéo](https://berwiin.github.io/M-POWERPLAY-FX/video/train.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-train-1.webp" width="100%" alt="8 mm, chaud"><br><b>8 mm, chaud</b><br><sub>Effet 1: <i>Pellicule</i><br>Style: <i>Chaud</i><br>Cadre: <i>Film 8 mm</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-2.webp" width="100%" alt="Télé en noir et blanc"><br><b>Télé en noir et blanc</b><br><sub>Cadre: <i>Vieille télé</i><br>Zoom du cadre: <i>4</i><br>Écran: <i>Télé N&B</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-3.webp" width="100%" alt="Film muet"><br><b>Film muet</b><br><sub>Effet 1: <i>Vieux film</i><br>Style: <i>Muet</i><br>Cadre: <i>Film années 50</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-4.webp" width="100%" alt="Film qui brûle, attends un peu"><br><b>Film qui brûle, attends un peu</b><br><sub>Cadre: <i>Film qui brûle</i></sub></td></tr></table>
 
-Les trois scènes sont modélisées et calculées pour ce projet ([sources](https://github.com/Berwiin/M-powerplay-FX/blob/main/assets/demo)), puis passées dans le même moteur que celui de l’appareil.
+Les trois scènes sont modélisées et rendues pour ce projet, puis passées dans le même moteur que celui de la caméra.
 
-## 30 effets, jusqu’à trois à la fois
+## 37 effets, jusqu’à cinq à la fois
 
-![30 effets, jusqu’à trois à la fois](img/fr/effects.webp)
+![37 effets, jusqu’à cinq à la fois](img/fr/effects.webp)
 
-Choisis *Effet 1*, *Effet 2* et *Effet 3*, ils se superposent. Chaque effet a ses styles et sa propre intensité sur un curseur de 1 à 10, et il peut changer tout seul (*Effets auto*) après quelques secondes ou à chaque clip.
+Choisis de *Effet 1* à *Effet 5* et ils se superposent. Chaque effet a ses styles et sa propre force sur un curseur de 1 à 10, et il peut changer tout seul (*Effets auto*) après quelques secondes ou à chaque clip.
+
+## Ce que savaient faire les caméscopes des années 90
+
+![Ce que savaient faire les caméscopes des années 90](img/fr/camcorder.webp)
+
+Les effets numériques des vieux caméscopes Sony, Canon et Panasonic, refaits de zéro : photos comme des diapositives, traînées et obturateur lent, jusqu’à 16 images à la fois, l’image sur une boule, un cube ou un drapeau, couleurs à travers un masque, pastel, peinture à l’huile et visages étirés.
 
 <table><tr><td width="50%">
 
@@ -83,7 +89,11 @@ Le film tourne à 16 ou 24 images par seconde, avec du grain, de la poussière, 
 
 ![Zoom du cadre](img/fr/zoom.webp)
 
-<p align="center"><img src="img/burning.webp" width="32%" alt="Film qui brûle"> <img src="img/fr/title.webp" width="32%" alt="Titre"> <img src="img/glitch.webp" width="32%" alt="Glitch"></p>
+## Une bande jamais deux fois pareille
+
+*Parasites* ajoute au hasard des défauts numériques ou le bruit d’une bande usée, chaque fois différents. Tu décides à quel rythme, par exemple toutes les 5 à 15 secondes, et avec quelle force. *Fondu du clip* ouvre et ferme chaque clip : noir, mosaïque, zigzag, faisceau et plus.
+
+<p align="center"><img src="img/disturbance.webp" width="32%" alt="Parasites"> <img src="img/burning.webp" width="32%" alt="Film qui brûle"> <img src="img/glitch.webp" width="32%" alt="Glitch"></p>
 
 ## Tes propres titres
 
@@ -91,15 +101,23 @@ Le film tourne à 16 ou 24 images par seconde, avec du grain, de la poussière, 
 
 Écris 30 lignes dans le guide web, dans n’importe quelle langue et avec la police de ton choix. Dans le menu, tu choisis la ligne, l’un des 12 styles et la place.
 
+## Ça commence par ton image
+
+À l’allumage, une image de départ passe par quelques effets. Dans le guide web tu peux mettre la tienne. L’une de vingt mélodies connues peut l’accompagner.
+
+<p align="center"><img src="img/start.webp" width="32%" alt="Ça commence par ton image"> <img src="img/fr/title.webp" width="32%" alt="Titre"> <img src="img/cube.webp" width="32%" alt="Boule et cube"></p>
+
 ## Un menu fait pour la molette
 
 <p align="center"><img src="img/fr/walk.webp" width="480" alt="Un menu fait pour la molette"></p>
 
-Sept onglets dans l’ordre où tu en as besoin. Le style et l’intensité sont juste sous leur effet. Quand tu défiles, l’image change aussitôt, retour l’annule. Le menu s’ouvre là où tu l’as laissé.
+**Tes vidéos.** Le premier onglet est la liste de tes vidéos avec un aperçu. Lis, verrouille, supprime et vois la place qui reste. La barre du lecteur a le même style que le menu.
 
-**Des curseurs** pour l’intensité, la luminosité, le contraste, la saturation, le vignettage, le zoom, le micro et le débit. Juste une bande en bas, tu vois ce que tu fais.
+Huit onglets dans l’ordre où tu en as besoin. Style et force sont juste sous leur effet. En défilant, l’image change tout de suite, retour la rend. Le menu s’ouvre là où tu l’as laissé.
 
-**Des icônes numérotées.** Le coin de l’écran montre ce qui est actif, et le numéro 1, 2 ou 3 sur l’icône est celui de l’effet dans le menu. Mets les dans le coin que tu veux ou coupe les. Elles ne sont jamais enregistrées.
+**Curseurs** pour la force, la luminosité, le contraste, la saturation, le vignettage, le zoom, le micro, le débit et la transparence du menu. Molette à droite, c’est toujours plus. Juste une bande en bas, tu vois donc ce que tu fais.
+
+**Icônes avec numéros.** Le coin de l’écran montre ce qui est actif, et le chiffre de 1 à 5 sur une icône est le numéro de l’effet dans le menu. Mets-les dans n’importe quel coin ou éteins-les. Elles ne sont jamais enregistrées.
 
 ![Un menu fait pour la molette](img/fr/menu.webp)
 
@@ -112,18 +130,22 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sept langues, 
 | **Débit** | 4, 8, 16, 24, 30 Mbps ou d’origine |
 | **Images/s** | 60P / 50P ou 30P / 25P |
 | **Micro** | de +18 à −18 dB, muet, automatique |
-| **Image** | 12 rendus, luminosité, contraste, saturation, vignettage, zoom jusqu’à 4×, histogramme |
+| **Niveau du son** | gauche et droite en dB avec vert, jaune et rouge, comme sur un caméscope |
+| **Histogramme** | luminosité ou RGB, en rouge le blanc brûlé et le noir perdu |
+| **Signe REC** | REC et la durée, chacun où tu veux |
+| **Image** | 12 looks, luminosité, contraste, saturation, vignettage, zoom jusqu’à 4× |
 | **À l'image** | REC, heure, PLAY, rembobinage, viseur, bandes cinéma, tiers |
-| **Bip début** | deux courts = enregistre, un long = fin. Ou choisis le tien |
-| **Molette** | en direct : tourner = effet, maintenir = intensité |
-| **Tout couper** | tout couper d’un coup |
+| **Bip début** | deux courts = enregistre, un long = fin. Toi tu les entends, la vidéo non |
+| **Molette** | dans l’image en direct : tourner = effet, maintenir = force |
+| **Arrêt auto** | après 1 à 60 minutes sans image et sans bouton |
+| **Tout couper** | tout éteindre d’un coup |
 
 **Ce qu’il retient.** Langue, couleurs, icônes, bips, débit, micro et autres réglages restent toujours. Pour les effets, les cadres et les titres, c’est toi qui décides : *Général* → *Garder les effets*. Par défaut c’est coupé, chaque démarrage est propre. Si un effet retenu pose problème, maintiens la molette juste après l’allumage et il démarre sans lui.
 
 ## Comment l’obtenir
 
-1. Ouvre le **[guide](https://berwiin.github.io/M-powerplay-FX/?lang=fr)** et avance pas à pas : sauvegarde, vérification, titres, firmware, installation.
-2. Pas d’internet à l’atelier ? Télécharge [`M-powerplay-FX-patcher.html`](https://github.com/Berwiin/M-powerplay-FX/blob/main/M-powerplay-FX-patcher.html) et ouvre le d’un double clic. Le même guide, hors ligne, sous Windows et macOS.
+1. Ouvre le **[guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** et avance pas à pas : sauvegarde, vérification, tes titres, image de départ, firmware, installation.
+2. Pas d’internet à l’atelier ? Télécharge [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) et ouvre le d’un double clic. Le même guide, hors ligne, sous Windows et macOS.
 
 Il te faut le `powerplay.bin` d’origine **2.0032.01** depuis la [page du fabricant](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Il ne fait pas partie de ce projet. Le guide ajoute les effets à ta copie dans le navigateur, rien n’est envoyé.
 
@@ -138,13 +160,13 @@ Il te faut le `powerplay.bin` d’origine **2.0032.01** depuis la [page du fabri
 
 Quelque chose ne marche pas, ou il te manque un effet, un cadre ou une langue ? N’hésite pas à m’écrire ici sur GitHub. Clique, écris quelques mots et envoie. En anglais ou dans ta langue, les deux me vont.
 
-<h3 align="center"><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Signaler un problème</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Demander un effet</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Raconter comment ça s’est passé</a></h3>
+<h3 align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Signaler un problème</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Demander un effet</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Raconter comment ça s’est passé</a></h3>
 
-[Pour les développeurs (en anglais)](../README.md)
+[Ce qui change dans le firmware (en anglais)](../README.md#what-is-changed-in-the-firmware)
 
 ## Merci et licence
 
-Scripts, moteur et graphismes : MIT, voir [LICENSE](https://github.com/Berwiin/M-powerplay-FX/blob/main/LICENSE). Polices : Saira et Noto Sans SC, toutes deux SIL Open Font License. L’idée de la molette et de l’intensité vient de firmwares façon caméscope comme INVIZ REPLAY, tout le code et toutes les images ici sont les nôtres. Le firmware du PowerPlay appartient à ses propriétaires et ne fait pas partie de ce dépôt.
+**Gratuit à télécharger et à utiliser, mais pas open source.** Tu peux l’installer dans tes appareils et faire ce que tu veux de tes vidéos. Tu ne peux pas le modifier, le vendre ni le republier. Tu veux un changement, ou l’utiliser ailleurs ? Écris-moi. Le texte exact est dans [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Polices : Saira et Noto Sans SC, toutes deux SIL Open Font License. L’idée de la molette et de la force vient de firmwares façon caméscope comme INVIZ REPLAY, tout le code et les images ici sont les nôtres. Le firmware du PowerPlay appartient à ses propriétaires et ne fait pas partie de ce dépôt.
 
 ## Soutiens le projet
 
@@ -152,4 +174,4 @@ Scripts, moteur et graphismes : MIT, voir [LICENSE](https://github.com/Berwiin/M
 
 <p align="center">Clique sur l’image ou vise le code avec ton téléphone. Le même code est dans l’appareil : <i>Général</i> → <i>Soutiens-moi</i>.</p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/fr/star.svg" width="760" alt="Une étoile sur GitHub aide aussi."></a></p>
+<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/fr/star.svg" width="760" alt="Une étoile sur GitHub aide aussi."></a></p>

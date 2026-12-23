@@ -1,9 +1,9 @@
-# M-powerplay-FX: step by step manual
+# M-POWERPLAY-FX: step by step manual
 
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-powerplay-FX/?lang=en)** takes you through all steps. This page has the details. **Version 0.6 runs on a real white PowerPlay.** Version 0.8 passed all tests in the emulator, nobody has confirmed it on a device yet.
+> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps. This page has the details. **Version 0.8 runs on a real white PowerPlay.** Version 0.9 passed all tests in the emulator, nobody has confirmed it on a device yet.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD card, 32 GB or smaller** | Must be **FAT32**. Formatting erases it, so nothing important on it. |
 | **SD card reader** | To copy files. |
 | **Charger or a charged battery** | Power must not drop during an update. |
-| **The guide** | On the [web](https://berwiin.github.io/M-powerplay-FX/?lang=en) (any system, phones too), or as the file [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) for work without internet (Windows, macOS). |
+| **The guide** | On the [web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en) (any system, phones too), or as the file [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) for work without internet (Windows, macOS). |
 
 > [!TIP]
 > On Windows turn on file name extensions: File Explorer, **View → Show → File name extensions**. Otherwise a file can end up as `DumpNor2SD.bin.txt` without you noticing.
@@ -111,7 +111,8 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one.
 2. Step **Titles**: 30 lines you can put on the picture. Change them in any language, choose the lettering, or leave them.
-3. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
+3. Step **Start picture**: what you see when you switch the camera on. Keep ours or drop your own picture there.
+4. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
 
 > [!NOTE]
 > The guide runs only in your browser, nothing is uploaded.
@@ -145,7 +146,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 1. Does the PowerPlay start and show the live picture?
 2. Settings return to defaults after an update. Check **date, time and video quality**.
-3. The effects load about a second after the picture, and the new menu with them: seven icons on the left, rows beside them. If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send me that text.
+3. First comes the start picture with a few effects (any button skips it), then the live picture. In the menu there are eight icons on the left and rows beside them. If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send me that text.
 4. **Set your language:** the last tab (the gear), first row **Language**. You can change it any time.
 5. Start with something light: *Effect 1* → *B&W*. Record a short clip and play it back. Then try the others.
 
@@ -153,14 +154,14 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 | In the live picture | Result |
 |---|---|
-| Wheel down | next effect |
-| Wheel up | previous effect |
-| Hold the wheel up | stronger |
-| Hold the wheel down | weaker |
+| Wheel right | next effect |
+| Wheel left | previous effect |
+| Hold the wheel right | stronger |
+| Hold the wheel left | weaker |
 | Hold the wheel right after switching on | starts without the remembered effects |
 
 * The name of the effect shows on the screen for a moment, it is not recorded.
-* Effects, colours, frames and titles are visible **on the screen and in the recording**. Histogram, icons and speed info only on the screen.
+* Effects, colours, frames, titles, disturbance and clip fades are visible **on the screen and in the recording**. Histogram, sound level, icons, REC, time and speed info only on the screen.
 * To switch the wheel function off: *General* → *Wheel*.
 * **The settings of the camera always stay:** language, colours, icons, sounds, microphone, bitrate and so on.
 * **For the effects you decide:** *General* → *Remember Effects*.
@@ -180,26 +181,35 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. The menu opens where you left it. A dot at the icon of a tab means that something in it is on.
 
-**Sliders** open as a strip at the bottom, so you see the whole picture. Wheel up is more, down is less, press to confirm, back restores the old value.
+**Sliders** open as a strip at the bottom, so you see the whole picture. Wheel right is more, left is less, press to confirm, back restores the old value.
 
-**Icons on the picture.** The corner shows what is on. The number 1, 2 or 3 on an icon is the number of the effect in the menu. Choose the corner or switch them off: *General* → *Icons*.
+**Icons on the picture.** The corner shows what is on. The number 1 to 5 on an icon is the number of the effect in the menu. Choose the corner or switch them off: *Display* → *Icons*.
 
 **Frames of cameras, the phone and the TV** have *Frame Zoom*: from the whole device to only the frame around its screen.
 
 | Tab | What is in it |
 |---|---|
-| **Effects** | three effects on top of each other, with style and strength right below each, automatic changes, everything off |
+| **Files** | your videos with a preview: play, lock, delete. The original player, delete all, format, free space |
+| **Effects** | five effects on top of each other, with style and strength right below each, automatic changes, everything off |
 | **Picture** | colours, brightness, contrast, saturation, vignette, zoom |
-| **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture (REC, time, viewfinder, bars), title with its style and place |
+| **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture, random disturbance, start and end of a clip, title with its style and place |
 | **Recording** | mode, quality, bitrate, 60P/50P or 30P/25P, clip time, time lapse. Bitrate and frame rate count from the next recording |
-| **Sound** | sound recording, microphone in dB, beep at the start and at the end, reminder while recording, button beep |
-| **SD Card** | playback, format |
-| **General** | language, menu colours, icons, histogram, wheel, remember effects, clock, speed info, version, support me (QR code), reset |
+| **Sound** | sound recording, microphone in dB, beeps, reminder while recording, button beep, start melody |
+| **Display** | icons, histogram (also in RGB), sound level in dB, place of REC and of the recording time, speed info |
+| **General** | language, colours and transparency of the menu, wheel, remember effects, start show, automatic power off, clock, version with a QR code, support me, reset |
 
-**Beeps.** Two short ones mean start, one long means stop. Pick another one in the tab *Sound* and you hear it at once.
+**Files.** The newest video is on top. Press the wheel on a video and choose *Play*, *Lock* or *Delete*. A locked video survives *Delete All*. When you leave the player you are back in the list.
+
+**Beeps.** Two short ones mean start, one long means stop. They sound before the recording begins and after it ends, so they are not in the video. Pick another one in the tab *Sound* and you hear it at once.
+
+**Disturbance.** Digital glitches or noise from a tape come by themselves, every time different. *How Often* goes from every few seconds to every few minutes, for example every 5 to 15 s, and *How Strong* is a slider.
+
+**Histogram and sound level.** Left is dark, right is bright. A red bar at the right end means burnt out white, at the left end lost black. The sound level has the marks of a camcorder: green is fine, yellow is loud, red is too much.
+
+**Automatic power off.** *General* → *Auto Power Off*. After the chosen time without a camera picture and without a button the PowerPlay switches itself off. Ten seconds before that it warns you, and it never does so while recording.
 
 > [!TIP]
-> Three effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30P / 25P** gives it twice the time. *General* → *Speed Info* shows what it costs, please send me these numbers.
+> Five effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30P / 25P** gives it twice the time. *Display* → *Speed Info* shows what it costs, please send me these numbers.
 
 ### 5.6 What to try
 
@@ -253,7 +263,7 @@ Both options are flashed exactly like the install in chapter 5.
 
 **The picture stutters, freezes or an effect misbehaves**
 * Pull the battery and start again. With *Remember Effects* on, hold the wheel right after switching on.
-* Tell me which effect it was and what *General* → *Speed Info* shows.
+* Tell me which effect it was and what *Display* → *Speed Info* shows.
 
 **The PowerPlay does not start after installing (black screen)**
 1. **Do not panic and do not open it yet.**
@@ -267,7 +277,7 @@ Both options are flashed exactly like the install in chapter 5.
 
 **Something else, or a wish? Write to me on GitHub, a few words are enough:**
 
-<b><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Report a problem</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Ask for an effect</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Tell me how it went</a></b>
+<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Report a problem</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Ask for an effect</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Tell me how it went</a></b>
 
 ---
 
@@ -295,4 +305,4 @@ Both options are flashed exactly like the install in chapter 5.
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/en/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/en/star.svg" width="760" alt="A star on GitHub helps too."></a></p>
+<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/en/star.svg" width="760" alt="A star on GitHub helps too."></a></p>

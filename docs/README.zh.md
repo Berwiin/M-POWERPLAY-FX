@@ -1,6 +1,6 @@
 <div align="center">
 
-# M-powerplay-FX
+<h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
 
 **为白色 ImmersionRC PowerPlay 打造的实时特效、胶片效果、边框和字幕。**<br>
 屏幕和录像中都能看到，用滚轮切换。
@@ -9,9 +9,9 @@
 
 <img src="img/zh/demo.webp" width="480" alt="特效依次切换">
 
-### [打开分步指南](https://berwiin.github.io/M-powerplay-FX/?lang=zh)
+### [打开分步指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)
 
-[手册](MANUAL.zh.md) &nbsp;|&nbsp; [下载](https://github.com/Berwiin/M-powerplay-FX/releases) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
+[手册](MANUAL.zh.md) &nbsp;|&nbsp; [下载](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
 
 </div>
 
@@ -19,8 +19,8 @@
 > **语言随时可以更改。** 本页面：顶部的链接。网页指南：顶部的按钮。设备菜单：*通用* → *语言*。
 
 > [!NOTE]
-> **可以正常使用。** 0.6 版已于 2026 年 12 月 22 日刷入一台真实的白色 PowerPlay：特效、边框、字幕、语言和录像均已在设备上确认。
-> **0.8 版**带来全新菜单和滑块、带数字的图标、提示音、CRT 电视和更逼真的胶片，并且会记住语言和颜色（0.6 和 0.7 会忘记）。它通过了 CPU 模拟器中的全部测试，但还没有人在设备上确认。指南生成的是 0.8 版。想要稳妥，请使用 [v0.6](https://github.com/Berwiin/M-powerplay-FX/releases/tag/v0.6)。
+> **可以用。**0.8 版已在真实的白色 PowerPlay 上运行。
+> **0.9 版是新的：**带预览图的视频列表、同时五个特效、老式摄像机的特效、更真实的胶片和磁带、开机画面、RGB 直方图、音量电平等等（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还没有人在真机上确认过。想稳妥一点就用 [v0.8](https://berwiin.github.io/M-POWERPLAY-FX/v0.8.html)。
 
 > [!WARNING]
 > 修改过的固件可能损坏设备。使用风险自负，不提供任何担保。请先完成指南第 2 步的备份，只需三分钟。本项目与 ImmersionRC 公司无关。
@@ -29,25 +29,31 @@
 
 三段短片，十二种搭配。每一种只需转几下滚轮。
 
-**滑板公园** ([视频](https://berwiin.github.io/M-powerplay-FX/video/skate.mp4))
+**滑板公园** ([视频](https://berwiin.github.io/M-POWERPLAY-FX/video/skate.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-skate-1.webp" width="100%" alt="90 年代滑板录像带"><br><b>90 年代滑板录像带</b><br><sub>特效 1: <i>鱼眼</i><br>特效 2: <i>VHS</i>, 强度 3<br>色彩: <i>复古90</i><br>边框: <i>九十年代摄像机</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-2.webp" width="100%" alt="霓虹线条"><br><b>霓虹线条</b><br><sub>特效 1: <i>霓虹</i>, 强度 8</sub></td><td width="25%" valign="top"><img src="img/tip-skate-3.webp" width="100%" alt="漫画"><br><b>漫画</b><br><sub>特效 1: <i>素描</i><br>样式: <i>漫画</i><br>色彩: <i>鲜艳</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-4.webp" width="100%" alt="8 毫米的夏天"><br><b>8 毫米的夏天</b><br><sub>特效 1: <i>胶片</i><br>边框: <i>8毫米胶片</i><br>暗角: <i>3</i></sub></td></tr></table>
 
-**夜间飞行** ([视频](https://berwiin.github.io/M-powerplay-FX/video/city.mp4))
+**夜间飞行** ([视频](https://berwiin.github.io/M-POWERPLAY-FX/video/city.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-city-1.webp" width="100%" alt="霓虹之梦"><br><b>霓虹之梦</b><br><sub>特效 1: <i>泛光</i><br>色彩: <i>鲜艳</i><br>画面标记: <i>电影黑边</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-2.webp" width="100%" alt="热成像相机"><br><b>热成像相机</b><br><sub>特效 1: <i>热成像</i><br>样式: <i>彩虹</i><br>画面标记: <i>取景器</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-3.webp" width="100%" alt="万花筒"><br><b>万花筒</b><br><sub>特效 1: <i>万花筒</i><br>样式: <i>六折</i><br>色彩: <i>鲜艳</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-4.webp" width="100%" alt="老式显像管"><br><b>老式显像管</b><br><sub>特效 1: <i>故障</i>, 强度 3<br>特效 2: <i>显像管电视</i></sub></td></tr></table>
 
-**火车进站** ([视频](https://berwiin.github.io/M-powerplay-FX/video/train.mp4))
+**火车进站** ([视频](https://berwiin.github.io/M-POWERPLAY-FX/video/train.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-train-1.webp" width="100%" alt="8 毫米暖色"><br><b>8 毫米暖色</b><br><sub>特效 1: <i>胶片</i><br>样式: <i>暖色</i><br>边框: <i>8毫米胶片</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-2.webp" width="100%" alt="黑白电视"><br><b>黑白电视</b><br><sub>边框: <i>老电视</i><br>边框缩放: <i>4</i><br>屏幕效果: <i>黑白电视</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-3.webp" width="100%" alt="默片"><br><b>默片</b><br><sub>特效 1: <i>老电影</i><br>样式: <i>默片</i><br>边框: <i>五十年代电影</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-4.webp" width="100%" alt="燃烧的胶片，稍等片刻"><br><b>燃烧的胶片，稍等片刻</b><br><sub>边框: <i>燃烧胶片</i></sub></td></tr></table>
 
-三个场景都是为本项目建模和渲染的（[源文件](https://github.com/Berwiin/M-powerplay-FX/blob/main/assets/demo)），并经过与设备中相同的引擎处理。
+三个场景都是为本项目建模和渲染的，并经过与机器里相同的引擎处理。
 
-## 30 种特效，最多同时三种
+## 37 种特效，最多同时五种
 
-![30 种特效，最多同时三种](img/zh/effects.webp)
+![37 种特效，最多同时五种](img/zh/effects.webp)
 
-选择 *特效 1*、*特效 2* 和 *特效 3*，它们会叠加在一起。每种特效都有自己的样式和 1 到 10 的强度滑块，也可以自动切换（*自动特效*），每隔几秒或每段录像换一次。
+选择 *特效 1* 到 *特效 5*，它们会叠加在一起。每种特效都有自己的样式，强度用 1 到 10 的滑块调节，也可以每隔几秒或每个片段自动更换（*自动特效*）。
+
+## 九十年代摄像机会的花样
+
+![九十年代摄像机会的花样](img/zh/camcorder.webp)
+
+老式索尼、佳能和松下摄像机的数字特效，全部从头重做：像幻灯片一样的静止画面、拖影和慢快门、最多 16 个画面同屏、把画面贴在球、立方体或旗帜上、透过遮罩看到的颜色、粉彩、油画和拉长的脸。
 
 <table><tr><td width="50%">
 
@@ -83,7 +89,11 @@
 
 ![边框缩放](img/zh/zoom.webp)
 
-<p align="center"><img src="img/burning.webp" width="32%" alt="燃烧胶片"> <img src="img/zh/title.webp" width="32%" alt="字幕"> <img src="img/glitch.webp" width="32%" alt="故障"></p>
+## 永远不会重复的磁带
+
+*随机干扰* 会随机加入数字故障或磨损磁带的噪声，每次都不一样。频率由你决定，例如每 5 到 15 秒一次，强度也可以调。*片段过渡* 为每个片段开场和收尾：黑场、马赛克、锯齿、光束等等。
+
+<p align="center"><img src="img/disturbance.webp" width="32%" alt="随机干扰"> <img src="img/burning.webp" width="32%" alt="燃烧胶片"> <img src="img/glitch.webp" width="32%" alt="故障"></p>
 
 ## 自己的字幕
 
@@ -91,15 +101,23 @@
 
 在网页指南中写 30 条字幕，任何语言、任选字体。在菜单中选择字幕、12 种样式之一和位置。
 
+## 用你的图片开机
+
+开机后，开机画面会依次经过几种特效。在网页指南里可以换成你自己的图片，还可以配上二十首名曲中的一首。
+
+<p align="center"><img src="img/start.webp" width="32%" alt="用你的图片开机"> <img src="img/zh/title.webp" width="32%" alt="字幕"> <img src="img/cube.webp" width="32%" alt="球与立方体"></p>
+
 ## 为滚轮设计的菜单
 
 <p align="center"><img src="img/zh/walk.webp" width="480" alt="为滚轮设计的菜单"></p>
 
-七个标签页，按使用顺序排列。样式和强度就在对应特效的下面。滚动时画面立即变化，返回即可恢复。菜单会在上次离开的位置打开。
+**你的视频.** 第一个标签就是带预览图的视频列表。可以播放、锁定、删除，还能看到剩余空间。播放器的状态栏和菜单是同一种风格。
 
-**滑块**用于强度、亮度、对比度、饱和度、暗角、变焦、麦克风和码率。只占底部一条，效果一目了然。
+八个标签，按你需要的顺序排列。样式和强度就在对应特效的下面。滚动时画面立刻变化，返回就恢复。菜单会在你上次离开的位置打开。
 
-**带数字的图标。** 屏幕角落显示已开启的内容，图标上的数字 1、2、3 就是菜单中特效的编号。可以放在任意角落，也可以关闭。它们不会被录进视频。
+**滑块**用来调节强度、亮度、对比度、饱和度、暗角、变焦、麦克风、码率和菜单的透明度。滚轮向右永远是增加。只在底部占一条，所以能看清效果。
+
+**带数字的图标。**屏幕角落显示哪些功能已打开，图标上的数字 1 到 5 就是菜单里特效的编号。可以放在任意角落或关闭，它们不会被录下来。
 
 ![为滚轮设计的菜单](img/zh/menu.webp)
 
@@ -112,18 +130,22 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 | **码率** | 4、8、16、24、30 Mbps 或原厂 |
 | **帧率** | 60P / 50P 或 30P / 25P |
 | **麦克风音量** | +18 到 −18 dB、静音、自动 |
-| **画面** | 12 种色彩、亮度、对比度、饱和度、暗角、最高 4 倍变焦、直方图 |
-| **画面标记** | REC、时间、PLAY、倒带、取景器、电影黑边、三分线 |
-| **开始提示音** | 两声短 = 开始录像，一声长 = 停止。也可以自己选择 |
-| **滚轮** | 实时画面中：转动 = 切换特效，按住 = 强度 |
+| **音量电平** | 左右声道的 dB 电平，绿、黄、红三色，和摄像机一样 |
+| **直方图** | 亮度或 RGB，红色标出过曝的白和丢失的黑 |
+| **REC 标志** | REC 和录制时间，各自放在你想要的位置 |
+| **画面** | 12 种色调、亮度、对比度、饱和度、暗角、最高 4 倍变焦 |
+| **画面标记** | REC、时间、PLAY、倒带、取景框、电影黑边、三分线 |
+| **开始提示音** | 短响两声 = 开始录制，一声长音 = 停止。你能听到，视频里没有 |
+| **滚轮** | 实时画面中：转动 = 特效，按住 = 强度 |
+| **自动关机** | 1 到 60 分钟没有画面也没有按键后关机 |
 | **全部关闭** | 一次全部关闭 |
 
 **它会记住什么。** 语言、颜色、图标、提示音、码率、麦克风等设置始终保留。特效、边框和字幕由你决定：*通用* → *记住特效*。默认关闭，每次开机都是干净的画面。如果记住的特效出了问题，开机后立即按住滚轮，就会不带特效启动。
 
 ## 如何获取
 
-1. 打开**[指南](https://berwiin.github.io/M-powerplay-FX/?lang=zh)**，一步一步来：备份、检查、字幕、固件、刷入。
-2. 工作台没有网络？下载 [`M-powerplay-FX-patcher.html`](https://github.com/Berwiin/M-powerplay-FX/blob/main/M-powerplay-FX-patcher.html)，双击打开。同样的指南，在 Windows 和 macOS 上离线可用。
+1. 打开**[指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)**，一步一步来：备份、检查、字幕、开机画面、固件、刷入。
+2. 工作台没有网络？下载 [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html)，双击打开。同样的指南，在 Windows 和 macOS 上离线可用。
 
 你需要从[厂商下载页面](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)获取原厂 `powerplay.bin` **2.0032.01**。它不属于本项目。指南在浏览器中把特效加入你的文件，不会上传任何内容。
 
@@ -138,13 +160,13 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 
 有什么不能用，或者想要新的特效、边框或语言？欢迎在 GitHub 上直接给我留言。点击下面的链接，写几句话，发送即可。英语或你自己的语言都可以。
 
-<h3 align="center"><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">报告问题</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">请求新特效</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">告诉我结果如何</a></h3>
+<h3 align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">报告问题</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">请求新特效</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">告诉我结果如何</a></h3>
 
-[开发者信息（英文）](../README.md)
+[固件里改了什么（英文）](../README.md#what-is-changed-in-the-firmware)
 
 ## 致谢与许可
 
-脚本、引擎和图像：MIT，见 [LICENSE](https://github.com/Berwiin/M-powerplay-FX/blob/main/LICENSE)。字体：Saira 和 Noto Sans SC，均为 SIL Open Font License。滚轮和强度的想法来自 INVIZ REPLAY 等摄像机风格固件，这里的所有代码和图片均为原创。PowerPlay 固件归其所有者所有，不包含在本仓库中。
+**可以免费下载和使用，但不是开源软件。**你可以把它装进自己的机器，视频随你怎么用。不可以修改、出售或再次发布。想改点什么，或想用在别的地方？请写信给我。准确的条款见 [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE)。字体：Saira 和 Noto Sans SC，均为 SIL Open Font License。滚轮和强度的想法来自 INVIZ REPLAY 这类摄像机风格的固件，这里的代码和图片全部是自己做的。PowerPlay 固件属于其所有者，不包含在本仓库中。
 
 ## 支持这个项目
 
@@ -152,4 +174,4 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 
 <p align="center">点击图片，或用手机扫描二维码。设备里也有同样的二维码：<i>通用</i> → <i>支持作者</i>。</p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/zh/star.svg" width="760" alt="在 GitHub 上点个星也是支持。"></a></p>
+<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/zh/star.svg" width="760" alt="在 GitHub 上点个星也是支持。"></a></p>
