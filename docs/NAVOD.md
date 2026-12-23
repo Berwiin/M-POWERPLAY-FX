@@ -3,7 +3,7 @@
 > [!NOTE]
 > Všechny kroky tě provede **[webový průvodce](https://berwiin.github.io/M-powerplay-FX/)** (umí česky). Tady je totéž podrobněji.
 >
-> **Verze 0.6 běží na skutečném bílém PowerPlayi** (efekty, rámečky, titulky i nahrávání). Verze 0.7 má nové menu, pípání a pamatuje si nastavení. Prošla všemi testy v emulátoru, na zařízení ji zatím nikdo nepotvrdil.
+> **Verze 0.6 běží na skutečném bílém PowerPlayi** (efekty, rámečky, titulky i nahrávání). Verze 0.8 má nové menu s posuvníky, ikony s čísly, pípání a konečně si pamatuje jazyk a barvy (0.6 a 0.7 je po vypnutí zapomenou). Prošla všemi testy v emulátoru, na zařízení ji zatím nikdo nepotvrdil.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Děláš to na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -152,11 +152,16 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 | Kolečko nahoru | předchozí efekt |
 | Podržet kolečko nahoru | silnější efekt |
 | Podržet kolečko dolů | slabší efekt |
+| Podržet kolečko hned po zapnutí | nastartuje bez zapamatovaných efektů |
 
 * Název efektu se na chvíli ukáže jen na displeji, do nahrávky se nedostane.
 * Efekty, barvy, rámečky, titulky i texty jsou vidět **na displeji i v nahrávce**. Histogram, ikony a informace o rychlosti jen na displeji.
 * Kdyby ti kolečko překáželo: **Obecné → Kolečko → Vypnuto**.
-* **Po vypnutí a zapnutí jsou všechny efekty vypnuté.** Je to schválně: kdyby nějaký efekt zlobil, stačí vytáhnout baterii a znovu zapnout. Jazyk, barvy menu, síla, zvuky, mikrofon, bitrate a ostatní nastavení zůstanou.
+* **Nastavení krabičky zůstane vždycky:** jazyk, barvy menu, ikony, zvuky, mikrofon, datový tok a tak dál.
+* **U efektů si vybereš sám:** *Obecné → Pamatovat efekty*.
+  * **Vypnuto** (výchozí): každé zapnutí začíná s čistým obrazem.
+  * **Zapnuto**: efekty, barvy obrazu, rámeček i titulek se vrátí asi tři sekundy po zapnutí. Platí i to, co přepneš kolečkem. Krabičku vypínej tlačítkem, při vytažení baterie se uloží jen to, co jsi nastavil v menu.
+* Kdyby zapamatovaný efekt zlobil, **podrž kolečko hned po zapnutí** a nastartuje bez něj.
 
 ### 5.5 Menu
 
@@ -168,24 +173,39 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 | Stisk kolečka | otevře seznam, potvrdí volbu |
 | Menu (zpět) | ze seznamu zpátky beze změny, z řádků na ikony, z ikon ven |
 
-V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka značí, co je právě nastavené. Menu se příště otevře tam, kde jsi skončil.
+V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka značí, co je právě nastavené. Menu se příště otevře tam, kde jsi skončil. Tečka u ikony záložky znamená, že je v ní něco zapnuté.
+
+**Posuvníky.** Síla, jas, kontrast, sytost, vinětace, zoom, mikrofon a datový tok mají posuvník. Otevře se jako proužek dole, takže vidíš celý obraz. Kolečko nahoru přidává, dolů ubírá, stisk potvrdí, zpět vrátí původní hodnotu.
+
+**Ikony na obraze.** V rohu vidíš, co je zapnuté. Číslo 1, 2 nebo 3 na ikoně je číslo efektu v menu, takže hned víš, kam jít. Roh si vybereš nebo je vypneš: *Obecné → Ikony*. Do nahrávky se nedostanou.
 
 | Záložka | Co v ní je |
 |---|---|
-| **Efekty** | Efekt 1, 2 a 3 na sobě, každý se svým stylem. Další řádek se objeví, až když je k čemu. Síla, Auto efekty, Vypnout vše (Zrušit / Potvrdit) |
-| **Obraz** | barvy, kontrast, vinětace, zoom |
+| **Efekty** | Efekt 1, 2 a 3 na sobě. Pod každým je hned jeho styl a síla. Další řádky se objeví, až když jsou k čemu. Auto efekty, Vypnout vše (Zrušit / Potvrdit) |
+| **Obraz** | barvy, jas, kontrast, sytost, vinětace, zoom |
 | **Překryvy** | Rámeček (filmy, staré kamery, televize, foťáky), Obrazovka (CRT televize přes všechno), Na obraze (REC, čas, hledáček, pruhy), Titulek a jeho styl a místo |
-| **Nahrávání** | kvalita, datový tok, 60P/50P nebo 30P/25P, časosběr. Datový tok a snímky platí od další nahrávky |
+| **Nahrávání** | režim, kvalita, datový tok, 60P/50P nebo 30P/25P, délka klipu, časosběr. Datový tok a snímky platí od další nahrávky |
 | **Zvuk** | nahrávání zvuku, mikrofon v dB, pípnutí na startu a na konci, připomínka při nahrávání, pípání tlačítek |
-| **Karta SD** | přehrávání, režim nahrávání, délka klipu, formátování |
-| **Obecné** | jazyk, histogram, ikony, kolečko, barvy menu, info o rychlosti, čas, verze, reset |
+| **Karta SD** | přehrávání, formátování |
+| **Obecné** | jazyk, barvy menu, ikony, histogram, kolečko, pamatovat efekty, čas, info o rychlosti, verze, podpoř mě (QR kód), reset |
 
 **Pípání.** Výchozí nastavení: dvě krátká pípnutí začátek, jedno dlouhé konec. V záložce Zvuk si vybereš jiné a hned ho uslyšíš. Pípá druhý čip v krabičce a umí jen jedno pípnutí na povel, takže „dlouhé“ skládáme z několika za sebou.
 
 > [!TIP]
 > Tři efekty najednou jsou pro čip hodně práce. Když nestíhá, sám počítá méně řádků nebo jen každý druhý snímek. Přepnutím na **30P / 25P** má dvakrát víc času. Kolik to stojí, ukáže **Obecné → Info o rychlosti**, tahle čísla nám prosím pošli.
 
+### 5.6 Tipy, co zkusit
+
+| Scéna | Tip | Nastavení |
+|---|---|---|
+| **Skatepark** <br><img src="img/tip-skate.webp" width="260"> | Skate kazeta z 90. let | Efekt 1 *Rybí oko*, Efekt 2 *VHS* (síla 3), Barvy *Retro 90*, Rámeček *Kamera 90. let* |
+| | Neonové obrysy | Efekt 1 *Neon*, síla 8 |
+| | Komiks | Efekt 1 *Kresba*, styl *Komiks*, Barvy *Živé* |
+| | Léto na 8 mm | Efekt 1 *Film*, Rámeček *8 mm film*, Vinětace 3 |
+
 Když něco z toho nefunguje, vrať se k originálu (kapitola 6) a napiš nám přes **GitHub Issues → Test report**. Pomůže to všem.
+
+Udělalo ti to radost? Firmware je zadarmo, ale kafe potěší: **[ko-fi.com/martinfilip](https://ko-fi.com/martinfilip)**. QR kód najdeš i v krabičce: *Obecné → Podpoř mě*.
 
 ---
 
@@ -231,7 +251,7 @@ Postup:
 * Zkontroluj verzi ve **General → Firmware Version** a zkus instalaci zopakovat.
 
 **Obraz se seká, zamrzl nebo efekt zlobí**
-* Vytáhni baterii a znovu zapni. Všechny efekty jsou po zapnutí vypnuté.
+* Vytáhni baterii a znovu zapni. Když máš zapnuté *Pamatovat efekty*, podrž hned po zapnutí kolečko a krabička nastartuje bez efektů.
 * Napiš nám, který efekt to byl a co ukazuje **Obecné → Info o rychlosti**.
 
 **Po instalaci PowerPlay nenaběhne (černá obrazovka)**

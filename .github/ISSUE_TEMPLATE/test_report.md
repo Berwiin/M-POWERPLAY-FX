@@ -8,7 +8,7 @@ labels: test-report
 **Device:** white ImmersionRC PowerPlay / other:
 **Firmware before (General > Firmware Version):**
 **Did the guide say your backup matches:**
-**Version flashed (0.6 or 0.7):**
+**Version flashed (0.6 or 0.8):**
 
 **If the menu shows "FX: ...", what exactly:**
 
@@ -17,6 +17,7 @@ labels: test-report
 - [ ] The new menu opens (icons on the left)
 - [ ] Recording works
 - [ ] Language and colours are still set after switching off and on
+- [ ] General > Remember Effects: On, effects are back about three seconds after switching on
 - [ ] Two short beeps at the start, a long one at the end
 
 **General > Speed Info, numbers on the screen (with an effect on):**
@@ -27,6 +28,6 @@ labels: test-report
 
 **Are effects visible on the screen, in the recording, or both:**
 
-**Look / Contrast / Vignette / Overlay / wheel:**
+**Colours / sliders / overlays / wheel:**
 
 **Anything else (crashes, freezes, odd menus):**

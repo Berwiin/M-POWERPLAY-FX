@@ -69,6 +69,8 @@ aside { position: sticky; top: 24px; }
 .knob { display: flex; align-items: center; justify-content: space-between; margin-top: 20px; gap: 14px; }
 .wheel { width: 92px; height: 34px; border: 0; border-radius: 8px; cursor: pointer; background: repeating-linear-gradient(90deg, #aab1bf 0 3px, #f5f6f8 3px 7px), #ccc; background-position-x: var(--r, 0); box-shadow: inset 12px 0 12px -8px #0006, inset -12px 0 12px -8px #0006; transition: background-position-x .18s; }
 .led { width: 12px; height: 12px; border-radius: 50%; background: #7d2228; } .led.on { background: #ff2b38; box-shadow: 0 0 10px #ff2b38; }
+.coffee { display: grid; grid-template-columns: 40px 1fr auto; gap: 14px; align-items: center; margin-top: 34px; padding: 14px 16px; background: #161b26; color: #e4ebf3; border-radius: 6px; } .coffee p { margin: 0; } .coffee a { background: #ffb21e; color: #101318; font-weight: 700; text-decoration: none; padding: 10px 16px; border-radius: 5px; white-space: nowrap; } .coffee a:hover { background: #ffc557; } .cup { color: #ffb21e; } .cup svg { display: block; width: 40px; height: 40px; }
+@media (max-width: 1240px) { .coffee { grid-template-columns: 40px 1fr; } .coffee a { grid-column: 1 / -1; text-align: center; } }
 footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; display: grid; gap: 6px; } footer p { margin: 0; max-width: 90ch; }
 @media (max-width: 1080px) { .grid { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; } aside { grid-column: 2; grid-row: 1; position: static; max-width: 340px; } nav { grid-row: 1 / span 2; } }
 @media (max-width: 720px) {
@@ -88,13 +90,13 @@ footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line);
     <main id="main" tabindex="-1"></main>
     <aside><div class="cam"><div class="lip"><div class="screen" id="screen"></div></div><div class="knob"><span class="led" id="led"></span><button class="wheel" id="wheel" aria-label="Wheel"></button></div></div></aside>
   </div>
-  <footer><p id="risk"></p><p id="state"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-powerplay-FX"></a></p></footer>
+  <footer><p id="risk"></p><p id="state"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-powerplay-FX"></a> &nbsp; <a id="lkofi" href="https://ko-fi.com/martinfilip"></a></p></footer>
 </div>
 <script src="texts.js"></script>
 <script src="patcher.js"></script>
 <script>
 'use strict';
-const $ = i => document.getElementById(i), REPO = 'https://github.com/Berwiin/M-powerplay-FX';
+const $ = i => document.getElementById(i), REPO = 'https://github.com/Berwiin/M-powerplay-FX', KOFI = 'https://ko-fi.com/martinfilip';
 const el = (t, a = {}, ...c) => { const e = document.createElement(t); for (const k in a) k.startsWith('on') ? e[k] = a[k] : a[k] !== false && a[k] != null && e.setAttribute(k, a[k]); e.append(...c.filter(x => x != null)); return e; };
 const FX = [['CRT TV', 'web/crt.jpg'], ['1950s Film', 'web/film50.jpg'], ['Thermal', 'web/thermal.jpg'], ['Mosaic', 'web/mosaic.jpg'], ['Kaleido', 'web/kaleido.jpg'], ['Old TV', 'web/tv.jpg'], ['8 mm Film', 'web/8mm.jpg'], ['Infrared', 'web/infrared.jpg'], ['Dither', 'web/dither.jpg'], ['Toy Phone', 'web/toyphone.jpg'], ['Comic', 'web/comic.jpg'], ['Fisheye', 'web/fisheye.jpg']];
 const FONTS = ['800 %px "Arial Black", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '600 %px Verdana, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '700 %px Georgia, "Times New Roman", "Songti SC", SimSun, serif', '700 %px "Courier New", Courier, "PingFang SC", "Microsoft YaHei", monospace', '700 %px "Bradley Hand", "Segoe Print", "Ink Free", "Comic Sans MS", "Kaiti SC", KaiTi, cursive', '700 %px Impact, "Haettenschweiler", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif'];
@@ -126,6 +128,8 @@ function drop(onFile) {
 }
 const msg = (kind, text) => el('div', { class: 'msg ' + kind, role: 'status' }, text);
 
+const cup = () => { const s = el('span', { class: 'cup', 'aria-hidden': 'true' }); s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="9.500" width="12" height="10" rx="3" fill="currentColor" stroke="none"/><path d="M16 11.500h1.500a2.700 2.700 0 0 1 0 5.400H16"/><path stroke-width="1.600" d="M8 3c-1.200 1.500 1.200 2.300 0 4M12 3c-1.200 1.500 1.200 2.300 0 4"/></svg>'; return s; };
+
 /* ---- the eight steps ---- */
 const V = [
   () => [actions(el('button', { class: 'btn go', onclick: () => { S.stop = false; finish(); } }, t().yes1), el('button', { class: 'btn', onclick: () => { S.stop = true; draw(); } }, t().no1)), S.stop ? msg('bad', t().stop1) : null],
@@ -144,7 +148,8 @@ const V = [
   () => [S.stockOk !== true ? msg('bad', t().need6) : null, S.err ? msg('bad', t().err6) : S.made ? msg('ok', t().done6) : null,
     actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
   () => [ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
-  () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + (S.lang === 'cs' ? 'NAVOD.md' : 'MANUAL.md') }, t().manual), backBtn())]
+  () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + (S.lang === 'cs' ? 'NAVOD.md' : 'MANUAL.md') }, t().manual), backBtn()),
+    el('div', { class: 'coffee' }, cup(), el('p', {}, t().kofip), el('a', { href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi))]
 ];
 async function make() {
   if (S.made) return save(S.made, 'powerplay.bin');
@@ -176,7 +181,7 @@ let wt = 0; $('wheel').parentNode.parentNode.addEventListener('wheel', e => { e.
 
 const CHECK = '<svg viewBox="0 0 16 16"><path d="M2 8.500l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.600"/></svg>';
 function draw(light) {
-  const T = t(); document.documentElement.lang = S.lang; $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('state').textContent = T.state; $('lsrc').textContent = T.source;
+  const T = t(); document.documentElement.lang = S.lang; $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('state').textContent = T.state; $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi;
   $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
   const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
   $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();

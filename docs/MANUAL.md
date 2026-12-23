@@ -3,7 +3,7 @@
 > [!NOTE]
 > The **[web guide](https://berwiin.github.io/M-powerplay-FX/)** takes you through all steps. This page has the details.
 >
-> **Version 0.6 runs on a real white PowerPlay** (effects, frames, titles and recording). Version 0.7 has a new menu, beeps and remembers its settings. It passed all tests in the emulator, nobody has confirmed it on a device yet.
+> **Version 0.6 runs on a real white PowerPlay** (effects, frames, titles and recording). Version 0.8 has a new menu with sliders, icons with numbers, beeps, and it finally remembers language and colours (0.6 and 0.7 lose them when switched off). It passed all tests in the emulator, nobody has confirmed it on a device yet.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -148,11 +148,16 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 | Wheel up | previous effect |
 | Hold the wheel up | stronger |
 | Hold the wheel down | weaker |
+| Hold the wheel right after switching on | starts without the remembered effects |
 
 * The name of the effect shows on the screen for a moment, it is not recorded.
 * Effects, colours, frames, titles and texts are visible **on the screen and in the recording**. Histogram, icons and speed info are only on the screen.
 * To switch the wheel function off: **General → Wheel → Off**.
-* **After switching off and on, all effects are off.** This is on purpose: if an effect misbehaves, pull the battery and start again. Language, menu colours, strength, sounds, microphone, bitrate and the other settings stay.
+* **The settings of the box always stay:** language, menu colours, icons, sounds, microphone, bitrate and so on.
+* **For the effects you decide:** *General → Remember Effects*.
+  * **Off** (default): every start begins with a clean picture.
+  * **On**: effects, picture colours, frame and title come back about three seconds after switching on, also what you changed with the wheel. Switch off with the button. If you pull the battery, only what you set in the menu is saved.
+* If a remembered effect misbehaves, **hold the wheel right after switching on** and it starts without it.
 
 If something does not work, go back to stock (chapter 6) and tell us in **GitHub Issues → Test report**.
 
@@ -166,22 +171,30 @@ If something does not work, go back to stock (chapter 6) and tell us in **GitHub
 | Wheel pressed | opens a list, confirms a choice |
 | Menu (back) | out of a list without a change, from the rows to the icons, from the icons out |
 
-In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. Next time the menu opens where you left it.
+In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. Next time the menu opens where you left it. A dot at the icon of a tab means that something in it is on.
+
+**Sliders.** Strength, brightness, contrast, saturation, vignette, zoom, microphone and bitrate have a slider. It opens as a strip at the bottom, so you see the whole picture. Wheel up is more, down is less, press to confirm, back restores the old value.
+
+**Icons on the picture.** The corner shows what is on. The number 1, 2 or 3 on an icon is the number of the effect in the menu, so you know where to go. Choose the corner or switch them off: *General → Icons*. They are never recorded.
 
 | Tab | What is in it |
 |---|---|
-| **Effects** | Effect 1, 2 and 3 on top of each other, each with its style. The next row appears when it makes sense. Strength, Auto FX, Turn All Off (Cancel / Confirm) |
-| **Picture** | colours, contrast, vignette, zoom |
+| **Effects** | Effect 1, 2 and 3 on top of each other, with style and strength right below each. The next rows appear when they make sense. Auto FX, Turn All Off (Cancel / Confirm) |
+| **Picture** | colours, brightness, contrast, saturation, vignette, zoom |
 | **Overlays** | Frame (films, old cameras, TV, toy cameras), Screen (a CRT over everything), On Picture (REC, time, viewfinder, bars), Title with its style and place |
-| **Recording** | quality, bitrate, 60P/50P or 30P/25P, time lapse. Bitrate and frame rate count from the next recording |
+| **Recording** | mode, quality, bitrate, 60P/50P or 30P/25P, clip time, time lapse. Bitrate and frame rate count from the next recording |
 | **Sound** | sound recording, microphone in dB, beep at the start and at the end, reminder while recording, button beep |
-| **SD Card** | playback, record mode, clip time, format |
-| **General** | language, histogram, icons, wheel, menu colours, speed info, clock, version, reset |
+| **SD Card** | playback, format |
+| **General** | language, menu colours, icons, histogram, wheel, remember effects, clock, speed info, version, support me (QR code), reset |
 
 **Beeps.** Default: two short beeps for start, one long for stop. Pick another one in the Sound tab and you hear it at once. The beeper sits on a second chip that only knows "beep once", so the long one is made of several in a row.
 
 > [!TIP]
 > Three effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30P / 25P** gives it twice the time. **General → Speed Info** shows what it costs, please send us these numbers.
+
+Recipes with moving pictures are in the [README](../README.md#try-this).
+
+Did it make you happy? The firmware is free, a coffee is welcome: **[ko-fi.com/martinfilip](https://ko-fi.com/martinfilip)**. The QR code is in the camera too: *General → Support Me*.
 
 ---
 
@@ -227,7 +240,7 @@ Steps:
 * Check **General → Firmware Version** and repeat the install.
 
 **The picture stutters, freezes or an effect misbehaves**
-* Pull the battery and start again. All effects are off after a start.
+* Pull the battery and start again. With *Remember Effects* on, hold the wheel right after switching on and it starts without effects.
 * Tell us which effect it was and what **General → Speed Info** shows.
 
 **The PowerPlay does not start after installing (black screen)**
