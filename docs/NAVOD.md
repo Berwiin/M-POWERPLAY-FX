@@ -3,7 +3,7 @@
 <b>Vyber si jazyk:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** tě provede všemi kroky. Tady jsou podrobnosti. **Verze 0.8 běží na skutečném bílém PowerPlayi.** Verze 0.9 prošla všemi testy v emulátoru, na zařízení ji zatím nikdo nepotvrdil.
+> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** tě provede všemi kroky. Tady jsou podrobnosti. **Verze 0.9 běží na skutečném bílém PowerPlayi.** Verze 0.10 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Děláš to na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -28,7 +28,7 @@
 
 | Co | Proč |
 |---|---|
-| **Bílý ImmersionRC PowerPlay** | Jen pro něj to je. Černý PowerPlay SE ani Gen2 HDMI **nejsou podporované**, mají jiný čip. |
+| **PowerPlay, který má v menu `0002.0032.0001`** | Bílý funguje. Černý se stejným údajem by měl fungovat taky, ale **není to odzkoušené**, protože ho nemám. Černý SE (`RS_M860`) a ten s HDMI (`RS_M860_HDMI`) **zatím nejsou podporované**, mají jiný čip a tenhle soubor by je zničil. |
 | **Firmware v2.0032.01 na PowerPlayi** | Verzi zjistíš v původním menu: **General → Firmware Version**. |
 | **Originální `powerplay.bin` v2.0032.01** | Z něj se upravený firmware vyrobí. [Stáhni ho od výrobce](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544), nebo použij ten, který už máš. |
 | **microSD karta, 32 GB nebo menší** | Musí být na **FAT32**. Formátování ji smaže, takže na ní nesmí být nic důležitého. |
@@ -110,7 +110,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 ## 4. Výroba upraveného firmwaru
 
 1. Krok **Originální firmware**: přetáhni originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený. Kdyby nešel stáhnout, klikni na **Použít moji zálohu**: záloha z kapitoly 2 obsahuje stejný firmware a průvodce si ho vezme z ní.
-2. Krok **Titulky**: 30 nápisů, které půjde pustit do obrazu. Přepiš je v jakémkoli jazyce, vyber písmo, nebo je nech.
+2. Krok **Titulky**: dva jazyky a v každém 30 nápisů. Vyber jazyky, přepiš nápisy, zvol písmo, nebo všechno nech. Na zařízení jazyk přepneš nahoře v seznamu titulků.
 3. Krok **Úvodní obrázek**: co uvidíš po zapnutí. Nech náš, nebo tam přetáhni vlastní obrázek.
 4. Krok **Výroba firmwaru**: jedno kliknutí a uloží se nový `powerplay.bin`.
 
@@ -179,7 +179,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 | Stisk kolečka | otevře seznam nebo posuvník, potvrdí volbu |
 | Menu (zpět) | ze seznamu zpátky beze změny, z řádků na ikony, z ikon ven |
 
-V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka značí, co je právě nastavené. Menu se otevře tam, kde jsi skončil. Tečka u ikony záložky znamená, že je v ní něco zapnuté.
+V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka značí, co je právě nastavené. Menu se otevře tam, kde jsi skončil. Tečka u ikony záložky znamená, že je v ní něco zapnuté. Když vybíráš titulek, jeho styl nebo místo, seznam se zkrátí a uhne, takže titulek vidíš.
 
 **Posuvníky** se otevřou jako proužek dole, takže vidíš celý obraz. Kolečko doprava je víc, doleva míň, stisknutím potvrdíš, zpět vrátí původní hodnotu.
 
@@ -191,7 +191,7 @@ V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka z
 |---|---|
 | **Soubory** | tvoje videa s náhledem: přehrát, zamknout, smazat. Původní přehrávač, smazat vše, formát, volné místo |
 | **Efekty** | pět efektů na sobě, styl a síla hned pod každým, automatické střídání, vypnout vše |
-| **Obraz** | barvy, jas, kontrast, sytost, vinětace, zoom |
+| **Obraz** | barvy, jas, kontrast, sytost, odstín od zelené po fialovou, vinětace černá nebo bílá, zoom |
 | **Překryvy** | rámeček a jeho přiblížení, obrazovka televize přes všechno, nápisy v obraze, náhodné rušení, začátek a konec klipu, titulek, jeho styl a místo |
 | **Nahrávání** | režim, kvalita, datový tok, 60P/50P nebo 30P/25P, délka klipu, časosběr. Datový tok a snímky platí od další nahrávky |
 | **Zvuk** | nahrávání zvuku, mikrofon v dB, pípání, připomínka při nahrávání, pípání tlačítek, znělka při startu |

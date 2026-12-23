@@ -3,7 +3,7 @@
 <b>Wähle deine Sprache:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte. Hier stehen die Einzelheiten. **Version 0.8 läuft auf einem echten weißen PowerPlay.** Version 0.9 hat alle Tests im Emulator bestanden, auf einem Gerät hat sie noch niemand bestätigt.
+> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte. Hier stehen die Einzelheiten. **Version 0.9 läuft auf einem echten weißen PowerPlay.** Version 0.10 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du machst das auf eigenes Risiko. Keine Verbindung zu ImmersionRC.
@@ -28,7 +28,7 @@
 
 | Was | Warum |
 |---|---|
-| **Weißer ImmersionRC PowerPlay** | Nur dieses Modell. Der schwarze PowerPlay SE und Gen2 HDMI werden **nicht unterstützt**, sie haben einen anderen Chip. |
+| **PowerPlay, in dessen Menü `0002.0032.0001` steht** | Der weiße funktioniert. Ein schwarzer mit derselben Zeile sollte es auch, das ist aber **nicht getestet**, weil ich keinen besitze. Der schwarze SE (`RS_M860`) und der mit HDMI (`RS_M860_HDMI`) werden **noch nicht unterstützt**, sie haben einen anderen Chip und diese Datei würde sie zerstören. |
 | **Firmware v2.0032.01 auf dem PowerPlay** | Zu sehen im Originalmenü: **General → Firmware Version**. |
 | **Die originale `powerplay.bin` v2.0032.01** | Daraus entsteht die geänderte Firmware. [Beim Hersteller herunterladen](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) oder die Datei nehmen, die du schon hast. |
 | **microSD-Karte, 32 GB oder kleiner** | Muss **FAT32** sein. Formatieren löscht sie, also nichts Wichtiges darauf lassen. |
@@ -110,7 +110,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 ## 4. Geänderte Firmware erzeugen
 
 1. Schritt zur originalen Firmware: Zieh die originale `powerplay.bin` v2.0032.01 hinein. Meldet die Seite eine andere Datei, hast du eine andere Version oder eine geänderte. Geht der Download nicht, klick auf **Meine Sicherung verwenden**: Deine Sicherung aus Kapitel 2 enthält dieselbe Firmware und die Anleitung nimmt sie daraus.
-2. Schritt zu den Titeln: 30 Zeilen, die du ins Bild setzen kannst. Ändere sie in jeder Sprache, wähle die Schrift oder lass sie so.
+2. Schritt zu den Titeln: zwei Sprachen mit je 30 Zeilen. Wähle die Sprachen, ändere die Zeilen, wähle die Schrift oder lass alles so. Am Gerät wechselst du die Sprache oben in der Titelliste.
 3. Schritt **Startbild**: was du nach dem Einschalten siehst. Behalte unseres oder zieh ein eigenes Bild hinein.
 4. Letzter Schritt: ein Klick und die neue `powerplay.bin` wird gespeichert.
 
@@ -179,7 +179,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 | Rad drücken | öffnet eine Liste oder einen Regler, bestätigt die Wahl |
 | Menü (zurück) | aus der Liste ohne Änderung, von den Zeilen zu den Symbolen, von den Symbolen hinaus |
 
-In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bestätigst. Der Punkt zeigt, was gerade eingestellt ist. Das Menü öffnet dort, wo du aufgehört hast. Ein Punkt am Symbol eines Reiters heißt, dass darin etwas an ist.
+In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bestätigst. Der Punkt zeigt, was gerade eingestellt ist. Das Menü öffnet dort, wo du aufgehört hast. Ein Punkt am Symbol eines Reiters heißt, dass darin etwas an ist. Wenn du einen Titel, seinen Stil oder Platz wählst, wird die Liste kürzer und weicht aus, damit du den Titel siehst.
 
 **Schieberegler** öffnen sich als Streifen unten, so siehst du das ganze Bild. Rad rechts ist mehr, links weniger, drücken bestätigt, zurück stellt den alten Wert wieder her.
 
@@ -191,7 +191,7 @@ In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bes
 |---|---|
 | **Dateien** | deine Videos mit Vorschau: abspielen, sperren, löschen. Der Original-Player, alles löschen, formatieren, freier Platz |
 | **Effekte** | fünf Effekte übereinander, Stil und Stärke direkt darunter, automatischer Wechsel, alles aus |
-| **Bild** | Farben, Helligkeit, Kontrast, Sättigung, Vignette, Zoom |
+| **Bild** | Farben, Helligkeit, Kontrast, Sättigung, Farbton von Grün bis Lila, Vignette in Schwarz oder Weiß, Zoom |
 | **Einblendungen** | Rahmen und sein Zoom, Bildschirm eines Fernsehers über allem, Zeichen im Bild, zufällige Störungen, Anfang und Ende eines Clips, Titel mit Stil und Position |
 | **Aufnahme** | Modus, Qualität, Bitrate, 60P/50P oder 30P/25P, Cliplänge, Zeitraffer. Bitrate und Bildrate gelten ab der nächsten Aufnahme |
 | **Ton** | Tonaufnahme, Mikrofon in dB, Pieptöne, Erinnerung bei der Aufnahme, Tastenton, Startmelodie |

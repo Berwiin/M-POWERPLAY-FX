@@ -2,16 +2,18 @@
 
 <h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
 
-**Live-Effekte, Filmlooks, Rahmen und Titel für den weißen ImmersionRC PowerPlay.**<br>
+**Live-Effekte, Filmlooks, Rahmen und Titel für den ImmersionRC PowerPlay.**<br>
 Auf dem Bildschirm und in der Aufnahme, umgeschaltet mit dem Rad.
 
 <b>Wähle deine Sprache:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Öffnet die Anleitung Schritt für Schritt im Browser"></a>
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Empfohlener Weg: Schritt für Schritt im Browser"></a>
+
+**Mach es zu deinem.** In der Anleitung setzt du dein eigenes Startbild ein und schreibst eigene Titel in zwei Sprachen. Darum ist sie der beste Weg zur Installation.
 
 <img src="img/de/device.webp" width="640" alt="ImmersionRC PowerPlay: Effekte wechseln nacheinander">
 
-Für dieses Gerät ist es: der weiße **ImmersionRC PowerPlay**.
+Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschirm für analoge Kameras. Welche Versionen passen: [siehe unten](#models). Inoffiziell, nicht von ImmersionRC.
 
 [Handbuch](MANUAL.de.md) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Unterstützen](https://ko-fi.com/martinfilip)
 
@@ -21,8 +23,8 @@ Für dieses Gerät ist es: der weiße **ImmersionRC PowerPlay**.
 > **Die Sprache kannst du überall ändern.** Diese Seite: die Links oben. Die Web-Anleitung: die Knöpfe oben. Das Menü im Gerät: *Allgemein* → *Sprache*.
 
 > [!NOTE]
-> **Es läuft.** Version 0.8 läuft auf einem echten weißen PowerPlay.
-> **Version 0.9 ist neu:** deine Videos mit Vorschau, fünf Effekte auf einmal, Effekte alter Camcorder, echterer Film und echteres Band, ein Startbild, RGB-Histogramm, Tonpegel und mehr ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, auf einem Gerät hat sie noch niemand bestätigt. Wenn du sichergehen willst, nimm [v0.8](https://berwiin.github.io/M-POWERPLAY-FX/v0.8.html).
+> **Es läuft.** Version 0.9 läuft auf einem echten weißen PowerPlay.
+> **Version 0.10 ist neu:** Titel in zwei Sprachen, die du beim Wählen gleich siehst, ein Menü, dessen Transparenz wirklich wirkt, Farbton nach Lila oder Grün, weiße Vignette, Blau als Standardfarbe und ein reparierter Tonpegel ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus. Wenn du sichergehen willst, nimm [v0.9](https://berwiin.github.io/M-POWERPLAY-FX/v0.9.html).
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du benutzt sie auf eigenes Risiko und ohne Garantie. Mach das Backup aus Schritt 2 der Anleitung, es dauert drei Minuten. Keine Verbindung zu ImmersionRC.
@@ -101,7 +103,7 @@ Film läuft mit 16 oder 24 Bildern pro Sekunde, mit Korn, Staub, Kratzern, einer
 
 ![Eigene Titel](img/de/titles.webp)
 
-Schreib in der Web-Anleitung 30 Zeilen, in jeder Sprache und mit einer Schrift deiner Wahl. Im Menü wählst du die Zeile, einen von 12 Stilen und den Platz.
+Schreib in der Web-Anleitung je 30 Zeilen in zwei Sprachen, mit einer Schrift deiner Wahl. Am Gerät wechselst du die Sprache oben in der Liste und wählst die Zeile, einen von 12 Stilen und den Platz. Du siehst den Titel beim Wählen im Bild.
 
 ## Es beginnt mit deinem Bild
 
@@ -117,7 +119,7 @@ Nach dem Einschalten läuft ein Startbild durch ein paar Effekte. In der Web-Anl
 
 Acht Reiter in der Reihenfolge, in der du sie brauchst. Stil und Stärke stehen direkt unter ihrem Effekt. Beim Blättern ändert sich das Bild sofort, zurück stellt es wieder her. Das Menü öffnet sich dort, wo du warst.
 
-**Schieberegler** für Stärke, Helligkeit, Kontrast, Sättigung, Vignette, Zoom, Mikrofon, Bitrate und die Transparenz des Menüs. Rad rechts ist immer mehr. Nur ein Streifen unten, so siehst du, was du tust.
+**Schieberegler** für Stärke, Helligkeit, Kontrast, Sättigung, Farbton nach Grün oder Lila, schwarze oder weiße Vignette, Zoom, Mikrofon, Bitrate und die Transparenz des Menüs. Rad rechts ist immer mehr. Nur ein Streifen unten, so siehst du, was du tust.
 
 **Symbole mit Zahlen.** Die Ecke des Bildschirms zeigt, was an ist, und die Zahl 1 bis 5 auf einem Symbol ist die Nummer des Effekts im Menü. Lege sie in eine beliebige Ecke oder schalte sie aus. Sie werden nie aufgenommen.
 
@@ -132,10 +134,10 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sieben Sprache
 | **Bitrate** | 4, 8, 16, 24, 30 Mbps oder original |
 | **Bildrate** | 60P / 50P oder 30P / 25P |
 | **Mikrofon** | +18 bis −18 dB, stumm, automatisch |
-| **Tonpegel** | links und rechts in dB mit Grün, Gelb und Rot wie beim Camcorder |
+| **Tonpegel** | in dB mit Grün, Gelb und Rot wie beim Camcorder |
 | **Histogramm** | Helligkeit oder RGB, rot sind ausgebranntes Weiß und verlorenes Schwarz |
 | **REC-Zeichen** | REC und die Aufnahmezeit, jedes dort, wo du es willst |
-| **Bild** | 12 Looks, Helligkeit, Kontrast, Sättigung, Vignette, Zoom bis 4× |
+| **Bild** | 12 Looks, Helligkeit, Kontrast, Sättigung, Farbton nach Grün oder Lila, schwarze oder weiße Vignette, Zoom bis 4× |
 | **Im Bild** | REC, Zeit, PLAY, Rückspulen, Sucher, Kinobalken, Drittel |
 | **Ton Start** | zwei kurze = Aufnahme, ein langer = Stopp. Du hörst sie, das Video nicht |
 | **Rad** | im Livebild: drehen = Effekt, halten = Stärke |
@@ -146,17 +148,20 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sieben Sprache
 
 ## So bekommst du es
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Öffnet die Anleitung Schritt für Schritt im Browser"></a></p>
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Empfohlener Weg: Schritt für Schritt im Browser"></a></p>
 
 1. Öffne die **[Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** und geh Schritt für Schritt: Backup, Prüfung, Titel, Startbild, Firmware, Aufspielen.
 2. Kein Internet an der Werkbank? Lade [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) herunter und öffne sie mit einem Doppelklick. Dieselbe Anleitung, offline unter Windows und macOS.
 
 Du brauchst die originale `powerplay.bin` **2.0032.01** von der [Downloadseite des Herstellers](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Sie ist nicht Teil dieses Projekts. Die Anleitung fügt die Effekte im Browser in deine Kopie ein, nichts wird hochgeladen. Der Download geht nicht? Die Anleitung kann sie auch aus der Sicherung von Schritt 2 nehmen.
 
+<a id="models"></a>
+
 | Modell | |
 |---|---|
-| Weißer ImmersionRC PowerPlay, Firmware 2.0032.01 | unterstützt |
-| Schwarzer PowerPlay SE, Gen2 HDMI (`SigmastarUpgradeSD.bin`) | **nein**, anderer Chip |
+| Weiß, im Menü steht `0002.0032.0001` | **läuft** auf einem echten |
+| Schwarz, im Menü steht `0002.0032.0001` | sollte gehen, ist aber **nicht getestet**, weil ich keinen schwarzen besitze. Die Anleitung prüft zuerst dein Backup. Bitte [schreib mir](https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md), wie es lief |
+| Schwarz SE (`RS_M860`), schwarz oder klar mit HDMI (`RS_M860_HDMI`) | **noch nicht.** Anderer Chip, anderes System. Spiel nie die Datei für den weißen auf |
 
 **Zurück:** Spiel genauso die originale `powerplay.bin` auf oder die Datei, die die Anleitung aus deinem Backup macht.
 

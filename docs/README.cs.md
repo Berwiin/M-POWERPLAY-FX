@@ -2,16 +2,18 @@
 
 <h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
 
-**Živé efekty, filmové vzhledy, rámečky a titulky pro bílý ImmersionRC PowerPlay.**<br>
+**Živé efekty, filmové vzhledy, rámečky a titulky pro ImmersionRC PowerPlay.**<br>
 Na displeji i v nahrávce, přepínají se kolečkem.
 
 <b>Vyber si jazyk:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Otevře průvodce krok za krokem v prohlížeči"></a>
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Doporučená cesta: krok za krokem v prohlížeči"></a>
+
+**Uprav si ho podle sebe.** V průvodci si vložíš vlastní úvodní obrázek a napíšeš vlastní titulky ve dvou jazycích. Proto je průvodce nejlepší cesta, jak to nainstalovat.
 
 <img src="img/cs/device.webp" width="640" alt="ImmersionRC PowerPlay: Efekty se střídají jeden za druhým">
 
-Pro tohle zařízení to je: bílý **ImmersionRC PowerPlay**.
+Je to pro tuhle věc: **ImmersionRC PowerPlay**, malý rekordér s displejem pro analogové kamery. Které verze to umí: [viz níže](#models). Neoficiální, není to od ImmersionRC.
 
 [Návod](NAVOD.md) &nbsp;|&nbsp; [Stáhnout](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Podpořit](https://ko-fi.com/martinfilip)
 
@@ -21,8 +23,8 @@ Pro tohle zařízení to je: bílý **ImmersionRC PowerPlay**.
 > **Jazyk si můžeš změnit všude.** Tahle stránka: odkazy nahoře. Webový průvodce: tlačítka nahoře. Menu v PowerPlayi: *Obecné* → *Jazyk*.
 
 > [!NOTE]
-> **Funguje to.** Verze 0.8 běží na skutečném bílém PowerPlayi.
-> **Verze 0.9 je nová:** tvoje videa s náhledem, pět efektů najednou, efekty starých kamer, věrnější film a kazeta, úvodní obrázek, RGB histogram, úroveň zvuku a další ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, na zařízení ji zatím nikdo nepotvrdil. Když chceš jistotu, vezmi si [v0.8](https://berwiin.github.io/M-POWERPLAY-FX/v0.8.html).
+> **Funguje to.** Verze 0.9 běží na skutečném bílém PowerPlayi.
+> **Verze 0.10 je nová:** titulky ve dvou jazycích, které při výběru rovnou vidíš, menu s průhledností, která opravdu funguje, odstín do fialové nebo zelené, bílá vinětace, modrá jako základní barva a opravená úroveň zvuku ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká. Když chceš jistotu, vezmi si [v0.9](https://berwiin.github.io/M-POWERPLAY-FX/v0.9.html).
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Používáš ho na vlastní riziko a bez záruky. Udělej si zálohu podle kroku 2 v průvodci, zabere tři minuty. Projekt nemá nic společného s firmou ImmersionRC.
@@ -101,7 +103,7 @@ Film běží rychlostí 16 nebo 24 snímků za sekundu, se zrnem, prachem, škr�
 
 ![Vlastní titulky](img/cs/titles.webp)
 
-Ve webovém průvodci si napíšeš 30 nápisů v jakémkoli jazyce a písmem podle sebe. V menu pak vybereš nápis, jeden z 12 stylů a místo.
+Ve webovém průvodci si napíšeš 30 nápisů v každém ze dvou jazyků a písmem podle sebe. Na zařízení nahoře v seznamu přepneš jazyk a vybereš nápis, jeden z 12 stylů a místo. Titulek při výběru rovnou vidíš v obraze.
 
 ## Začíná tvým obrázkem
 
@@ -132,10 +134,10 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sedm jazyků, 
 | **Datový tok** | 4, 8, 16, 24, 30 Mbps nebo původní |
 | **Snímky/s** | 60P / 50P nebo 30P / 25P |
 | **Mikrofon** | +18 až −18 dB, ztlumit, automaticky |
-| **Úroveň zvuku** | levý a pravý kanál v dB, zelená, žlutá a červená jako na kameře |
+| **Úroveň zvuku** | v dB, zelená, žlutá a červená jako na kameře |
 | **Histogram** | jas nebo RGB, červeně je vypálená bílá a ztracená černá |
 | **Nápis REC** | REC i časomíra, každé tam, kde je chceš |
-| **Obraz** | 12 vzhledů, jas, kontrast, sytost, vinětace, zoom až 4× |
+| **Obraz** | 12 vzhledů, jas, kontrast, sytost, odstín do zelené nebo fialové, černá nebo bílá vinětace, zoom až 4× |
 | **Na obraze** | REC, čas, PLAY, přetáčení, hledáček, kino pruhy, třetiny |
 | **Pípnutí start** | dvě krátká = nahrává, jedno dlouhé = konec. Ty je slyšíš, ve videu nejsou |
 | **Kolečko** | v živém obraze: otočit = efekt, podržet = síla |
@@ -146,17 +148,20 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sedm jazyků, 
 
 ## Jak ho získat
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Otevře průvodce krok za krokem v prohlížeči"></a></p>
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Doporučená cesta: krok za krokem v prohlížeči"></a></p>
 
 1. Otevři **[průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** a jdi krok za krokem: záloha, kontrola, titulky, úvodní obrázek, firmware, nahrání.
 2. Nemáš u stolu internet? Stáhni si [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) a otevři ho dvojklikem. Stejný průvodce, funguje bez připojení na Windows i macOS.
 
 Potřebuješ originální `powerplay.bin` **2.0032.01** ze [stránky výrobce](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Není součástí tohoto projektu. Průvodce přidá efekty do tvojí kopie přímo v prohlížeči, nic se nikam neposílá. Nejde stáhnout? Průvodce ho umí vzít i ze zálohy, kterou si uděláš v kroku 2.
 
+<a id="models"></a>
+
 | Model | |
 |---|---|
-| Bílý ImmersionRC PowerPlay, firmware 2.0032.01 | podporovaný |
-| Černý PowerPlay SE, Gen2 HDMI (`SigmastarUpgradeSD.bin`) | **ne**, jiný čip |
+| Bílý, v menu je `0002.0032.0001` | **běží** na skutečném |
+| Černý, v menu je `0002.0032.0001` | měl by fungovat, ale **není odzkoušený**, protože černý nemám. Průvodce nejdřív zkontroluje tvoji zálohu. Prosím [napiš mi](https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md), jak to dopadlo |
+| Černý SE (`RS_M860`), černý nebo průhledný s HDMI (`RS_M860_HDMI`) | **zatím ne.** Jiný čip, jiný systém. Soubor pro bílý do něj nikdy nenahrávej |
 
 **Cesta zpátky:** stejným způsobem nahraj originální `powerplay.bin`, nebo soubor, který průvodce vyrobí z tvojí zálohy.
 

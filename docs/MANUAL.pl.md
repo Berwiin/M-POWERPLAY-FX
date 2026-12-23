@@ -3,7 +3,7 @@
 <b>Wybierz język:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <b>Polski</b> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki. Tu są szczegóły. **Wersja 0.8 działa na prawdziwym białym PowerPlayu.** Wersja 0.9 przeszła wszystkie testy w emulatorze, na urządzeniu nikt jej jeszcze nie potwierdził.
+> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki. Tu są szczegóły. **Wersja 0.9 działa na prawdziwym białym PowerPlayu.** Wersja 0.10 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Robisz to na własne ryzyko. Projekt nie jest związany z firmą ImmersionRC.
@@ -28,7 +28,7 @@
 
 | Co | Dlaczego |
 |---|---|
-| **Biały ImmersionRC PowerPlay** | Tylko ten model. Czarny PowerPlay SE i Gen2 HDMI **nie są obsługiwane**, mają inny układ. |
+| **PowerPlay, który ma w menu `0002.0032.0001`** | Biały działa. Czarny z tą samą linijką też powinien, ale **nie jest to sprawdzone**, bo go nie mam. Czarny SE (`RS_M860`) i ten z HDMI (`RS_M860_HDMI`) **nie są jeszcze obsługiwane**, mają inny układ i ten plik by je zniszczył. |
 | **Firmware v2.0032.01 w PowerPlayu** | Sprawdzisz w oryginalnym menu: **General → Firmware Version**. |
 | **Oryginalny `powerplay.bin` v2.0032.01** | Z niego powstaje zmieniony firmware. [Pobierz go od producenta](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) albo użyj tego, który już masz. |
 | **Karta microSD 32 GB lub mniejsza** | Musi być w **FAT32**. Formatowanie ją kasuje, więc nie trzymaj na niej nic ważnego. |
@@ -110,7 +110,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 ## 4. Tworzenie zmienionego firmware
 
 1. Krok z oryginalnym firmware: przeciągnij oryginalny `powerplay.bin` v2.0032.01. Jeśli strona powie, że to inny plik, masz inną wersję albo już zmieniony. Jeśli pobieranie nie działa, kliknij **Użyj mojej kopii**: kopia z rozdziału 2 zawiera ten sam firmware i przewodnik weźmie go stamtąd.
-2. Krok z tytułami: 30 linijek, które możesz pokazać na obrazie. Zmień je w dowolnym języku, wybierz czcionkę albo zostaw.
+2. Krok z tytułami: dwa języki po 30 linijek. Wybierz języki, zmień linijki, wybierz czcionkę albo zostaw wszystko. Na urządzeniu język zmienisz na górze listy tytułów.
 3. Krok **Obraz startowy**: co zobaczysz po włączeniu. Zostaw nasz albo upuść tam własny obraz.
 4. Ostatni krok: jedno kliknięcie i zapisuje się nowy `powerplay.bin`.
 
@@ -179,7 +179,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 | Naciśnięcie kółka | otwiera listę lub suwak, potwierdza wybór |
 | Menu (wstecz) | z listy bez zmian, z wierszy do ikon, z ikon na zewnątrz |
 
-Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka pokazuje, co jest teraz ustawione. Menu otwiera się tam, gdzie skończyłeś. Kropka przy ikonie zakładki oznacza, że coś w niej jest włączone.
+Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka pokazuje, co jest teraz ustawione. Menu otwiera się tam, gdzie skończyłeś. Kropka przy ikonie zakładki oznacza, że coś w niej jest włączone. Gdy wybierasz tytuł, jego styl albo miejsce, lista się skraca i ustępuje, więc widzisz tytuł.
 
 **Suwaki** otwierają się jako pasek na dole, więc widzisz cały obraz. Kółko w prawo to więcej, w lewo mniej, naciśnij, aby potwierdzić, wstecz przywraca starą wartość.
 
@@ -191,7 +191,7 @@ Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka
 |---|---|
 | **Pliki** | twoje filmy z podglądem: odtwórz, zablokuj, usuń. Oryginalny odtwarzacz, usuń wszystko, format, wolne miejsce |
 | **Efekty** | pięć efektów jeden na drugim, styl i siła zaraz pod każdym, automatyczna zmiana, wyłącz wszystko |
-| **Obraz** | kolory, jasność, kontrast, nasycenie, winieta, zoom |
+| **Obraz** | kolory, jasność, kontrast, nasycenie, odcień od zielonego do fioletowego, winieta czarna lub biała, zoom |
 | **Nakładki** | ramka i jej zoom, ekran telewizora na wszystkim, znaki na obrazie, losowe zakłócenia, początek i koniec klipu, tytuł, jego styl i miejsce |
 | **Nagrywanie** | tryb, jakość, bitrate, 60P/50P lub 30P/25P, długość klipu, timelapse. Bitrate i klatki liczą się od następnego nagrania |
 | **Dźwięk** | nagrywanie dźwięku, mikrofon w dB, sygnały, przypomnienie w trakcie nagrania, dźwięk klawiszy, melodia startowa |

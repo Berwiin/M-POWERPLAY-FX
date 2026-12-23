@@ -3,7 +3,7 @@
 <b>Elige tu idioma:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <b>Español</b> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos. Aquí están los detalles. **La versión 0.8 funciona en un PowerPlay blanco real.** La 0.9 pasó todas las pruebas en el emulador, nadie la ha confirmado aún en un aparato.
+> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos. Aquí están los detalles. **La versión 0.9 funciona en un PowerPlay blanco real.** La 0.10 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo haces bajo tu responsabilidad. Sin relación con ImmersionRC.
@@ -28,7 +28,7 @@
 
 | Qué | Por qué |
 |---|---|
-| **ImmersionRC PowerPlay blanco** | Solo este modelo. El PowerPlay SE negro y el Gen2 HDMI **no son compatibles**, llevan otro chip. |
+| **PowerPlay cuyo menú dice `0002.0032.0001`** | El blanco funciona. Uno negro con la misma línea también debería, pero **no está probado**, porque no lo tengo. El negro SE (`RS_M860`) y el que lleva HDMI (`RS_M860_HDMI`) **aún no son compatibles**, tienen otro chip y este archivo los estropearía. |
 | **Firmware v2.0032.01 en el PowerPlay** | Lo ves en el menú original: **General → Firmware Version**. |
 | **El `powerplay.bin` original v2.0032.01** | De él se crea el firmware modificado. [Descárgalo del fabricante](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) o usa el que ya tengas. |
 | **Tarjeta microSD de 32 GB o menos** | Tiene que ser **FAT32**. Al formatearla se borra, así que nada importante dentro. |
@@ -110,7 +110,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 ## 4. Crea el firmware modificado
 
 1. Paso del firmware original: arrastra el `powerplay.bin` original v2.0032.01. Si la página dice que es otro archivo, tienes otra versión o uno modificado. Si la descarga no funciona, pulsa **Usar mi copia**: tu copia del capítulo 2 contiene el mismo firmware y la guía lo saca de ahí.
-2. Paso de los títulos: 30 líneas que puedes poner en la imagen. Cámbialas en cualquier idioma, elige la letra o déjalas.
+2. Paso de los títulos: dos idiomas con 30 líneas cada uno. Elige los idiomas, cambia las líneas, elige la letra o déjalo todo. En el aparato cambias el idioma arriba en la lista de títulos.
 3. Paso **Imagen de inicio**: lo que ves al encender. Deja la nuestra o suelta ahí tu propia imagen.
 4. Último paso: un clic y se guarda el nuevo `powerplay.bin`.
 
@@ -179,7 +179,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 | Pulsar la rueda | abre una lista o un deslizador, confirma la elección |
 | Menú (atrás) | sale de la lista sin cambios, de las filas a los iconos, de los iconos fuera |
 
-En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El punto marca lo que está puesto. El menú se abre donde lo dejaste. Un punto en el icono de una pestaña significa que hay algo activo en ella.
+En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El punto marca lo que está puesto. El menú se abre donde lo dejaste. Un punto en el icono de una pestaña significa que hay algo activo en ella. Mientras eliges un título, su estilo o su lugar, la lista se acorta y se aparta, así ves el título.
 
 **Los deslizadores** se abren como una franja abajo, así ves toda la imagen. Rueda a la derecha es más, a la izquierda menos, pulsa para confirmar, atrás recupera el valor anterior.
 
@@ -191,7 +191,7 @@ En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El
 |---|---|
 | **Archivos** | tus vídeos con vista previa: reproducir, bloquear, borrar. El reproductor original, borrar todo, formatear, espacio libre |
 | **Efectos** | cinco efectos uno encima de otro, con estilo y fuerza justo debajo de cada uno, cambio automático, apagar todo |
-| **Imagen** | colores, brillo, contraste, saturación, viñeta, zoom |
+| **Imagen** | colores, brillo, contraste, saturación, matiz de verde a púrpura, viñeta negra o blanca, zoom |
 | **Superposición** | marco y su zoom, pantalla de tele sobre todo, señales en la imagen, interferencias al azar, inicio y fin del clip, título con su estilo y lugar |
 | **Grabación** | modo, calidad, bitrate, 60P/50P o 30P/25P, duración del clip, time lapse. Bitrate e imágenes por segundo cuentan desde la siguiente grabación |
 | **Sonido** | grabación de sonido, micrófono en dB, pitidos, aviso al grabar, pitido de botones, melodía de inicio |

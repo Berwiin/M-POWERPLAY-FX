@@ -2,16 +2,18 @@
 
 <h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
 
-**为白色 ImmersionRC PowerPlay 打造的实时特效、胶片效果、边框和字幕。**<br>
+**为 ImmersionRC PowerPlay 带来实时特效、胶片质感、边框和字幕。**<br>
 屏幕和录像中都能看到，用滚轮切换。
 
 <b>选择语言:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <b>中文</b>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中打开分步指南"></a>
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 推荐方式：在浏览器中一步一步来"></a>
+
+**做成你自己的样子。**在指南里可以放入自己的开机画面，并用两种语言写自己的字幕。所以推荐用指南来安装。
 
 <img src="img/zh/device.webp" width="640" alt="ImmersionRC PowerPlay: 特效依次切换">
 
-适用的机器就是它：白色 **ImmersionRC PowerPlay**。
+适用的机器：**ImmersionRC PowerPlay**，一台给模拟摄像机用的带屏小录像机。适用版本[见下文](#models)。非官方项目，与 ImmersionRC 无关。
 
 [手册](MANUAL.zh.md) &nbsp;|&nbsp; [下载](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
 
@@ -21,8 +23,8 @@
 > **语言随时可以更改。** 本页面：顶部的链接。网页指南：顶部的按钮。设备菜单：*通用* → *语言*。
 
 > [!NOTE]
-> **可以用。**0.8 版已在真实的白色 PowerPlay 上运行。
-> **0.9 版是新的：**带预览图的视频列表、同时五个特效、老式摄像机的特效、更真实的胶片和磁带、开机画面、RGB 直方图、音量电平等等（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还没有人在真机上确认过。想稳妥一点就用 [v0.8](https://berwiin.github.io/M-POWERPLAY-FX/v0.8.html)。
+> **可以用。**0.9 版已在真实的白色 PowerPlay 上运行。
+> **0.10 版是新的：**两种语言的字幕，选择时就能看到；菜单透明度真正生效；可偏紫或偏绿的色调；白色暗角；蓝色成为标准颜色；修复了音量电平（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还需要在真机上验证。想稳妥一点就用 [v0.9](https://berwiin.github.io/M-POWERPLAY-FX/v0.9.html)。
 
 > [!WARNING]
 > 修改过的固件可能损坏设备。使用风险自负，不提供任何担保。请先完成指南第 2 步的备份，只需三分钟。本项目与 ImmersionRC 公司无关。
@@ -101,7 +103,7 @@
 
 ![自己的字幕](img/zh/titles.webp)
 
-在网页指南中写 30 条字幕，任何语言、任选字体。在菜单中选择字幕、12 种样式之一和位置。
+在网页指南中用两种语言各写 30 条字幕，字体任选。在机器上，在列表顶部切换语言，选择字幕、12 种样式之一和位置。选择时就能在画面中看到字幕。
 
 ## 用你的图片开机
 
@@ -132,10 +134,10 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 | **码率** | 4、8、16、24、30 Mbps 或原厂 |
 | **帧率** | 60P / 50P 或 30P / 25P |
 | **麦克风音量** | +18 到 −18 dB、静音、自动 |
-| **音量电平** | 左右声道的 dB 电平，绿、黄、红三色，和摄像机一样 |
+| **音量电平** | dB 电平，绿、黄、红三色，和摄像机一样 |
 | **直方图** | 亮度或 RGB，红色标出过曝的白和丢失的黑 |
 | **REC 标志** | REC 和录制时间，各自放在你想要的位置 |
-| **画面** | 12 种色调、亮度、对比度、饱和度、暗角、最高 4 倍变焦 |
+| **画面** | 12 种色调、亮度、对比度、饱和度、偏绿或偏紫的色调、黑色或白色暗角、最高 4 倍变焦 |
 | **画面标记** | REC、时间、PLAY、倒带、取景框、电影黑边、三分线 |
 | **开始提示音** | 短响两声 = 开始录制，一声长音 = 停止。你能听到，视频里没有 |
 | **滚轮** | 实时画面中：转动 = 特效，按住 = 强度 |
@@ -146,17 +148,20 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 
 ## 如何获取
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中打开分步指南"></a></p>
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 推荐方式：在浏览器中一步一步来"></a></p>
 
 1. 打开**[指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)**，一步一步来：备份、检查、字幕、开机画面、固件、刷入。
 2. 工作台没有网络？下载 [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html)，双击打开。同样的指南，在 Windows 和 macOS 上离线可用。
 
 你需要从[厂商下载页面](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)获取原厂 `powerplay.bin` **2.0032.01**。它不属于本项目。指南在浏览器中把特效加入你的文件，不会上传任何内容。下载不了？指南也可以从第 2 步的备份中取出。
 
+<a id="models"></a>
+
 | 型号 | |
 |---|---|
-| 白色 ImmersionRC PowerPlay，固件 2.0032.01 | 支持 |
-| 黑色 PowerPlay SE、Gen2 HDMI（`SigmastarUpgradeSD.bin`） | **不支持**，芯片不同 |
+| 白色，菜单显示 `0002.0032.0001` | **已在真机上运行** |
+| 黑色，菜单显示 `0002.0032.0001` | 应该可以用，但**没有测试过**，因为我没有黑色的机器。指南会先检查你的备份。请[告诉我](https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md)结果 |
+| 黑色 SE（`RS_M860`）、黑色或透明带 HDMI（`RS_M860_HDMI`） | **暂不支持。**芯片和系统都不同，切勿刷入白色机器的文件 |
 
 **恢复原状：**用同样的方法刷入原厂 `powerplay.bin`，或指南根据你的备份生成的文件。
 

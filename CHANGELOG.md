@@ -2,6 +2,24 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v0.10 (23 December 2026)
+
+**New**
+* **Titles in two languages.** The web guide takes thirty lines for each of them. On the device you change the language at the top of the title list, and it is remembered.
+* **The title is visible while you choose it.** The list gets shorter and moves out of the way, also for the style and the place.
+* **Tint** from green to purple, with a slider.
+* **Vignette** in black or white.
+* The web guide asks which PowerPlay you have. Black ones with firmware 2.0032.01 can use it too, not tested yet.
+* New logo and start picture. The QR code on the version page has the logo in its middle.
+
+**Better**
+* Blue is the standard colour of the menu again, orange can be chosen.
+* All lines of the title list have the same lettering.
+
+**Fixed**
+* **Transparency of the menu** did nothing on the device. Now every step from 0 to 100 % works.
+* **Sound level** did not move. The microphone is now also started in the live picture. Both bars show the same, so it is right with mono cameras too.
+
 ## v0.9 (23 December 2026)
 
 **New**

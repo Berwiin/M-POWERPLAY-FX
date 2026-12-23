@@ -3,7 +3,7 @@
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes. Cette page donne les détails. **La version 0.8 tourne sur un vrai PowerPlay blanc.** La 0.9 a passé tous les tests dans l’émulateur, personne ne l’a encore confirmée sur un appareil.
+> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes. Cette page donne les détails. **La version 0.9 tourne sur un vrai PowerPlay blanc.** La 0.10 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -28,7 +28,7 @@
 
 | Quoi | Pourquoi |
 |---|---|
-| **PowerPlay blanc d’ImmersionRC** | Ce modèle seulement. Le PowerPlay SE noir et le Gen2 HDMI ne sont **pas pris en charge**, ils ont une autre puce. |
+| **PowerPlay dont le menu indique `0002.0032.0001`** | Le blanc marche. Un noir avec la même ligne devrait marcher aussi, mais **ce n’est pas testé**, car je n’en ai pas. Le noir SE (`RS_M860`) et celui avec HDMI (`RS_M860_HDMI`) ne sont **pas encore pris en charge**, ils ont une autre puce et ce fichier les casserait. |
 | **Firmware v2.0032.01 sur le PowerPlay** | À voir dans le menu d’origine : **General → Firmware Version**. |
 | **Le `powerplay.bin` d’origine v2.0032.01** | Le firmware modifié est créé à partir de lui. [Télécharge le chez le fabricant](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) ou prends celui que tu as déjà. |
 | **Carte microSD de 32 Go ou moins** | Elle doit être en **FAT32**. Le formatage l’efface, donc rien d’important dessus. |
@@ -110,7 +110,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 ## 4. Crée le firmware modifié
 
 1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié. Si le téléchargement ne marche pas, clique sur **Utiliser ma sauvegarde** : ta sauvegarde du chapitre 2 contient le même firmware et le guide le prend là.
-2. Étape des titres : 30 lignes à mettre dans l’image. Change les dans n’importe quelle langue, choisis la police ou laisse les.
+2. Étape des titres : deux langues avec 30 lignes chacune. Choisis les langues, change les lignes, choisis la police ou laisse tout. Sur l’appareil tu changes de langue en haut de la liste des titres.
 3. Étape **Image de départ** : ce que tu vois à l’allumage. Garde la nôtre ou dépose ta propre image.
 4. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
 
@@ -179,7 +179,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 | Appui sur la molette | ouvre une liste ou un curseur, confirme le choix |
 | Menu (retour) | quitte la liste sans rien changer, des lignes aux icônes, des icônes vers la sortie |
 
-Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de confirmer. Le point marque le réglage actuel. Le menu s’ouvre là où tu l’as laissé. Un point sur l’icône d’un onglet signifie que quelque chose y est actif.
+Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de confirmer. Le point marque le réglage actuel. Le menu s’ouvre là où tu l’as laissé. Un point sur l’icône d’un onglet signifie que quelque chose y est actif. Pendant que tu choisis un titre, son style ou sa place, la liste raccourcit et s’écarte pour que tu voies le titre.
 
 **Les curseurs** s’ouvrent en bande en bas, tu vois donc toute l’image. Molette à droite c’est plus, à gauche moins, appuie pour confirmer, retour rend l’ancienne valeur.
 
@@ -191,7 +191,7 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 |---|---|
 | **Fichiers** | tes vidéos avec aperçu : lire, verrouiller, supprimer. Le lecteur d’origine, tout supprimer, formater, espace libre |
 | **Effets** | cinq effets superposés, style et force juste en dessous de chacun, changement automatique, tout éteindre |
-| **Image** | couleurs, luminosité, contraste, saturation, vignettage, zoom |
+| **Image** | couleurs, luminosité, contraste, saturation, teinte du vert au violet, vignettage noir ou blanc, zoom |
 | **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip, titre avec style et position |
 | **Enregistrer** | mode, qualité, débit, 60P/50P ou 30P/25P, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
 | **Son** | enregistrement du son, micro en dB, bips, rappel pendant l’enregistrement, bip des touches, mélodie de départ |

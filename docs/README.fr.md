@@ -2,16 +2,18 @@
 
 <h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
 
-**Effets en direct, rendus de film, cadres et titres pour le PowerPlay blanc d’ImmersionRC.**<br>
+**Effets en direct, looks de film, cadres et titres pour le ImmersionRC PowerPlay.**<br>
 À l’écran et dans l’enregistrement, à changer avec la molette.
 
 <b>Choisis ta langue:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr"><img src="img/fr/install.svg" width="760" alt="Installer M-POWERPLAY-FX. Ouvre le guide pas à pas dans ton navigateur"></a>
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr"><img src="img/fr/install.svg" width="760" alt="Installer M-POWERPLAY-FX. La façon conseillée : pas à pas dans ton navigateur"></a>
+
+**Fais-le à ton goût.** Dans le guide tu mets ta propre image de départ et tu écris tes titres en deux langues. C’est pour ça que le guide est la meilleure façon de l’installer.
 
 <img src="img/fr/device.webp" width="640" alt="ImmersionRC PowerPlay: Les effets changent l’un après l’autre">
 
-C’est pour cet appareil : le **ImmersionRC PowerPlay** blanc.
+C’est pour cet appareil : le **ImmersionRC PowerPlay**, un petit enregistreur à écran pour caméras analogiques. Quelles versions conviennent : [voir plus bas](#models). Non officiel, pas fait par ImmersionRC.
 
 [Manuel](MANUAL.fr.md) &nbsp;|&nbsp; [Télécharger](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Soutenir](https://ko-fi.com/martinfilip)
 
@@ -21,8 +23,8 @@ C’est pour cet appareil : le **ImmersionRC PowerPlay** blanc.
 > **Tu peux changer la langue partout.** Cette page : les liens en haut. Le guide web : les boutons en haut. Le menu de l’appareil : *Général* → *Langue*.
 
 > [!NOTE]
-> **Ça marche.** La version 0.8 tourne sur un vrai PowerPlay blanc.
-> **La version 0.9 est nouvelle :** tes vidéos avec aperçu, cinq effets à la fois, les effets des vieux caméscopes, un film et une bande plus réalistes, une image de départ, histogramme RGB, niveau du son et plus encore ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, personne ne l’a encore confirmée sur un appareil. Pour jouer la sécurité, prends la [v0.8](https://berwiin.github.io/M-POWERPLAY-FX/v0.8.html).
+> **Ça marche.** La version 0.9 tourne sur un vrai PowerPlay blanc.
+> **La version 0.10 est nouvelle :** des titres en deux langues que tu vois pendant le choix, un menu dont la transparence marche vraiment, une teinte vers le violet ou le vert, un vignettage blanc, le bleu comme couleur standard et un niveau du son réparé ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire. Pour jouer la sécurité, prends la [v0.9](https://berwiin.github.io/M-POWERPLAY-FX/v0.9.html).
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu l’utilises à tes risques, sans garantie. Fais la sauvegarde de l’étape 2 du guide, elle prend trois minutes. Aucun lien avec ImmersionRC.
@@ -101,7 +103,7 @@ Le film tourne à 16 ou 24 images par seconde, avec du grain, de la poussière, 
 
 ![Tes propres titres](img/fr/titles.webp)
 
-Écris 30 lignes dans le guide web, dans n’importe quelle langue et avec la police de ton choix. Dans le menu, tu choisis la ligne, l’un des 12 styles et la place.
+Écris 30 lignes dans chacune de deux langues dans le guide web, avec la police de ton choix. Sur l’appareil tu changes de langue en haut de la liste, puis tu choisis la ligne, l’un des 12 styles et la place. Tu vois le titre dans l’image pendant le choix.
 
 ## Ça commence par ton image
 
@@ -132,10 +134,10 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sept langues, 
 | **Débit** | 4, 8, 16, 24, 30 Mbps ou d’origine |
 | **Images/s** | 60P / 50P ou 30P / 25P |
 | **Micro** | de +18 à −18 dB, muet, automatique |
-| **Niveau du son** | gauche et droite en dB avec vert, jaune et rouge, comme sur un caméscope |
+| **Niveau du son** | en dB avec vert, jaune et rouge, comme sur un caméscope |
 | **Histogramme** | luminosité ou RGB, en rouge le blanc brûlé et le noir perdu |
 | **Signe REC** | REC et la durée, chacun où tu veux |
-| **Image** | 12 looks, luminosité, contraste, saturation, vignettage, zoom jusqu’à 4× |
+| **Image** | 12 looks, luminosité, contraste, saturation, teinte vers le vert ou le violet, vignettage noir ou blanc, zoom jusqu’à 4× |
 | **À l'image** | REC, heure, PLAY, rembobinage, viseur, bandes cinéma, tiers |
 | **Bip début** | deux courts = enregistre, un long = fin. Toi tu les entends, la vidéo non |
 | **Molette** | dans l’image en direct : tourner = effet, maintenir = force |
@@ -146,17 +148,20 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sept langues, 
 
 ## Comment l’obtenir
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr"><img src="img/fr/install.svg" width="760" alt="Installer M-POWERPLAY-FX. Ouvre le guide pas à pas dans ton navigateur"></a></p>
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr"><img src="img/fr/install.svg" width="760" alt="Installer M-POWERPLAY-FX. La façon conseillée : pas à pas dans ton navigateur"></a></p>
 
 1. Ouvre le **[guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** et avance pas à pas : sauvegarde, vérification, tes titres, image de départ, firmware, installation.
 2. Pas d’internet à l’atelier ? Télécharge [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) et ouvre le d’un double clic. Le même guide, hors ligne, sous Windows et macOS.
 
 Il te faut le `powerplay.bin` d’origine **2.0032.01** depuis la [page du fabricant](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Il ne fait pas partie de ce projet. Le guide ajoute les effets à ta copie dans le navigateur, rien n’est envoyé. Le téléchargement ne marche pas ? Le guide peut aussi le prendre dans la sauvegarde de l’étape 2.
 
+<a id="models"></a>
+
 | Modèle | |
 |---|---|
-| PowerPlay blanc d’ImmersionRC, firmware 2.0032.01 | pris en charge |
-| PowerPlay SE noir, Gen2 HDMI (`SigmastarUpgradeSD.bin`) | **non**, autre puce |
+| Blanc, le menu indique `0002.0032.0001` | **marche** sur un vrai |
+| Noir, le menu indique `0002.0032.0001` | devrait marcher, mais **pas testé**, car je n’ai pas de noir. Le guide vérifie d’abord ta sauvegarde. [Dis-moi](https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md) comment ça s’est passé, s’il te plaît |
+| Noir SE (`RS_M860`), noir ou transparent avec HDMI (`RS_M860_HDMI`) | **pas encore.** Autre puce, autre système. N’installe jamais le fichier du blanc |
 
 **Retour en arrière :** installe de la même façon le `powerplay.bin` d’origine ou le fichier que le guide crée à partir de ta sauvegarde.
 

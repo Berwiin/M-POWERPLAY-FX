@@ -3,7 +3,7 @@
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps. This page has the details. **Version 0.8 runs on a real white PowerPlay.** Version 0.9 passed all tests in the emulator, nobody has confirmed it on a device yet.
+> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps. This page has the details. **Version 0.9 runs on a real white PowerPlay.** Version 0.10 passed all tests in the emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -28,7 +28,7 @@
 
 | What | Why |
 |---|---|
-| **White ImmersionRC PowerPlay** | Only this model. Black PowerPlay SE and Gen2 HDMI are **not supported**, they use a different chip. |
+| **PowerPlay whose menu says `0002.0032.0001`** | The white one works. A black one with the same line should work too, but **that is not tested**, because I do not own one. Black SE (`RS_M860`) and the one with HDMI (`RS_M860_HDMI`) are **not supported yet**, they have a different chip and this file would break them. |
 | **Firmware v2.0032.01 on the PowerPlay** | Check it in the original menu: **General → Firmware Version**. |
 | **The original `powerplay.bin` v2.0032.01** | The modified firmware is made from it. [Download it from the maker](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) or use the copy you already have. |
 | **microSD card, 32 GB or smaller** | Must be **FAT32**. Formatting erases it, so nothing important on it. |
@@ -110,7 +110,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 ## 4. Make the modified firmware
 
 1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one. If the download does not work, click **Use my backup**: your backup from chapter 2 contains the same firmware and the guide takes it from there.
-2. Step **Titles**: 30 lines you can put on the picture. Change them in any language, choose the lettering, or leave them.
+2. Step **Titles**: two languages with 30 lines each. Choose the languages, change the lines, choose the lettering, or leave everything. On the device you change the language at the top of the title list.
 3. Step **Start picture**: what you see when you switch the camera on. Keep ours or drop your own picture there.
 4. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
 
@@ -179,7 +179,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 | Wheel pressed | opens a list or a slider, confirms a choice |
 | Menu (back) | out of a list without a change, from the rows to the icons, from the icons out |
 
-In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. The menu opens where you left it. A dot at the icon of a tab means that something in it is on.
+In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. The menu opens where you left it. A dot at the icon of a tab means that something in it is on. While you choose a title, its style or its place, the list gets shorter and moves out of the way, so you see the title.
 
 **Sliders** open as a strip at the bottom, so you see the whole picture. Wheel right is more, left is less, press to confirm, back restores the old value.
 
@@ -191,7 +191,7 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 |---|---|
 | **Files** | your videos with a preview: play, lock, delete. The original player, delete all, format, free space |
 | **Effects** | five effects on top of each other, with style and strength right below each, automatic changes, everything off |
-| **Picture** | colours, brightness, contrast, saturation, vignette, zoom |
+| **Picture** | colours, brightness, contrast, saturation, tint from green to purple, vignette in black or white, zoom |
 | **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture, random disturbance, start and end of a clip, title with its style and place |
 | **Recording** | mode, quality, bitrate, 60P/50P or 30P/25P, clip time, time lapse. Bitrate and frame rate count from the next recording |
 | **Sound** | sound recording, microphone in dB, beeps, reminder while recording, button beep, start melody |
