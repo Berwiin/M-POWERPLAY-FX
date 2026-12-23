@@ -14,6 +14,7 @@ On the screen and in the recording, switched with the wheel.
 > [!NOTE]
 > **It works.** Version 0.6 was flashed to a real white PowerPlay on 22 December 2026: effects, frames, titles, languages and recording are confirmed on the device.
 > **Version 0.7** (new menu, beeps, remembered settings, CRT, better film) fixes what that test showed. It passes all tests in the CPU emulator, nobody has confirmed it on a device yet.
+> The guide below makes version 0.7. If you want to play safe, take [v0.6](https://github.com/Berwiin/M-powerplay-FX/releases/tag/v0.6).
 
 > [!WARNING]
 > Modified firmware can damage the device. You use it at your own risk, without any warranty. Make the backup from step 2 of the guide, it takes three minutes.
