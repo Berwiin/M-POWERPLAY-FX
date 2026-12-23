@@ -5,26 +5,25 @@
 **Live effects, film looks, frames and titles for the white ImmersionRC PowerPlay.**
 On the screen and in the recording, switched with the wheel.
 
-<img src="docs/img/demo.gif" width="600" alt="Effects changing one after another">
+<img src="docs/img/demo.gif" width="520" alt="Effects changing one after another">
 
 ### [Open the step by step guide](https://berwiin.github.io/M-powerplay-FX/) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-powerplay-FX/releases) &nbsp;|&nbsp; [Česky](docs/NAVOD.md) &nbsp;|&nbsp; [Manual](docs/MANUAL.md)
 
 </div>
 
 > [!NOTE]
-> **It works.** Version 0.5 was flashed to a real white PowerPlay on 22 December 2026 and the live effects run on it.
-> **Version 0.6** (everything new below) is fresh: it passes all tests in the CPU emulator, but nobody has confirmed it on a device yet.
-> If you want to play safe, take [v0.5](https://github.com/Berwiin/M-powerplay-FX/releases/tag/v0.5).
+> **It works.** Version 0.6 was flashed to a real white PowerPlay on 22 December 2026: effects, frames, titles, languages and recording are confirmed on the device.
+> **Version 0.7** (new menu, beeps, remembered settings, CRT, better film) fixes what that test showed. It passes all tests in the CPU emulator, nobody has confirmed it on a device yet.
 
 > [!WARNING]
 > Modified firmware can damage the device. You use it at your own risk, without any warranty. Make the backup from step 2 of the guide, it takes three minutes.
 > Not affiliated with ImmersionRC.
 
-## 29 effects, up to three at once
+## 30 effects, up to three at once
 
 ![All effects](docs/img/effects.jpg)
 
-Choose *Effect*, *Effect 2* and *Effect 3* and they are put on top of each other. Every effect has its own styles, four strengths and it can change by itself (*Auto FX*) after some seconds or with every clip.
+Choose *Effect 1*, *2* and *3* and they are put on top of each other. Every effect has its own styles, four strengths and it can change by itself (*Auto FX*) after some seconds or with every clip.
 
 <table><tr><td width="50%">
 
@@ -44,11 +43,17 @@ Choose *Effect*, *Effect 2* and *Effect 3* and they are put on top of each other
 
 ![Looks](docs/img/looks.jpg)
 
+## Old television
+
+![CRT](docs/img/crt.jpg)
+
+Bent glass, lines of the beam, stripes of the phosphor and a slow bar. Use it as an effect, or as *Screen* over everything else.
+
 ## Frames
 
 ![Frames](docs/img/frames.jpg)
 
-Film gates shake, flicker and burn. Cameras and the TV are pictures rendered for this project, the live picture sits inside their screen.
+Film runs at 16 or 24 pictures a second, with grain, dust, scratches, a lamp that flickers and a gate that is never quite straight. Cameras and the TV are pictures rendered for this project, the live picture sits inside their screen and is never stretched.
 
 <p align="center"><img src="docs/img/burning.gif" width="32%" alt="Burning film"> <img src="docs/img/title.gif" width="32%" alt="Title"> <img src="docs/img/glitch.gif" width="32%" alt="Glitch"></p>
 
@@ -58,7 +63,11 @@ Film gates shake, flicker and burn. Cameras and the TV are pictures rendered for
 
 Write 30 lines in the web guide, in any language and with a font of your choice. In the menu you pick the line, one of 12 styles and the place.
 
-## Menu in seven languages, in your colours
+## A menu made for the wheel
+
+<p align="center"><img src="docs/img/menu.gif" width="480" alt="Walking through the menu"></p>
+
+Seven tabs, things that belong together are together. While you scroll through a list the picture changes at once. The menu opens where you left it.
 
 ![Menu](docs/img/menu.png)
 
@@ -72,11 +81,12 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. 18 colours for
 | **Frame rate** | 60P / 50P or 30P / 25P |
 | **Microphone** | +18 to −18 dB, mute, automatic |
 | **Picture** | 12 looks, contrast, vignette, zoom up to 4×, histogram |
-| **Overlays** | REC, timecode, PLAY, rewind, viewfinder, cinema bars, thirds, info |
+| **Overlays** | REC, timecode, PLAY, rewind, viewfinder, cinema bars, thirds |
+| **Beeps** | two short = recording, one long = stopped. Or choose your own, with a reminder while recording |
 | **Wheel** | in the live picture: turn = effect, hold = strength |
-| **FX Reset** | everything off with one press |
+| **Turn All Off** | everything off at once |
 
-After switching off, all effects are off again. That is on purpose: an effect that misbehaves can never survive a restart. Language, colours, icons, bitrate, frame rate, microphone, strength and wheel are remembered.
+After switching off, all effects are off again. That is on purpose: an effect that misbehaves can never survive a restart. Language, colours, icons, beeps, bitrate, frame rate, microphone, strength and wheel are remembered.
 
 ## How to get it
 
@@ -94,7 +104,7 @@ You need the original `powerplay.bin` **2.0032.01** from the [maker's download p
 
 ## Tried it?
 
-Please [tell us](https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md), even one line helps. Useful numbers: *Overlay, Info*.
+Please [tell us](https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md), even one line helps. Useful numbers: *General, Speed Info*.
 
 <details>
 <summary><b>For developers</b></summary>
@@ -107,17 +117,18 @@ python3 tools/emutest.py out/powerplay.bin        # runs the patched firmware co
 
 | Where | What |
 |---|---|
-| `engine/device/fx.c`, `deco.c`, `ui.c` | effects, frames and titles, menu |
+| `engine/device/fx.c`, `deco.c` | effects, frames and titles |
+| `engine/device/menu.c`, `ui.c` | menu, texts |
 | `engine/device/hook.c`, `stubs.S` | loader and hooks in the firmware |
 | `assets/` | sources of frames (Blender scripts), icons, texts, demo clip |
 | `docs/` | web guide, manual, [how it is hooked in](docs/HOOKS.md), [findings](docs/FINDINGS.md) |
 
-**What is changed in the file:** a small resident part over the vendor's self test functions (only reachable from a serial console), 11 branches into it, the lists of two menu pages, value ranges of 8 unused settings, and the engine with its data in an area of the flash that is empty (`0x460000` to `0x560000`). The engine is copied to RAM one second after the picture appears and checked by CRC. If anything is wrong it is not used and the camera works like the original. The boot code and the SD update are not touched.
+**What is changed in the file:** a small resident part over the vendor's self test functions (only reachable from a serial console), 12 branches into it, one more line in the original menu, value ranges of 14 unused settings, and the engine with its data in an area of the flash that is empty (`0x460000` to `0x560000`). The engine is copied to RAM one second after the picture appears and checked by CRC. If anything is wrong it is not used and the camera works like the original. The boot code and the SD update are not touched.
 
-**Tested before every release:** over 2000 combinations of effects, frames, titles and picture sizes with memory checks, 200 settings byte for byte on the emulated CPU, every menu entry in the real menu code, damaged flash data, full memory.
+**Tested before every release:** over 1000 combinations of effects, frames, titles and picture sizes with memory checks, 200 settings byte for byte on the emulated CPU, every value of every menu row, the settings file the firmware writes, damaged flash data, full memory.
 
 </details>
 
 ## Thanks and licence
 
-Scripts, engine and artwork: MIT, see [LICENSE](LICENSE). Menu font: Noto Sans and Noto Sans SC, page font: Saira, both SIL Open Font License. The idea of a wheel and a strength knob comes from camcorder style firmware such as INVIZ REPLAY, all code and pictures here are our own. The PowerPlay firmware belongs to its owners and is not part of this repository.
+Scripts, engine and artwork: MIT, see [LICENSE](LICENSE). Fonts: Saira and Noto Sans SC, both SIL Open Font License. The idea of a wheel and a strength knob comes from camcorder style firmware such as INVIZ REPLAY, all code and pictures here are our own. The PowerPlay firmware belongs to its owners and is not part of this repository.

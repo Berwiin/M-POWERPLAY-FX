@@ -3,7 +3,7 @@
 > [!NOTE]
 > Všechny kroky tě provede **[webový průvodce](https://berwiin.github.io/M-powerplay-FX/)** (umí česky). Tady je totéž podrobněji.
 >
-> **Verze 0.5 je ověřená na skutečném bílém PowerPlayi.** Verze 0.6 je nová, prošla všemi testy v emulátoru, ale na zařízení ji zatím nikdo nepotvrdil.
+> **Verze 0.6 běží na skutečném bílém PowerPlayi** (efekty, rámečky, titulky i nahrávání). Verze 0.7 má nové menu, pípání a pamatuje si nastavení. Prošla všemi testy v emulátoru, na zařízení ji zatím nikdo nepotvrdil.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Děláš to na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -119,7 +119,7 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 ## 5. Instalace
 
 ### 5.1 Příprava
-1. **Udělal jsi krok 2 a 3?** Máš zálohu na dvou místech a patcher hlásil COMPATIBLE? Jestli ne, vrať se.
+1. **Udělal jsi krok 2 a 3?** Máš zálohu na dvou místech a kontrola zálohy napsala Sedí? Jestli ne, vrať se.
 2. PowerPlay **plně nabij** a nech připojenou nabíječku.
 3. Naformátuj kartu na FAT32.
 4. Na kartu nakopíruj **jen** upravený `powerplay.bin`:
@@ -138,10 +138,10 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 ### 5.3 Co zkontrolovat po instalaci
 1. Naběhne PowerPlay a vidíš živý obraz z kamery?
 2. Nastavení menu se po aktualizaci vrací na výchozí hodnoty. Zkontroluj **datum, čas a kvalitu videa**.
-3. Asi sekundu po obraze se načtou efekty. Na stránce **Dvr** má být *Effect* a pod ním další položky (30 celkem), na stránce **General** přibyl *Language*, *Menu Colour*, *Select Colour* a *Icons*.
-   Kdyby místo *Effect* svítilo **FX: ...**, efekty se nenačetly a krabička funguje jako originál. Pošli nám ten text.
-4. Češtinu zapneš v **General → Language → Čeština**.
-5. Nejdřív zkus něco lehkého: **Effect → B&W**. Pak nahraj krátké video a pusť si ho.
+3. Asi sekundu po obraze se načtou efekty a s nimi nové menu: vlevo sedm ikon, vedle nich řádky, vpravo pořád vidíš obraz.
+   Kdyby se otevřelo původní modré menu a v něm řádek **FX: ...**, efekty se nenačetly a krabička funguje jako originál. Pošli nám ten text.
+4. Češtinu zapneš pod ozubeným kolečkem: **Language → Čeština**.
+5. Nejdřív zkus něco lehkého: **Efekt 1 → Černobílá**. Pak nahraj krátké video a pusť si ho.
 6. Potom zkoušej další efekty.
 
 ### 5.4 Ovládání
@@ -154,31 +154,36 @@ Soubor musí ležet přímo na kartě (ne ve složce) a jmenovat se **přesně**
 | Podržet kolečko dolů | slabší efekt |
 
 * Název efektu se na chvíli ukáže jen na displeji, do nahrávky se nedostane.
-* Efekty, Look, Contrast, Vignette i Overlay jsou vidět **na displeji i v nahrávce**.
-* Kdyby ti kolečko překáželo, vypni ho v menu: **Dvr → Wheel → Off**.
-* **Po vypnutí a zapnutí jsou všechny efekty vypnuté.** Je to schválně: kdyby nějaký efekt zlobil, stačí vytáhnout baterii a znovu zapnout.
-* **Overlay → Info** ukáže velikost obrazu a kolik milisekund zabere jeden snímek. Tenhle údaj nám prosím pošli.
+* Efekty, barvy, rámečky, titulky i texty jsou vidět **na displeji i v nahrávce**. Histogram, ikony a informace o rychlosti jen na displeji.
+* Kdyby ti kolečko překáželo: **Obecné → Kolečko → Vypnuto**.
+* **Po vypnutí a zapnutí jsou všechny efekty vypnuté.** Je to schválně: kdyby nějaký efekt zlobil, stačí vytáhnout baterii a znovu zapnout. Jazyk, barvy menu, síla, zvuky, mikrofon, bitrate a ostatní nastavení zůstanou.
 
-### 5.5 Co je v menu
+### 5.5 Menu
 
-| Položka | Co dělá |
+![Menu](img/menu.gif)
+
+| Tlačítko | Co dělá |
 |---|---|
-| **Effect, FX Style** | efekt a jeho podoba. Mozaika má 12 tvarů, kaleidoskop 12 zrcadlení, glitch 6 druhů |
-| **Effect 2, Effect 3** | další efekty, skládají se na sebe v tomhle pořadí. Každý má svůj styl |
-| **FX Strength** | síla pro všechny najednou |
-| **Auto FX** | střídá efekty sám po 5 s až 1 min, nebo s každým klipem |
-| **FX Reset → Yes** | vypne všechno |
-| **Look, Contrast, Vignette, Zoom** | barvy, kontrast, tmavé rohy, přiblížení |
-| **Overlay** | REC, čas, přetáčení, hledáček, pruhy |
-| **Frame** | filmy (35, 16, 8 mm, 50. léta, hořící), staré kamery, televize, dětský foťák a telefon |
-| **Title, Title Style, Title Place** | tvoje titulky, 12 podob, umístění. Animace začne znovu se začátkem nahrávání |
-| **Histogram** | jen na displeji |
-| **Bitrate, Frame Rate, Mic Volume** | kvalita nahrávky, 60P/50P nebo 30P/25P, mikrofon v dB. Bitrate a snímky platí od další nahrávky |
-| **Icons** (General) | roh, ve kterém se ukazuje, co je zapnuté |
-| **Menu Colour, Select Colour** (General) | barva menu a vybraného řádku |
+| Kolečko | o řádek dál. Za posledním řádkem pokračuje další záložka |
+| Stisk kolečka | otevře seznam, potvrdí volbu |
+| Menu (zpět) | ze seznamu zpátky beze změny, z řádků na ikony, z ikon ven |
+
+V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka značí, co je právě nastavené. Menu se příště otevře tam, kde jsi skončil.
+
+| Záložka | Co v ní je |
+|---|---|
+| **Efekty** | Efekt 1, 2 a 3 na sobě, každý se svým stylem. Další řádek se objeví, až když je k čemu. Síla, Auto efekty, Vypnout vše (Zrušit / Potvrdit) |
+| **Obraz** | barvy, kontrast, vinětace, zoom |
+| **Překryvy** | Rámeček (filmy, staré kamery, televize, foťáky), Obrazovka (CRT televize přes všechno), Na obraze (REC, čas, hledáček, pruhy), Titulek a jeho styl a místo |
+| **Nahrávání** | kvalita, datový tok, 60P/50P nebo 30P/25P, časosběr. Datový tok a snímky platí od další nahrávky |
+| **Zvuk** | nahrávání zvuku, mikrofon v dB, pípnutí na startu a na konci, připomínka při nahrávání, pípání tlačítek |
+| **Karta SD** | přehrávání, režim nahrávání, délka klipu, formátování |
+| **Obecné** | jazyk, histogram, ikony, kolečko, barvy menu, info o rychlosti, čas, verze, reset |
+
+**Pípání.** Výchozí nastavení: dvě krátká pípnutí začátek, jedno dlouhé konec. V záložce Zvuk si vybereš jiné a hned ho uslyšíš. Pípá druhý čip v krabičce a umí jen jedno pípnutí na povel, takže „dlouhé“ skládáme z několika za sebou.
 
 > [!TIP]
-> Tři efekty najednou jsou pro čip hodně práce. Když nestíhá, sám ubere na jemnosti. Přepnutím na **30P / 25P** má dvakrát víc času.
+> Tři efekty najednou jsou pro čip hodně práce. Když nestíhá, sám počítá méně řádků nebo jen každý druhý snímek. Přepnutím na **30P / 25P** má dvakrát víc času. Kolik to stojí, ukáže **Obecné → Info o rychlosti**, tahle čísla nám prosím pošli.
 
 Když něco z toho nefunguje, vrať se k originálu (kapitola 6) a napiš nám přes **GitHub Issues → Test report**. Pomůže to všem.
 
@@ -221,12 +226,13 @@ Postup:
 **PowerPlay nepřijme `powerplay-original.bin`**
 * Použij místo něj originální `powerplay.bin` v2.0032.01. Nastavení si pak nastav ručně.
 
-**Po instalaci nejsou nové položky v menu**
+**Po instalaci se otevírá původní menu**
+* Je v něm řádek **FX: ...**? Pošli nám jeho text.
 * Zkontroluj verzi ve **General → Firmware Version** a zkus instalaci zopakovat.
 
 **Obraz se seká, zamrzl nebo efekt zlobí**
 * Vytáhni baterii a znovu zapni. Všechny efekty jsou po zapnutí vypnuté.
-* Napiš nám, který efekt to byl a co ukazuje **Overlay → Info**.
+* Napiš nám, který efekt to byl a co ukazuje **Obecné → Info o rychlosti**.
 
 **Po instalaci PowerPlay nenaběhne (černá obrazovka)**
 1. **Nepanikař a nic nerozebírej.**

@@ -8,16 +8,18 @@ labels: test-report
 **Device:** white ImmersionRC PowerPlay / other:
 **Firmware before (General > Firmware Version):**
 **Did the guide say your backup matches:**
-**Version flashed (0.5 or 0.6):**
+**Version flashed (0.6 or 0.7):**
 
 **If the menu shows "FX: ...", what exactly:**
 
 - [ ] Update finished
 - [ ] Device boots with live picture
-- [ ] New items visible on the Dvr page
+- [ ] The new menu opens (icons on the left)
 - [ ] Recording works
+- [ ] Language and colours are still set after switching off and on
+- [ ] Two short beeps at the start, a long one at the end
 
-**Overlay > Info, numbers on the screen (with an effect on):**
+**General > Speed Info, numbers on the screen (with an effect on):**
 
 **PAL or NTSC camera:**
 

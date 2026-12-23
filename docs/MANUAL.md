@@ -3,7 +3,7 @@
 > [!NOTE]
 > The **[web guide](https://berwiin.github.io/M-powerplay-FX/)** takes you through all steps. This page has the details.
 >
-> **Version 0.5 is proven on a real white PowerPlay.** Version 0.6 is new: it passed all tests in the emulator, nobody has confirmed it on a device yet.
+> **Version 0.6 runs on a real white PowerPlay** (effects, frames, titles and recording). Version 0.7 has a new menu, beeps and remembers its settings. It passed all tests in the emulator, nobody has confirmed it on a device yet.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -116,7 +116,7 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 ## 5. Install
 
 ### 5.1 Preparation
-1. **Did you do steps 2 and 3?** Backup in two places and COMPATIBLE? If not, go back.
+1. **Did you do steps 2 and 3?** Backup in two places and the check said it matches? If not, go back.
 2. **Fully charge** the PowerPlay and keep the charger connected.
 3. Format the card as FAT32.
 4. Copy **only** the modified `powerplay.bin` to the card:
@@ -135,9 +135,9 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 ### 5.3 Check after installing
 1. Does the PowerPlay start and show the live camera picture?
 2. Menu settings return to defaults after an update. Check **date, time and video quality**.
-3. The effects load about a second after the picture. The **Dvr** page has *Effect* and more below it (30 entries), the **General** page has *Language*, *Menu Colour*, *Select Colour* and *Icons*.
-   If you see **FX: ...** instead of *Effect*, the effects did not load and the camera works like the original. Please send us that text.
-4. Start with something light: **Effect → B&W**. Record a short clip and play it back.
+3. The effects load about a second after the picture, and the new menu with them: seven icons on the left, rows beside them, the live picture on the right.
+   If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send us that text.
+4. Start with something light: **Effect 1 → B&W**. Record a short clip and play it back.
 5. Then try the other effects.
 
 ### 5.4 Controls
@@ -150,33 +150,38 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 | Hold the wheel down | weaker |
 
 * The name of the effect shows on the screen for a moment, it is not recorded.
-* Effects, Look, Contrast, Vignette and Overlay are visible **on the screen and in the recording**.
-* To switch the wheel function off: **Dvr → Wheel → Off**.
-* **After switching off and on, all effects are off.** This is on purpose: if an effect misbehaves, pull the battery and start again.
-* **Overlay → Info** shows the picture size and how many milliseconds one frame takes. Please send us these numbers.
+* Effects, colours, frames, titles and texts are visible **on the screen and in the recording**. Histogram, icons and speed info are only on the screen.
+* To switch the wheel function off: **General → Wheel → Off**.
+* **After switching off and on, all effects are off.** This is on purpose: if an effect misbehaves, pull the battery and start again. Language, menu colours, strength, sounds, microphone, bitrate and the other settings stay.
 
 If something does not work, go back to stock (chapter 6) and tell us in **GitHub Issues → Test report**.
 
-### 5.5 What is in the menu
+### 5.5 The menu
 
-| Entry | What it does |
+![Menu](img/menu.gif)
+
+| Button | What it does |
 |---|---|
-| **Effect, FX Style** | the effect and its variant. Mosaic has 12 shapes, Kaleido 12 mirrors, Glitch 6 kinds |
-| **Effect 2, Effect 3** | more effects, put on top in this order. Each has its own style |
-| **FX Strength** | for all of them |
-| **Auto FX** | changes the effect by itself after 5 s to 1 min, or with every clip |
-| **FX Reset → Yes** | everything off |
-| **Look, Contrast, Vignette, Zoom** | colours, contrast, dark corners, closer |
-| **Overlay** | REC, time, rewind, viewfinder, bars |
-| **Frame** | films (35, 16, 8 mm, 1950s, burning), old cameras, TV, toy camera and phone |
-| **Title, Title Style, Title Place** | your lines, 12 styles, the place. The animation starts again when a recording starts |
-| **Histogram** | on the screen only |
-| **Bitrate, Frame Rate, Mic Volume** | quality of the recording, 60P/50P or 30P/25P, microphone in dB. Bitrate and frame rate count from the next recording |
-| **Icons** (General) | the corner that shows what is on |
-| **Menu Colour, Select Colour** (General) | colour of the menu and of the selected row |
+| Wheel | next row. After the last row the next tab follows |
+| Wheel pressed | opens a list, confirms a choice |
+| Menu (back) | out of a list without a change, from the rows to the icons, from the icons out |
+
+In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. Next time the menu opens where you left it.
+
+| Tab | What is in it |
+|---|---|
+| **Effects** | Effect 1, 2 and 3 on top of each other, each with its style. The next row appears when it makes sense. Strength, Auto FX, Turn All Off (Cancel / Confirm) |
+| **Picture** | colours, contrast, vignette, zoom |
+| **Overlays** | Frame (films, old cameras, TV, toy cameras), Screen (a CRT over everything), On Picture (REC, time, viewfinder, bars), Title with its style and place |
+| **Recording** | quality, bitrate, 60P/50P or 30P/25P, time lapse. Bitrate and frame rate count from the next recording |
+| **Sound** | sound recording, microphone in dB, beep at the start and at the end, reminder while recording, button beep |
+| **SD Card** | playback, record mode, clip time, format |
+| **General** | language, histogram, icons, wheel, menu colours, speed info, clock, version, reset |
+
+**Beeps.** Default: two short beeps for start, one long for stop. Pick another one in the Sound tab and you hear it at once. The beeper sits on a second chip that only knows "beep once", so the long one is made of several in a row.
 
 > [!TIP]
-> Three effects at once are a lot of work for the chip. When it cannot keep up it lowers the detail by itself. **30P / 25P** gives it twice the time.
+> Three effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30P / 25P** gives it twice the time. **General → Speed Info** shows what it costs, please send us these numbers.
 
 ---
 
@@ -217,12 +222,13 @@ Steps:
 **The PowerPlay does not accept `powerplay-original.bin`**
 * Use the stock `powerplay.bin` v2.0032.01 instead and set your settings by hand.
 
-**No new menu items after installing**
+**The original menu opens after installing**
+* Is there a line **FX: ...** in it? Please send us its text.
 * Check **General → Firmware Version** and repeat the install.
 
 **The picture stutters, freezes or an effect misbehaves**
 * Pull the battery and start again. All effects are off after a start.
-* Tell us which effect it was and what **Overlay → Info** shows.
+* Tell us which effect it was and what **General → Speed Info** shows.
 
 **The PowerPlay does not start after installing (black screen)**
 1. **Do not panic and do not open it yet.**
