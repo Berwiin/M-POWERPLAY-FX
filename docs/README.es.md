@@ -15,7 +15,7 @@ En la pantalla y en la grabación, se cambian con la rueda.
 
 Es para este aparato: el **ImmersionRC PowerPlay**, una pequeña grabadora con pantalla para cámaras analógicas. Qué versiones valen: [más abajo](#models). No oficial, no es de ImmersionRC.
 
-[Manual](MANUAL.es.md) &nbsp;|&nbsp; [Descargar](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Apoyar](https://ko-fi.com/martinfilip)
+[Manual](MANUAL.es.md) &nbsp;|&nbsp; [Descargar](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [Apoyar](https://ko-fi.com/martinfilip)
 
 </div>
 

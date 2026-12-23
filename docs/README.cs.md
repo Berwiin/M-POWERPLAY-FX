@@ -15,7 +15,7 @@ Na displeji i v nahrávce, přepínají se kolečkem.
 
 Je to pro tuhle věc: **ImmersionRC PowerPlay**, malý rekordér s displejem pro analogové kamery. Které verze to umí: [viz níže](#models). Neoficiální, není to od ImmersionRC.
 
-[Návod](NAVOD.md) &nbsp;|&nbsp; [Stáhnout](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Podpořit](https://ko-fi.com/martinfilip)
+[Návod](NAVOD.md) &nbsp;|&nbsp; [Stáhnout](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [Podpořit](https://ko-fi.com/martinfilip)
 
 </div>
 

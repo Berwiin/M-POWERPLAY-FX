@@ -15,7 +15,7 @@ Auf dem Bildschirm und in der Aufnahme, umgeschaltet mit dem Rad.
 
 Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschirm für analoge Kameras. Welche Versionen passen: [siehe unten](#models). Inoffiziell, nicht von ImmersionRC.
 
-[Handbuch](MANUAL.de.md) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Unterstützen](https://ko-fi.com/martinfilip)
+[Handbuch](MANUAL.de.md) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [Unterstützen](https://ko-fi.com/martinfilip)
 
 </div>
 

@@ -15,7 +15,7 @@
 
 适用的机器：**ImmersionRC PowerPlay**，一台给模拟摄像机用的带屏小录像机。适用版本[见下文](#models)。非官方项目，与 ImmersionRC 无关。
 
-[手册](MANUAL.zh.md) &nbsp;|&nbsp; [下载](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
+[手册](MANUAL.zh.md) &nbsp;|&nbsp; [下载](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
 
 </div>
 

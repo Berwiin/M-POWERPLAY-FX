@@ -15,7 +15,7 @@
 
 C’est pour cet appareil : le **ImmersionRC PowerPlay**, un petit enregistreur à écran pour caméras analogiques. Quelles versions conviennent : [voir plus bas](#models). Non officiel, pas fait par ImmersionRC.
 
-[Manuel](MANUAL.fr.md) &nbsp;|&nbsp; [Télécharger](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Soutenir](https://ko-fi.com/martinfilip)
+[Manuel](MANUAL.fr.md) &nbsp;|&nbsp; [Télécharger](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [Soutenir](https://ko-fi.com/martinfilip)
 
 </div>
 

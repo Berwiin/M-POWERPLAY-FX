@@ -15,7 +15,7 @@ Na ekranie i w nagraniu, przełączane kółkiem.
 
 To jest do tego urządzenia: **ImmersionRC PowerPlay**, mały rejestrator z ekranem do kamer analogowych. Które wersje pasują: [patrz niżej](#models). Nieoficjalne, nie od ImmersionRC.
 
-[Instrukcja](MANUAL.pl.md) &nbsp;|&nbsp; [Pobierz](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Wesprzyj](https://ko-fi.com/martinfilip)
+[Instrukcja](MANUAL.pl.md) &nbsp;|&nbsp; [Pobierz](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [Wesprzyj](https://ko-fi.com/martinfilip)
 
 </div>
 

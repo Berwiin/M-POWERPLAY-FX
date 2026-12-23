@@ -15,7 +15,7 @@ On the screen and in the recording, switched with the wheel.
 
 This is what it is for: the **ImmersionRC PowerPlay**, a small recorder with a screen for analog cameras. Which versions fit: [see below](#models). Unofficial, not made by ImmersionRC.
 
-[Manual](docs/MANUAL.md) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Support](https://ko-fi.com/martinfilip)
+[Manual](docs/MANUAL.md) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [Support](https://ko-fi.com/martinfilip)
 
 </div>
 
