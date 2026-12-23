@@ -3,7 +3,7 @@
 <b>Wybierz język:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <b>Polski</b> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki. Tu są szczegóły. **Wersja 0.9 działa na prawdziwym białym PowerPlayu.** Wersja 0.10 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
+> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki, a w **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl)** wypróbujesz całe menu. Tu są szczegóły. **Wersja 0.10 działa na prawdziwym białym PowerPlayu.** Wersja 0.11 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Robisz to na własne ryzyko. Projekt nie jest związany z firmą ImmersionRC.
@@ -34,7 +34,7 @@
 | **Karta microSD 32 GB lub mniejsza** | Musi być w **FAT32**. Formatowanie ją kasuje, więc nie trzymaj na niej nic ważnego. |
 | **Czytnik kart SD** | Do kopiowania plików. |
 | **Ładowarka lub naładowana bateria** | Podczas aktualizacji nie może zabraknąć zasilania. |
-| **Przewodnik** | W [przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl) (każdy system, także telefon) albo jako plik [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) do pracy bez internetu (Windows, macOS). |
+| **Przewodnik** | W [przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl), każdej, także w telefonie. |
 
 > [!TIP]
 > W Windows włącz rozszerzenia plików: w Eksploratorze **Wyświetl → Pokaż → Rozszerzenia nazw plików**. Inaczej plik może nazywać się `DumpNor2SD.bin.txt`, a ty tego nie zauważysz.
@@ -111,7 +111,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 1. Krok z oryginalnym firmware: przeciągnij oryginalny `powerplay.bin` v2.0032.01. Jeśli strona powie, że to inny plik, masz inną wersję albo już zmieniony. Jeśli pobieranie nie działa, kliknij **Użyj mojej kopii**: kopia z rozdziału 2 zawiera ten sam firmware i przewodnik weźmie go stamtąd.
 2. Krok z tytułami: dwa języki po 30 linijek. Wybierz języki, zmień linijki, wybierz czcionkę albo zostaw wszystko. Na urządzeniu język zmienisz na górze listy tytułów.
-3. Krok **Obraz startowy**: co zobaczysz po włączeniu. Zostaw nasz albo upuść tam własny obraz.
+3. Krok **Start**: co zobaczysz po włączeniu. Zostaw nasz pokaz z laserem albo upuść tam własny obraz lub wideo. Wideo może mieć 3 sekundy: przesuń ramkę na wybrany fragment i ustaw długość. Przewodnik sam dopasuje je do pamięci, najlepiej wyglądają krótkie i spokojne ujęcia.
 4. Ostatni krok: jedno kliknięcie i zapisuje się nowy `powerplay.bin`.
 
 > [!NOTE]
@@ -146,7 +146,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 1. Czy PowerPlay się uruchamia i pokazuje obraz na żywo?
 2. Po aktualizacji ustawienia wracają do domyślnych. Sprawdź **datę, godzinę i jakość wideo**.
-3. Najpierw pojawia się obraz startowy z kilkoma efektami (każdy przycisk go pomija), potem obraz na żywo. W menu jest osiem ikon po lewej i wiersze obok. Jeśli otworzy się oryginalne niebieskie menu z wierszem **FX: ...**, efekty się nie wczytały i kamera działa jak oryginał. Wyślij mi proszę ten tekst.
+3. Najpierw pojawia się pokaz startowy (każdy przycisk go pomija), potem obraz na żywo. W menu jest osiem ikon po lewej i wiersze obok. Jeśli otworzy się oryginalne niebieskie menu z wierszem **FX: ...**, efekty się nie wczytały i kamera działa jak oryginał. Wyślij mi proszę ten tekst.
 4. **Ustaw swój język:** ostatnia zakładka (koło zębate), pierwszy wiersz **Language → Polski**. Możesz go zmienić w każdej chwili.
 5. Zacznij od czegoś lekkiego: *Efekt 1* → *Czarno-białe*. Nagraj krótki klip i odtwórz go. Potem próbuj innych.
 
@@ -190,17 +190,17 @@ Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka
 | Zakładka | Co w niej jest |
 |---|---|
 | **Pliki** | twoje filmy z podglądem: odtwórz, zablokuj, usuń. Oryginalny odtwarzacz, usuń wszystko, format, wolne miejsce |
-| **Efekty** | pięć efektów jeden na drugim, styl i siła zaraz pod każdym, automatyczna zmiana, wyłącz wszystko |
-| **Obraz** | kolory, jasność, kontrast, nasycenie, odcień od zielonego do fioletowego, winieta czarna lub biała, zoom |
-| **Nakładki** | ramka i jej zoom, ekran telewizora na wszystkim, znaki na obrazie, losowe zakłócenia, początek i koniec klipu, tytuł, jego styl i miejsce |
+| **Efekty** | pięć efektów jeden na drugim, styl i siła zaraz pod każdym, automatyczna zmiana. Czerwony przycisk na końcu wyłącza wszystkie efekty |
+| **Obraz** | kolory, jasność, kontrast, nasycenie, odcień od zielonego do fioletowego, winieta czarna lub biała, zoom. Czerwony przycisk na końcu przywraca wartości domyślne |
+| **Nakładki** | ramka i jej zoom, ekran telewizora na wszystkim, znaki na obrazie, losowe zakłócenia, początek i koniec klipu, tytuł, jego styl i miejsce. Czerwony przycisk na końcu wyłącza wszystkie |
 | **Nagrywanie** | tryb, jakość, bitrate, 60P/50P lub 30P/25P, długość klipu, timelapse. Bitrate i klatki liczą się od następnego nagrania |
-| **Dźwięk** | nagrywanie dźwięku, mikrofon w dB, sygnały, przypomnienie w trakcie nagrania, dźwięk klawiszy, melodia startowa |
+| **Dźwięk** | nagrywanie dźwięku, mikrofon w dB, sygnał startu i końca, przypomnienie w trakcie nagrania, dźwięk klawiszy |
 | **Wyświetlacz** | ikony, histogram (także w RGB), poziom dźwięku w dB, miejsce na REC i czas nagrania, informacja o szybkości |
 | **Ogólne** | język, kolory i przezroczystość menu, kółko, pamiętaj efekty, pokaz startowy, automatyczne wyłączanie, zegar, wersja z kodem QR, wesprzyj mnie, reset |
 
 **Pliki.** Najnowszy film jest na górze. Naciśnij na nim kółko i wybierz *Odtwórz*, *Zablokuj* albo *Usuń*. Zablokowany film przetrwa *Usuń wszystko*. Po wyjściu z odtwarzacza wracasz do listy.
 
-**Sygnały.** Dwa krótkie oznaczają start, jeden długi koniec. Słychać je przed początkiem i po końcu nagrania, więc nie ma ich w filmie. W zakładce *Dźwięk* wybierzesz inny i od razu go usłyszysz.
+**Sygnały.** Jeden oznacza start, dwa koniec. W zakładce *Dźwięk* wybierasz dla każdego jeden, dwa, trzy lub żaden i od razu go słyszysz. Słychać je przed początkiem i po końcu nagrania, więc nie ma ich w filmie. Inna długość ani ton nie są możliwe, PowerPlay umie tylko te.
 
 **Zakłócenia.** Cyfrowe błędy albo szum z taśmy pojawiają się same i za każdym razem wyglądają inaczej. *Jak często* sięga od kilku sekund do kilku minut, na przykład co 5 do 15 s, a *Jak mocne* to suwak.
 

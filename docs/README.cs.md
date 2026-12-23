@@ -1,21 +1,23 @@
 <div align="center">
 
-<h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
+<h1><img src="img/logo.webp" width="100%" alt="M-POWERPLAY-FX"></h1>
 
 **Živé efekty, filmové vzhledy, rámečky a titulky pro ImmersionRC PowerPlay.**<br>
 Na displeji i v nahrávce, přepínají se kolečkem.
 
 <b>Vyber si jazyk:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Doporučená cesta: krok za krokem v prohlížeči"></a>
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Krok za krokem v prohlížeči"></a>
 
-**Uprav si ho podle sebe.** V průvodci si vložíš vlastní úvodní obrázek a napíšeš vlastní titulky ve dvou jazycích. Proto je průvodce nejlepší cesta, jak to nainstalovat.
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs"><img src="img/cs/demo.svg" width="760" alt="Vyzkoušej menu. Skutečné menu a všechny efekty přímo v prohlížeči"></a>
 
-<img src="img/cs/device.webp" width="640" alt="ImmersionRC PowerPlay: Efekty se střídají jeden za druhým">
+**Uprav si ho podle sebe.** V průvodci si vložíš vlastní úvodní obrázek nebo krátké video a napíšeš vlastní titulky ve dvou jazycích.
+
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs"><img src="img/cs/device.webp" width="640" alt="ImmersionRC PowerPlay: Efekty se střídají jeden za druhým"></a>
 
 Je to pro tuhle věc: **ImmersionRC PowerPlay**, malý rekordér s displejem pro analogové kamery. Které verze to umí: [viz níže](#models). Neoficiální, není to od ImmersionRC.
 
-[Návod](NAVOD.md) &nbsp;|&nbsp; [Stáhnout](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [Podpořit](https://ko-fi.com/martinfilip)
+[Návod](NAVOD.md) &nbsp;|&nbsp; [Vyzkoušej menu](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs) &nbsp;|&nbsp; [Podpořit](https://ko-fi.com/martinfilip)
 
 </div>
 
@@ -23,8 +25,8 @@ Je to pro tuhle věc: **ImmersionRC PowerPlay**, malý rekordér s displejem pro
 > **Jazyk si můžeš změnit všude.** Tahle stránka: odkazy nahoře. Webový průvodce: tlačítka nahoře. Menu v PowerPlayi: *Obecné* → *Jazyk*.
 
 > [!NOTE]
-> **Funguje to.** Verze 0.9 běží na skutečném bílém PowerPlayi.
-> **Verze 0.10 je nová:** titulky ve dvou jazycích, které při výběru rovnou vidíš, menu s průhledností, která opravdu funguje, odstín do fialové nebo zelené, bílá vinětace, modrá jako základní barva a opravená úroveň zvuku ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká. Když chceš jistotu, vezmi si [v0.9](https://berwiin.github.io/M-POWERPLAY-FX/v0.9.html).
+> **Funguje to.** Verze 0.10 běží na skutečném bílém PowerPlayi.
+> **Verze 0.11 je nová:** úvodní show s laserem, vlastní krátké video při startu, červená tlačítka, která vypnou celou záložku, jedno, dvě nebo tři pípnutí a [demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs), které si proklikáš ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká. Když chceš jistotu, vezmi [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Používáš ho na vlastní riziko a bez záruky. Udělej si zálohu podle kroku 2 v průvodci, zabere tři minuty. Projekt nemá nic společného s firmou ImmersionRC.
@@ -105,11 +107,11 @@ Film běží rychlostí 16 nebo 24 snímků za sekundu, se zrnem, prachem, škr�
 
 Ve webovém průvodci si napíšeš 30 nápisů v každém ze dvou jazyků a písmem podle sebe. Na zařízení nahoře v seznamu přepneš jazyk a vybereš nápis, jeden z 12 stylů a místo. Titulek při výběru rovnou vidíš v obraze.
 
-## Začíná tvým obrázkem
+## Začíná po tvém
 
-Po zapnutí projede úvodní obrázek pár efekty. Ve webovém průvodci si tam dáš vlastní. Může k němu hrát jedna z dvaceti známých melodií.
+Po zapnutí najde laser písmeno a to ho rozloží na všechny barvy světla. Nebo si ve webovém průvodci dej vlastní start: obrázek, který projede pár efekty, nebo video dlouhé až tři vteřiny. Průvodce ti ho nechá ostříhat a sám ho zmenší, aby se vešlo.
 
-<p align="center"><img src="img/start.webp" width="32%" alt="Začíná tvým obrázkem"> <img src="img/cs/title.webp" width="32%" alt="Titulek"> <img src="img/cube.webp" width="32%" alt="Koule a kostka"></p>
+<p align="center"><img src="img/start.webp" width="32%" alt="Začíná po tvém"> <img src="img/cs/title.webp" width="32%" alt="Titulek"> <img src="img/cube.webp" width="32%" alt="Koule a kostka"></p>
 
 ## Menu dělané na kolečko
 
@@ -139,19 +141,19 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sedm jazyků, 
 | **Nápis REC** | REC i časomíra, každé tam, kde je chceš |
 | **Obraz** | 12 vzhledů, jas, kontrast, sytost, odstín do zelené nebo fialové, černá nebo bílá vinětace, zoom až 4× |
 | **Na obraze** | REC, čas, PLAY, přetáčení, hledáček, kino pruhy, třetiny |
-| **Pípnutí start** | dvě krátká = nahrává, jedno dlouhé = konec. Ty je slyšíš, ve videu nejsou |
+| **Pípnutí start** | jednou = nahrává, dvakrát = konec, nebo jak chceš: jednou, dvakrát, třikrát nebo vůbec. Ty je slyšíš, ve videu nejsou |
 | **Kolečko** | v živém obraze: otočit = efekt, podržet = síla |
 | **Automat. vypnutí** | po 1 až 60 minutách bez obrazu a bez tlačítek |
-| **Vypnout vše** | všechno najednou pryč |
+| **Vypnout vše** | červené tlačítko na konci záložky: naráz vypne všechny efekty nebo všechny překryvy, obraz vrátí na výchozí hodnoty |
 
 **Co si pamatuje.** Jazyk, barvy, ikony, pípání, datový tok, mikrofon a ostatní nastavení zůstanou vždycky. U efektů, rámečků a titulků si vybereš: *Obecné* → *Pamatovat efekty*. Výchozí je vypnuto, pak je každý start čistý. Kdyby zapamatovaný efekt zlobil, podrž kolečko hned po zapnutí a nastartuje bez něj.
 
 ## Jak ho získat
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Doporučená cesta: krok za krokem v prohlížeči"></a></p>
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Krok za krokem v prohlížeči"></a></p>
 
-1. Otevři **[průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** a jdi krok za krokem: záloha, kontrola, titulky, úvodní obrázek, firmware, nahrání.
-2. Nemáš u stolu internet? Stáhni si [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) a otevři ho dvojklikem. Stejný průvodce, funguje bez připojení na Windows i macOS.
+1. Otevři **[průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** a jdi krok za krokem: záloha, kontrola, titulky, vlastní start, firmware, nahrání.
+2. Chceš si to nejdřív vyzkoušet? **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** je skutečné menu se všemi efekty přímo v prohlížeči.
 
 Potřebuješ originální `powerplay.bin` **2.0032.01** ze [stránky výrobce](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Není součástí tohoto projektu. Průvodce přidá efekty do tvojí kopie přímo v prohlížeči, nic se nikam neposílá. Nejde stáhnout? Průvodce ho umí vzít i ze zálohy, kterou si uděláš v kroku 2.
 
@@ -175,7 +177,7 @@ Něco nefunguje, nebo ti chybí efekt, rámeček či jazyk? Neváhej mi napsat t
 
 ## Poděkování a licence
 
-**Stažení a používání je zadarmo, ale není to open source.** Můžeš si ho nahrát do svých zařízení a se svými videi dělat, co chceš. Nesmíš ho upravovat, prodávat ani znovu zveřejňovat. Chceš něco změnit, nebo to použít jinde? Napiš mi. Přesné znění je v [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Písma: Saira a Noto Sans SC, obě SIL Open Font License. Nápad s kolečkem a silou efektu pochází z firmwarů ve stylu videokamer, jako je INVIZ REPLAY, všechen kód a obrázky jsou tady vlastní. Firmware PowerPlaye patří jeho majitelům a není součástí tohoto repozitáře.
+**Používání je zadarmo, ale není to open source.** Můžeš si ho nahrát do svých zařízení a se svými videi dělat, co chceš. Nesmíš ho upravovat, prodávat ani znovu zveřejňovat. Chceš něco změnit, nebo to použít jinde? Napiš mi. Přesné znění je v [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Písma: Saira a Noto Sans SC, obě SIL Open Font License. Nápad s kolečkem a silou efektu pochází z firmwarů ve stylu videokamer, jako je INVIZ REPLAY, všechen kód a obrázky jsou tady vlastní. Firmware PowerPlaye patří jeho majitelům a není součástí tohoto repozitáře.
 
 ## Podpoř projekt
 

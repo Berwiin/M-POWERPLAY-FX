@@ -1,21 +1,23 @@
 <div align="center">
 
-<h1><img src="img/logo.webp" width="820" alt="M-POWERPLAY-FX"></h1>
+<h1><img src="img/logo.webp" width="100%" alt="M-POWERPLAY-FX"></h1>
 
 **为 ImmersionRC PowerPlay 带来实时特效、胶片质感、边框和字幕。**<br>
 屏幕和录像中都能看到，用滚轮切换。
 
 <b>选择语言:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <b>中文</b>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 推荐方式：在浏览器中一步一步来"></a>
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中一步一步完成"></a>
 
-**做成你自己的样子。**在指南里可以放入自己的开机画面，并用两种语言写自己的字幕。所以推荐用指南来安装。
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh"><img src="img/zh/demo.svg" width="760" alt="试用菜单. 真实菜单与全部特效，直接在浏览器中运行"></a>
 
-<img src="img/zh/device.webp" width="640" alt="ImmersionRC PowerPlay: 特效依次切换">
+**做成你自己的样子。**在指南里可以放入自己的开机图片或短视频，并用两种语言写自己的字幕。
+
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh"><img src="img/zh/device.webp" width="640" alt="ImmersionRC PowerPlay: 特效依次切换"></a>
 
 适用的机器：**ImmersionRC PowerPlay**，一台给模拟摄像机用的带屏小录像机。适用版本[见下文](#models)。非官方项目，与 ImmersionRC 无关。
 
-[手册](MANUAL.zh.md) &nbsp;|&nbsp; [下载](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
+[手册](MANUAL.zh.md) &nbsp;|&nbsp; [试用菜单](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
 
 </div>
 
@@ -23,8 +25,8 @@
 > **语言随时可以更改。** 本页面：顶部的链接。网页指南：顶部的按钮。设备菜单：*通用* → *语言*。
 
 > [!NOTE]
-> **可以用。**0.9 版已在真实的白色 PowerPlay 上运行。
-> **0.10 版是新的：**两种语言的字幕，选择时就能看到；菜单透明度真正生效；可偏紫或偏绿的色调；白色暗角；蓝色成为标准颜色；修复了音量电平（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还需要在真机上验证。想稳妥一点就用 [v0.9](https://berwiin.github.io/M-POWERPLAY-FX/v0.9.html)。
+> **可以用。**0.10 版已在真实的白色 PowerPlay 上运行。
+> **0.11 版是新的：**激光开机动画；开机时可播放自己的短视频；红色按钮一次关闭整个标签；一声、两声或三声提示音；还有可以点击的[演示](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh)（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还需要在真机上验证。想稳妥一点就用 [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html)。
 
 > [!WARNING]
 > 修改过的固件可能损坏设备。使用风险自负，不提供任何担保。请先完成指南第 2 步的备份，只需三分钟。本项目与 ImmersionRC 公司无关。
@@ -105,11 +107,11 @@
 
 在网页指南中用两种语言各写 30 条字幕，字体任选。在机器上，在列表顶部切换语言，选择字幕、12 种样式之一和位置。选择时就能在画面中看到字幕。
 
-## 用你的图片开机
+## 属于你的开机画面
 
-开机后，开机画面会依次经过几种特效。在网页指南里可以换成你自己的图片，还可以配上二十首名曲中的一首。
+开机时，激光射向字母，被分解成光的所有颜色。也可以在网页指南里换成自己的开机画面：一张依次经过几种特效的图片，或最长三秒的视频。指南可以剪辑视频，并自动压缩到合适的大小。
 
-<p align="center"><img src="img/start.webp" width="32%" alt="用你的图片开机"> <img src="img/zh/title.webp" width="32%" alt="字幕"> <img src="img/cube.webp" width="32%" alt="球与立方体"></p>
+<p align="center"><img src="img/start.webp" width="32%" alt="属于你的开机画面"> <img src="img/zh/title.webp" width="32%" alt="字幕"> <img src="img/cube.webp" width="32%" alt="球与立方体"></p>
 
 ## 为滚轮设计的菜单
 
@@ -139,19 +141,19 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 | **REC 标志** | REC 和录制时间，各自放在你想要的位置 |
 | **画面** | 12 种色调、亮度、对比度、饱和度、偏绿或偏紫的色调、黑色或白色暗角、最高 4 倍变焦 |
 | **画面标记** | REC、时间、PLAY、倒带、取景框、电影黑边、三分线 |
-| **开始提示音** | 短响两声 = 开始录制，一声长音 = 停止。你能听到，视频里没有 |
+| **开始提示音** | 一声 = 开始录制，两声 = 停止，也可以自己选：一声、两声、三声或关闭。你能听到，视频里没有 |
 | **滚轮** | 实时画面中：转动 = 特效，按住 = 强度 |
 | **自动关机** | 1 到 60 分钟没有画面也没有按键后关机 |
-| **全部关闭** | 一次全部关闭 |
+| **全部关闭** | 标签末尾的红色按钮：一次关闭所有特效或所有叠加，画面恢复默认值 |
 
 **它会记住什么。** 语言、颜色、图标、提示音、码率、麦克风等设置始终保留。特效、边框和字幕由你决定：*通用* → *记住特效*。默认关闭，每次开机都是干净的画面。如果记住的特效出了问题，开机后立即按住滚轮，就会不带特效启动。
 
 ## 如何获取
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 推荐方式：在浏览器中一步一步来"></a></p>
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中一步一步完成"></a></p>
 
 1. 打开**[指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)**，一步一步来：备份、检查、字幕、开机画面、固件、刷入。
-2. 工作台没有网络？下载 [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html)，双击打开。同样的指南，在 Windows 和 macOS 上离线可用。
+2. 想先试一试？**[演示](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh)**就是真实的菜单和全部特效，直接在浏览器中运行。
 
 你需要从[厂商下载页面](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)获取原厂 `powerplay.bin` **2.0032.01**。它不属于本项目。指南在浏览器中把特效加入你的文件，不会上传任何内容。下载不了？指南也可以从第 2 步的备份中取出。
 
@@ -175,7 +177,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 
 ## 致谢与许可
 
-**可以免费下载和使用，但不是开源软件。**你可以把它装进自己的机器，视频随你怎么用。不可以修改、出售或再次发布。想改点什么，或想用在别的地方？请写信给我。准确的条款见 [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE)。字体：Saira 和 Noto Sans SC，均为 SIL Open Font License。滚轮和强度的想法来自 INVIZ REPLAY 这类摄像机风格的固件，这里的代码和图片全部是自己做的。PowerPlay 固件属于其所有者，不包含在本仓库中。
+**可以免费使用，但不是开源软件。**你可以把它装进自己的机器，视频随你怎么用。不可以修改、出售或再次发布。想改点什么，或想用在别的地方？请写信给我。准确的条款见 [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE)。字体：Saira 和 Noto Sans SC，均为 SIL Open Font License。滚轮和强度的想法来自 INVIZ REPLAY 这类摄像机风格的固件，这里的代码和图片全部是自己做的。PowerPlay 固件属于其所有者，不包含在本仓库中。
 
 ## 支持这个项目
 

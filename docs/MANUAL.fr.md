@@ -3,7 +3,7 @@
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes. Cette page donne les détails. **La version 0.9 tourne sur un vrai PowerPlay blanc.** La 0.10 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 0.10 tourne sur un vrai PowerPlay blanc.** La 0.11 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -34,7 +34,7 @@
 | **Carte microSD de 32 Go ou moins** | Elle doit être en **FAT32**. Le formatage l’efface, donc rien d’important dessus. |
 | **Lecteur de cartes SD** | Pour copier les fichiers. |
 | **Chargeur ou batterie chargée** | Le courant ne doit pas être coupé pendant la mise à jour. |
-| **Le guide** | Sur le [web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr) (tous les systèmes, téléphone compris) ou sous forme de fichier [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) pour travailler sans internet (Windows, macOS). |
+| **Le guide** | Sur le [web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr), dans n’importe quel navigateur, téléphone compris. |
 
 > [!TIP]
 > Sous Windows, affiche les extensions : dans l’Explorateur, **Affichage → Afficher → Extensions de noms de fichiers**. Sinon un fichier peut s’appeler `DumpNor2SD.bin.txt` sans que tu le voies.
@@ -111,7 +111,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié. Si le téléchargement ne marche pas, clique sur **Utiliser ma sauvegarde** : ta sauvegarde du chapitre 2 contient le même firmware et le guide le prend là.
 2. Étape des titres : deux langues avec 30 lignes chacune. Choisis les langues, change les lignes, choisis la police ou laisse tout. Sur l’appareil tu changes de langue en haut de la liste des titres.
-3. Étape **Image de départ** : ce que tu vois à l’allumage. Garde la nôtre ou dépose ta propre image.
+3. Étape **Démarrage** : ce que tu vois à l’allumage. Garde notre animation avec le laser, ou dépose ta propre image ou vidéo. Une vidéo peut durer 3 secondes : déplace le cadre sur le passage voulu et règle la durée. Le guide la fait tenir dans la mémoire tout seul, les passages courts et calmes sont les plus beaux.
 4. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
 
 > [!NOTE]
@@ -146,7 +146,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 1. Le PowerPlay démarre et montre l’image en direct ?
 2. Après une mise à jour, les réglages reviennent aux valeurs par défaut. Vérifie **la date, l’heure et la qualité vidéo**.
-3. D’abord vient l’image de départ avec quelques effets (n’importe quel bouton la passe), puis l’image en direct. Dans le menu il y a huit icônes à gauche et les lignes à côté. Si le menu bleu d’origine s’ouvre avec une ligne **FX: ...**, les effets ne se sont pas chargés et la caméra fonctionne comme l’originale. Envoie-moi ce texte, s’il te plaît.
+3. D’abord vient l’animation de départ (n’importe quel bouton la passe), puis l’image en direct. Dans le menu il y a huit icônes à gauche et les lignes à côté. Si le menu bleu d’origine s’ouvre avec une ligne **FX: ...**, les effets ne se sont pas chargés et la caméra fonctionne comme l’originale. Envoie-moi ce texte, s’il te plaît.
 4. **Règle ta langue :** dernier onglet (l’engrenage), première ligne **Language → Français**. Tu peux la changer à tout moment.
 5. Commence par quelque chose de léger : *Effet 1* → *Noir et blanc*. Enregistre un petit clip et regarde le. Essaie ensuite les autres.
 
@@ -190,17 +190,17 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 | Onglet | Ce qu’il contient |
 |---|---|
 | **Fichiers** | tes vidéos avec aperçu : lire, verrouiller, supprimer. Le lecteur d’origine, tout supprimer, formater, espace libre |
-| **Effets** | cinq effets superposés, style et force juste en dessous de chacun, changement automatique, tout éteindre |
-| **Image** | couleurs, luminosité, contraste, saturation, teinte du vert au violet, vignettage noir ou blanc, zoom |
-| **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip, titre avec style et position |
+| **Effets** | cinq effets superposés, style et force juste en dessous de chacun, changement automatique. Le bouton rouge à la fin éteint tous les effets |
+| **Image** | couleurs, luminosité, contraste, saturation, teinte du vert au violet, vignettage noir ou blanc, zoom. Le bouton rouge à la fin remet les valeurs par défaut |
+| **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip, titre avec style et position. Le bouton rouge à la fin les éteint tous |
 | **Enregistrer** | mode, qualité, débit, 60P/50P ou 30P/25P, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
-| **Son** | enregistrement du son, micro en dB, bips, rappel pendant l’enregistrement, bip des touches, mélodie de départ |
+| **Son** | enregistrement du son, micro en dB, bip de début et de fin, rappel pendant l’enregistrement, bip des touches |
 | **Affichage** | icônes, histogramme (aussi en RGB), niveau du son en dB, place de REC et de la durée, info vitesse |
 | **Général** | langue, couleurs et transparence du menu, molette, garder les effets, intro, arrêt automatique, horloge, version avec code QR, soutiens-moi, réinitialiser |
 
 **Fichiers.** La vidéo la plus récente est en haut. Appuie sur la molette et choisis *Lire*, *Verrouiller* ou *Supprimer*. Une vidéo verrouillée survit à *Tout supprimer*. En quittant le lecteur tu reviens à la liste.
 
-**Bips.** Deux courts signifient début, un long signifie fin. Ils sonnent avant le début et après la fin de l’enregistrement, ils ne sont donc pas dans la vidéo. Choisis-en un autre dans l’onglet *Son* et tu l’entends tout de suite.
+**Bips.** Un signifie début, deux signifient fin. Dans l’onglet *Son* tu choisis un, deux, trois ou aucun pour chacun et tu l’entends tout de suite. Ils sonnent avant le début et après la fin de l’enregistrement, ils ne sont donc pas dans la vidéo. D’autres longueurs ou tons ne sont pas possibles, le PowerPlay ne sait faire que ceux-là.
 
 **Parasites.** Des défauts numériques ou du bruit de bande arrivent tout seuls, chaque fois différents. *Fréquence* va de quelques secondes à quelques minutes, par exemple toutes les 5 à 15 s, et *Force* est un curseur.
 

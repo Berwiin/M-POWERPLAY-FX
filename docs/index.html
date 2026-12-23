@@ -5,97 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>M-POWERPLAY-FX</title>
 <meta name="description" content="Unofficial live effects, titles and frames for the ImmersionRC PowerPlay. Step by step in the browser.">
+<link rel="stylesheet" href="style.css">
 <style>
-@font-face { font-family: Saira; src: url(web/saira.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: Saira; src: url(web/saira-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20C0, U+2C60-2C7F; }
-:root { --shell:#e6e9ee; --shell2:#f6f7f9; --ink:#131a33; --soft:#56607c; --line:#c3c9d6; --blue1:#12306f; --blue2:#3c6fd4; --yel:#eadb2c; --red:#cf1f2b; --ok:#176b38; --scr:#15171c; --link:#1d4fb4; --btn:#131a33; --btnh:#24305c; --off:#a7aec0; --offt:#fff; --gooff:#dcdcb8; --gooft:#77775a; --dash:#8b95ae; --warn:#fff3cf; --try:#8a5a00; --shade:#1c274f66; color-scheme:light; }
-/* dark by itself, when the system is dark */
-@media (prefers-color-scheme: dark) { :root { --shell:#0d1016; --shell2:#171c26; --ink:#e9edf5; --soft:#9da8bd; --line:#2d3546; --blue1:#1d4596; --red:#ff5d63; --ok:#3ecb80; --link:#8fb6ff; --btn:#2c3649; --btnh:#3b4862; --off:#1f2632; --offt:#6d7890; --gooff:#35341f; --gooft:#8d8b66; --dash:#46516a; --warn:#33290c; --try:#f5c042; --shade:#000c; color-scheme:dark; } }
-* { box-sizing: border-box; }
-html { background: var(--shell); }
-body { margin: 0; color: var(--ink); font: 400 18px/1.5 Saira, "Avenir Next", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
-button, input, select { font: inherit; color: inherit; }
-:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
-a { color: var(--link); }
-.page { max-width: 1360px; margin: 0 auto; padding: 28px 28px 60px; }
-header { display: flex; gap: 24px; align-items: flex-start; justify-content: space-between; margin-bottom: 34px; }
-h1 { font-size: 40px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; margin: 0 0 8px; max-width: 18ch; text-wrap: balance; }
-header p { margin: 0; color: var(--soft); max-width: 56ch; }
-#lang { display: grid; grid-template-columns: repeat(4, auto); gap: 6px; flex: none; } #lang button { border: 1px solid var(--line); background: var(--shell2); border-radius: 4px; padding: 6px 12px; font-size: 16px; font-weight: 600; cursor: pointer; } #lang button:hover { border-color: var(--blue1); } #lang button[aria-pressed=true] { background: var(--blue1); border-color: var(--blue1); color: #fff; } #lang button.yours { box-shadow: 0 0 0 2px var(--yel); }
-select { background: var(--shell2); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; }
-.grid { display: grid; grid-template-columns: 236px minmax(0, 1fr) 500px; gap: 40px; align-items: start; }
-/* steps look like the menu of the camera */
-nav ol { list-style: none; margin: 0; padding: 0; border: 1px solid #0b1d47; }
-nav button { width: 100%; display: flex; gap: 10px; align-items: center; justify-content: space-between; text-align: left; border: 0; border-bottom: 1px solid #0b1d47; padding: 10px 12px; min-height: 46px; line-height: 1.2; font-weight: 600; color: #fff; background: linear-gradient(var(--blue1) 0 46%, #1a4190 46%, var(--blue2)); cursor: pointer; }
-nav li:last-child button { border-bottom: 0; }
-nav button:disabled { color: #9fb4e2; cursor: default; background: linear-gradient(#16265050, #16265050), linear-gradient(var(--blue1), #234c9f); }
-nav li[aria-current] button { background: var(--yel); color: #111; }
-nav small { font-size: 14px; font-weight: 500; opacity: .85; white-space: nowrap; }
-nav svg { width: 16px; height: 16px; flex: none; }
-h2 { font-size: 30px; line-height: 1.15; font-weight: 700; margin: 0 0 10px; text-wrap: balance; }
-main p { margin: 0 0 18px; max-width: 58ch; }
-.act { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; align-items: center; }
-.btn { border: 0; border-radius: 4px; padding: 12px 22px; font-weight: 700; cursor: pointer; background: var(--btn); color: #fff; text-decoration: none; display: inline-block; }
-.btn:hover { background: var(--btnh); } .btn:disabled { background: var(--off); color: var(--offt); cursor: default; }
-.btn.go { background: var(--yel); color: #111; box-shadow: inset 0 0 0 1px #b8ab12; } .btn.go:hover { background: #f5e84a; } .btn.go:disabled { background: var(--gooff); color: var(--gooft); box-shadow: none; }
-.btn.plain, .btn.plain:hover { background: none; color: var(--soft); padding: 12px 6px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
-.tick { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
-.tick li { border-bottom: 1px solid var(--line); }
-.tick label { display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding: 13px 2px; cursor: pointer; align-items: start; }
-.tick input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--blue1); }
-.tick input:checked + span { color: var(--soft); }
-.warn { display: grid; grid-template-columns: 26px 1fr; gap: 12px; margin: 0 0 14px 42px; padding: 12px 14px; background: var(--warn); border-left: 5px solid #f0a400; border-radius: 3px; font-weight: 600; } .warn svg { width: 26px; height: 26px; }
-.tick .btn { margin: 8px 0 0; padding: 7px 14px; font-weight: 600; }
-.plainlist { padding-left: 20px; margin: 0; } .plainlist li { margin: 6px 0; max-width: 58ch; }
-.drop { width: 100%; border: 2px dashed var(--dash); background: var(--shell2); border-radius: 4px; padding: 34px 20px; text-align: center; cursor: pointer; color: var(--soft); }
-.drop.over, .drop:hover { border-color: var(--blue1); color: var(--ink); }
-.msg { margin-top: 16px; padding: 12px 16px; border-left: 5px solid var(--line); background: var(--shell2); max-width: 62ch; }
-.msg.ok { border-color: var(--ok); } .msg.bad { border-color: var(--red); } .msg:empty { display: none; }
-.alt { margin-top: 22px; padding: 16px; border: 1px solid var(--line); border-radius: 4px; display: grid; gap: 6px; justify-items: start; max-width: 62ch; } .alt .btn { margin-top: 8px; padding: 9px 16px; }
-.save { margin-top: 18px; } .save span { display: block; margin-top: 8px; color: var(--soft); font-size: 16px; }
-.models { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; max-width: 62ch; } .models button { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: center; text-align: left; padding: 12px 16px; border: 2px solid var(--line); border-radius: 5px; background: var(--shell2); cursor: pointer; } .models button:hover { border-color: var(--dash); } .models button[aria-pressed=true] { border-color: var(--blue2); box-shadow: inset 5px 0 0 var(--blue2); } .models b { font-weight: 700; } .models code { grid-row: 2; font: 500 16px/1.3 ui-monospace, Menlo, Consolas, monospace; color: var(--soft); } .models small { grid-column: 2; grid-row: 1 / span 2; font-size: 15px; font-weight: 600; text-align: right; max-width: 21ch; } .models .ok { color: var(--ok); } .models .try { color: var(--try); } .models .no { color: var(--soft); }
-.msg.try { border-color: #f0a400; background: var(--warn); margin: 16px 0 18px; }
-.sets { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 14px; } .sets > div { display: grid; gap: 6px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 5px; background: var(--shell2); } .sets .on { border-color: var(--blue2); } .sets button { border: 0; background: none; text-align: left; padding: 0; font-weight: 700; cursor: pointer; } .sets select { width: 100%; background: var(--shell); }
-.tools { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-bottom: 14px; }
-.lines { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
-.lines label { display: grid; grid-template-columns: 26px 1fr; align-items: center; font-size: 16px; color: var(--soft); }
-.lines input { width: 100%; background: var(--shell2); border: 1px solid var(--line); border-radius: 3px; padding: 6px 9px; color: var(--ink); min-width: 0; }
+.grid { display: grid; grid-template-columns: 252px minmax(0, 1fr) 480px; gap: 10px 34px; align-items: start; } .grid > nav { margin-right: -24px; }
+/* steps: the column of icons on the left of the menu */
+nav ol { list-style: none; margin: 0; padding: 8px; background: var(--rail); border-radius: 8px; display: grid; gap: 2px; }
+nav button { width: 100%; display: grid; grid-template-columns: 26px 1fr auto; gap: 12px; align-items: center; text-align: left; border: 0; border-radius: 6px; padding: 9px 11px; min-height: 46px; line-height: 1.2; font-weight: 600; background: none; color: #fff; }
+nav button:hover:not(:disabled) { background: var(--row); } nav button:disabled { color: #65748a; } nav svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.900; stroke-linecap: round; stroke-linejoin: round; display: block; } nav .tk { width: 18px; height: 18px; stroke: var(--ok); stroke-width: 3; }
+nav li[aria-current] button, nav li[aria-current] button:hover { background: var(--sel); color: #fff; } nav li[aria-current] .tk { stroke: #fff; } nav small { font-size: 14px; font-weight: 500; color: var(--dim); } nav li[aria-current] small { color: #fff; }
+main p { margin: 0 0 18px; max-width: 60ch; color: var(--value); }
+.act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; align-items: center; }
+/* rows */
+.tick { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .tick label { display: grid; grid-template-columns: 1fr 26px; gap: 14px; padding: 11px 14px; cursor: pointer; align-items: center; border-radius: 6px; background: var(--row); } .tick label:hover { background: #283140; }
+.tick input { appearance: none; -webkit-appearance: none; grid-column: 2; grid-row: 1; width: 26px; height: 26px; margin: 0; border-radius: 6px; background: #3a4350; cursor: pointer; } .tick input:checked { background: var(--sel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='m7 13.500 4.200 4.200L19 9' fill='none' stroke='%23fff' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); } .tick span { grid-column: 1; grid-row: 1; } .tick input:checked + span { color: var(--value); }
+.tick .btn { margin: 6px 0 6px 14px; padding: 8px 16px; } .tick .btn, .alt .btn { background: #2f3a4b; } .tick .btn:hover, .alt .btn:hover { background: #3c4a5f; }
+.warn { display: grid; grid-template-columns: 28px 1fr; gap: 12px; margin: 4px 0 6px; padding: 12px 14px; background: #3a2c0c; color: #ffe2a3; border-radius: 6px; font-weight: 600; } .warn svg { width: 28px; height: 28px; }
+.plainlist { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .plainlist li { background: var(--row); border-radius: 6px; padding: 11px 14px; }
+.drop { width: 100%; border: 2px dashed #46566d; background: var(--row); border-radius: 8px; padding: 32px 20px; text-align: center; color: var(--value); font-weight: 600; } .drop.over, .drop:hover { border-color: var(--sel); color: #fff; }
+.msg { margin-top: 12px; padding: 12px 16px; border-radius: 6px; background: var(--row); } .msg.ok { background: #12351f; color: #b6f5ce; } .msg.bad { background: #43151a; color: #ffc9c9; } .msg.try { background: #3a2c0c; color: #ffe2a3; margin: 12px 0 16px; } .msg:empty { display: none; }
+.alt { margin-top: 14px; padding: 16px; background: var(--row); border-radius: 6px; display: grid; gap: 6px; justify-items: start; } .alt span { color: var(--value); } .alt .btn { margin-top: 6px; color: #fff; }
+.save { margin-top: 14px; } .save > span { display: block; margin-top: 8px; color: var(--value); font-size: 16px; }
+.models { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .models button { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 0 14px; align-items: center; text-align: left; padding: 10px 14px; border: 0; border-radius: 6px; background: var(--row); } .models button:hover { background: #283140; } .models b { font-weight: 700; } .models code { grid-row: 2; font: 500 16px/1.3 Saira, sans-serif; color: var(--value); } .models small { grid-column: 2; grid-row: 1 / span 2; font-size: 16px; font-weight: 600; text-align: right; max-width: 21ch; } .models .ok { color: var(--ok); } .models .try { color: var(--warn); } .models .no { color: var(--dim); }
+.models button[aria-pressed=true] { background: var(--sel); } .models button[aria-pressed=true] * { color: #fff; }
+.sets { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; } .sets > div { display: grid; gap: 8px; padding: 10px 12px 12px; border-radius: 6px; background: var(--row); } .sets .on { background: var(--sel); } .sets button { border: 0; background: none; text-align: left; padding: 0; font-weight: 700; } .sets select { width: 100%; background: #0b0e1399; color: #fff; }
+.tools { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 12px; } .tools label { font-weight: 600; } .tools .btn { padding: 8px 16px; } .tools .master { margin-left: auto; }
+.lines { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 6px; } .lines label { display: grid; grid-template-columns: 32px 1fr; align-items: center; font-size: 16px; color: var(--dim); background: var(--row); border-radius: 6px; padding-left: 6px; font-weight: 600; } .lines input { width: 100%; background: none; border: 0; border-radius: 6px; padding: 8px 9px 8px 0; color: #fff; min-width: 0; font-weight: 500; } .lines label:focus-within { background: var(--sel); color: #fff; } .lines input:focus-visible { outline: none; }
+.trim { margin-top: 10px; background: var(--row); border-radius: 6px; padding: 14px; display: grid; gap: 12px; } .trim label { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; font-weight: 600; } .trim output { color: var(--head); } .trim input { grid-column: 1 / -1; } .strip { position: relative; border-radius: 5px; overflow: hidden; touch-action: none; cursor: grab; } .strip canvas { display: block; width: 100%; height: auto; } .strip i { position: absolute; top: 0; bottom: 0; border: 3px solid var(--sel); border-radius: 5px; box-shadow: 0 0 0 2000px #0b0e13b8; }
 /* the camera itself */
-aside { position: sticky; top: 24px; }
-.cam { position: relative; filter: drop-shadow(0 14px 22px var(--shade)); } .cam .dev { display: block; width: 100%; height: auto; position: relative; pointer-events: none; }
-.screen { position: absolute; left: 17.4%; top: 15.4%; width: 61.1%; height: 72.8%; background: var(--scr); overflow: hidden; color: #fff; font-weight: 600; font-size: 15px; }
-.screen img, .screen canvas { width: 100%; height: 100%; object-fit: cover; display: block; }
-.scr-c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 16px; font-size: 17px; }
-.scr-c i { font-style: normal; color: #37e05b; font-size: 44px; line-height: 1; font-weight: 700; }
-.sign svg { display: block; width: 96px; height: 96px; } @media (max-width: 720px) { .sign svg { width: 72px; height: 72px; } }
-.bar { width: 72%; height: 14px; border: 1px solid #fff; } .bar b { display: block; height: 100%; background: var(--yel); width: 0; }
-.menu { position: absolute; left: 8%; top: 12%; width: 84%; display: grid; grid-template-columns: 1fr 1fr; }
-@media (max-width: 720px) { .screen { font-size: 11px; } .menu div { height: 21px !important; line-height: 21px !important; } }
-.menu div { height: 28px; line-height: 28px; text-align: center; white-space: nowrap; overflow: hidden; } .menu .k { background: linear-gradient(#12306f, #3c6fd4); border-bottom: 1px solid #0b1d47; } .menu .s { background: var(--yel); color: #111; } .menu .v { background: #202227e0; border-bottom: 1px solid #000; }
-.ttl { position: absolute; left: 0; right: 0; bottom: 8%; text-align: center; font-size: 27px; line-height: 1.1; text-shadow: 2px 2px 0 #000a; padding: 0 12px; }
-.name { position: absolute; left: 0; right: 0; bottom: 5%; text-align: center; font-weight: 700; text-shadow: 1px 1px 2px #000, 0 0 6px #000; font-size: 18px; }
-.knob { display: flex; align-items: center; justify-content: center; margin-top: 16px; gap: 14px; } .turn { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: var(--shell2); cursor: pointer; padding: 11px; } .turn:hover { border-color: var(--soft); } .turn svg { display: block; width: 100%; height: 100%; }
-.wheel { width: 128px; height: 34px; border: 0; border-radius: 8px; cursor: pointer; background: repeating-linear-gradient(90deg, #aab1bf 0 3px, #f5f6f8 3px 7px), #ccc; background-position-x: var(--r, 0); box-shadow: inset 12px 0 12px -8px #0006, inset -12px 0 12px -8px #0006; transition: background-position-x .18s; }
-.coffee { display: grid; grid-template-columns: 112px 1fr; gap: 10px 20px; align-items: center; margin-top: 34px; padding: 16px; background: #161b26; color: #e4ebf3; border-radius: 6px; } .coffee p { margin: 0; display: flex; gap: 12px; align-items: center; } .coffee .qr { grid-row: 1 / span 2; line-height: 0; } .coffee .go { justify-self: start; background: #1eb2ff; color: #101318; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 5px; } .coffee .go:hover { background: #62caff; } .coffee .star { grid-column: 1 / -1; color: #e4ebf3; text-decoration: none; border-top: 1px solid #38415a; padding-top: 12px; margin-top: 6px; } .coffee .star:hover { color: #62caff; } .cup { color: #1eb2ff; } .cup svg { display: block; width: 34px; height: 34px; }
-footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; display: grid; grid-template-columns: minmax(0, 1fr) 500px; gap: 24px 40px; align-items: start; } footer p { margin: 0 0 8px; max-width: 70ch; } #news h3 { margin: 0 0 8px; font-size: 19px; color: var(--ink); } #news b { color: var(--ink); } #news summary { cursor: pointer; margin-bottom: 8px; width: fit-content; } #news summary:hover { color: var(--ink); }
-@media (max-width: 1080px) { footer { grid-template-columns: 1fr; } }
-@media (max-width: 1080px) { .grid { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; } aside { grid-column: 2; grid-row: 1; position: static; max-width: 500px; } nav { grid-row: 1 / span 2; } }
+aside { position: sticky; top: 20px; }
+.scr-c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 16px; font-size: 17px; } .scr-c i { font-style: normal; color: #37e05b; font-size: 44px; line-height: 1; font-weight: 700; } .sign svg { display: block; width: 96px; height: 96px; }
+.bar { width: 72%; height: 12px; border-radius: 6px; background: #3a4350; overflow: hidden; } .bar b { display: block; height: 100%; background: var(--sel); width: 0; }
+/* step 1 shows the menu of the original firmware */
+.menu { position: absolute; left: 8%; top: 12%; width: 84%; display: grid; grid-template-columns: 1fr 1fr; } .menu div { height: 28px; line-height: 28px; text-align: center; white-space: nowrap; overflow: hidden; } .menu .k { background: linear-gradient(#12306f, #3c6fd4); border-bottom: 1px solid #0b1d47; } .menu .s { background: #eadb2c; color: #111; } .menu .v { background: #202227e0; border-bottom: 1px solid #000; }
+.ttl { position: absolute; left: 0; right: 0; bottom: 8%; text-align: center; font-size: 27px; line-height: 1.1; text-shadow: 2px 2px 0 #000a; padding: 0 12px; } .name { position: absolute; left: 0; right: 0; bottom: 5%; text-align: center; font-weight: 700; text-shadow: 1px 1px 2px #000, 0 0 6px #000; font-size: 18px; }
+.knob { display: flex; align-items: center; justify-content: center; margin-top: 16px; gap: 14px; } .try-it { text-align: center; margin: 18px 0 0; }
+.coffee { display: grid; grid-template-columns: 112px 1fr; gap: 10px 20px; align-items: center; margin-top: 26px; padding: 16px; background: var(--row); border-radius: 8px; } .coffee p { margin: 0; display: flex; gap: 12px; align-items: center; color: #fff; } .coffee .qr { grid-row: 1 / span 2; line-height: 0; } .coffee .btn { justify-self: start; } .coffee .star { grid-column: 1 / -1; color: #fff; text-decoration: none; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 6px; } .coffee .star:hover { color: var(--head); } .cup { color: var(--sel); } .cup svg { display: block; width: 34px; height: 34px; }
+footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 34px; align-items: start; } #news { background: var(--rail); border-radius: 8px; padding: 16px 20px; } #news h3 { margin: 0 0 8px; font-size: 19px; font-weight: 600; color: var(--head); } #news b { color: #fff; } #news summary { cursor: pointer; margin-bottom: 8px; width: fit-content; } #news summary:hover { color: #fff; }
+@media (max-width: 1180px) { .grid { grid-template-columns: 252px minmax(0, 1fr); } aside { grid-column: 2; grid-row: 1; position: static; max-width: 480px; margin: 0 auto; width: 100%; } nav { grid-row: 1 / span 2; } footer { grid-template-columns: 1fr; } }
 @media (max-width: 720px) {
-  .page { padding: 18px 16px 48px; } #lang button { padding: 6px 8px; font-size: 15px; } header { flex-direction: column-reverse; gap: 14px; margin-bottom: 22px; } h1 { font-size: 31px; } h2 { font-size: 26px; }
-  .grid { display: flex; flex-direction: column; align-items: stretch; gap: 22px; } nav { order: 1; } aside { order: 2; width: 100%; max-width: 420px; margin: 0 auto; } main { order: 3; }
-  nav ol { display: grid; grid-template-columns: repeat(9, 1fr); } nav button { min-height: 40px; padding: 4px; justify-content: center; border-right: 1px solid #0b1d47; border-bottom: 0; } nav button span, nav small { display: none; } nav button::before { content: attr(data-n); } nav button svg { display: none; }
-  .warn { margin-left: 0; } .lines { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; }
+  .grid { display: flex; flex-direction: column; align-items: stretch; gap: 14px; } .grid > nav { margin: 0; order: 1; } aside { order: 2; max-width: 400px; } main { order: 3; }
+  nav ol { grid-template-columns: repeat(9, 1fr); padding: 5px; gap: 1px; } nav button { display: flex; justify-content: center; min-height: 42px; padding: 4px 0; position: relative; } nav button span, nav small { display: none; } nav svg { width: 23px; height: 23px; } nav .tk { position: absolute; right: 1px; top: 1px; width: 12px; height: 12px; stroke-width: 4; }
+  .lines { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; } .menu div { height: 21px; line-height: 21px; } .sign svg { width: 72px; height: 72px; }
 }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
 </head>
 <body>
 <div class="page">
-  <header><div><h1 id="head"></h1><p id="lead"></p></div><div id="lang" role="group" aria-label="Language"></div></header>
+  <header><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="web/mark.webp" width="424" height="160" alt="M-POWERPLAY-FX"></a><div><h1 id="head"></h1><p id="lead"></p></div><div id="lang" role="group" aria-label="Language"></div></header>
   <div class="grid">
     <nav><ol id="steps"></ol></nav>
-    <main id="main" tabindex="-1"></main>
-    <aside id="side"><div class="cam"><div class="screen" id="screen"></div><img class="dev" src="web/device.webp" width="1000" height="637" alt="PowerPlay"></div><div class="knob"><button class="turn" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="wheel" id="wheel" aria-label="Wheel"></button><button class="turn" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></aside>
+    <main id="main" class="panel" tabindex="-1"></main>
+    <aside id="side"><div class="cam"><div class="screen" id="screen"></div><img class="dev" src="web/device.webp" width="1000" height="637" alt="PowerPlay"></div><div class="knob"><button class="turn" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="wheel" id="wheel" aria-label="Wheel"></button><button class="turn" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><p class="try-it"><a class="btn" id="ldemo" href="demo.html"></a></p></aside>
   </div>
   <footer><div><p id="risk"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-POWERPLAY-FX"></a> &nbsp; <a id="lkofi" href="https://ko-fi.com/martinfilip"></a></p></div><section id="news" aria-labelledby="newsh"></section></footer>
 </div>
@@ -109,8 +69,8 @@ const FX = [['CRT TV', 'web/crt.jpg'], ['1950s Film', 'web/film50.jpg'], ['Therm
 const LINE = ['0002.0032.0001', '0002.0032.0001', 'RS_M860_V…', 'RS_M860_HDMI_V…', ''];                /* what stands in the menu of each model */
 const FONTS = ['800 %px "Arial Black", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '600 %px Verdana, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '700 %px Georgia, "Times New Roman", "Songti SC", SimSun, serif', '700 %px "Courier New", Courier, "PingFang SC", "Microsoft YaHei", monospace', '700 %px "Bradley Hand", "Segoe Print", "Ink Free", "Comic Sans MS", "Kaiti SC", KaiTi, cursive', '700 %px Impact, "Haettenschweiler", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif'];
 let mem = {}; try { mem = JSON.parse(localStorage.getItem('mpfx') || '{}'); } catch (e) { }
-const LINK = (location.search.match(/[?&]lang=(\w\w)/) || [])[1], YOURS = { sk: 'cs' }[(navigator.language || '').slice(0, 2)] || (navigator.language || '').slice(0, 2);        /* English first, a link or an earlier choice decides, the language of the browser is only marked */
-const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(9).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, model: null, font: mem.font || 0, texts: mem.texts || {}, sets: Array.isArray(mem.sets) && mem.sets.length === 2 ? mem.sets : null, set: 0, line: 0, fx: 0, from: false, img: null, whole: false, sup: true, pic: null, picBad: false };
+const LINK = (location.search.match(/[?&]lang=(\w\w)/) || [])[1];        /* English first, a link or an earlier choice decides */
+const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(9).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, model: null, font: mem.font || 0, texts: mem.texts || {}, sets: Array.isArray(mem.sets) && mem.sets.length === 2 ? mem.sets : null, set: 0, line: 0, fx: 0, from: false, img: null, whole: false, sup: true, pic: null, picBad: false, vid: null };
 if (!TX[S.lang]) S.lang = 'en';
 const t = () => TX[S.lang], keep = () => { try { localStorage.setItem('mpfx', JSON.stringify({ lang: S.lang, font: S.font, texts: S.texts, sets: S.chosen ? S.sets : null })); } catch (e) { } };
 /* titles: two languages, changed ones are kept for every language */
@@ -142,31 +102,64 @@ const msg = (kind, text) => el('div', { class: 'msg ' + kind, role: 'status' }, 
 
 const cup = () => { const s = el('span', { class: 'cup', 'aria-hidden': 'true' }); s.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="9.500" width="12" height="10" rx="3" fill="currentColor" stroke="none"/><path d="M16 11.500h1.500a2.700 2.700 0 0 1 0 5.400H16"/><path stroke-width="1.600" d="M8 3c-1.200 1.500 1.200 2.300 0 4M12 3c-1.200 1.500 1.200 2.300 0 4"/></svg>'; return s; };
 
-/* ---- start picture ---- */
-const CV = el('canvas', { width: 400, height: 300 });
-function picture() {                                                   /* draws the chosen picture like the camera will show it */
-  const g = CV.getContext('2d', { willReadFrequently: true }), i = S.img; if (!i) { S.pic = null; return; }
-  const k = (S.whole ? Math.min : Math.max)(400 / i.width, 300 / i.height), w = i.width * k, h = i.height * k;
-  g.fillStyle = '#000'; g.fillRect(0, 0, 400, 300); g.imageSmoothingQuality = 'high'; g.drawImage(i, (400 - w) / 2, (300 - h) / 2, w, h);
-  if (S.sup) { g.font = '600 17px Saira, Verdana, sans-serif'; g.textAlign = 'right'; g.shadowColor = '#000'; g.shadowBlur = 5; g.fillStyle = '#fff'; for (let n = 0; n < 2; n++) g.fillText("don't forget to support me", 389, 286); g.shadowBlur = 0; }
-  S.pic = g.getImageData(0, 0, 400, 300).data; S.made = null;
+/* ---- start picture, start video ---- */
+const CV = el('canvas', { width: 400, height: 300 }), ART = el('canvas'), sleep = ms => new Promise(r => setTimeout(r, ms));
+function fit(c, i, w, h, iw, ih) {                                          /* draws a picture into w x h like the camera will show it */
+  c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }), k = (S.whole ? Math.min : Math.max)(w / iw, h / ih), x = iw * k, y = ih * k;
+  g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.imageSmoothingQuality = 'high'; g.drawImage(i, (w - x) / 2, (h - y) / 2, x, y);
+  if (S.sup) { const z = w / 400; g.font = '600 ' + 17 * z + 'px Saira, Verdana, sans-serif'; g.textAlign = 'right'; g.shadowColor = '#000'; g.shadowBlur = 5 * z; g.fillStyle = '#fff'; for (let n = 0; n < 2; n++) g.fillText("don't forget to support me", w - 11 * z, h - 14 * z); g.shadowBlur = 0; }
+  return g.getImageData(0, 0, w, h).data;
+}
+function picture() { S.made = null; S.pic = S.img ? fit(CV, S.img, 400, 300, S.img.width, S.img.height) : null; }
+const MAXS = 3, MAXN = 40;                                                 /* longest video, most pictures */
+function seek(v, x) { return new Promise(r => { let t; const f = () => { clearTimeout(t); v.removeEventListener('seeked', f); r(); }; v.addEventListener('seeked', f); t = setTimeout(f, 2500); v.currentTime = x; }); }
+async function openVideo(f) {
+  const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto'; v.src = URL.createObjectURL(f);
+  await new Promise((ok, no) => { v.onloadeddata = ok; v.onerror = no; setTimeout(no, 20000); v.load(); });
+  if (!isFinite(v.duration)) { await seek(v, 1e7); await sleep(200); } const dur = isFinite(v.duration) ? v.duration : v.currentTime; if (!v.videoWidth || !(dur > .15)) throw 0;
+  const len = Math.min(2, dur), q = { v, dur, from: 0, len, strip: el('canvas', { width: 640, height: 48 }), run: 0 }, g = q.strip.getContext('2d'); for (let i = 0; i < 10; i++) { await seek(v, dur * (i + .5) / 10); const k = Math.max(64 / v.videoWidth, 48 / v.videoHeight), w = v.videoWidth * k, h = v.videoHeight * k; g.save(); g.beginPath(); g.rect(64 * i, 0, 64, 48); g.clip(); g.drawImage(v, 64 * i + 32 - w / 2, 24 - h / 2, w, h); g.restore(); }
+  return q;
+}
+async function convert() {                                                 /* the chosen part -> small pictures -> the best quality that fits */
+  const q = S.vid, run = ++q.run; S.made = null; q.at = 0; q.show = null; screen(); info();
+  const ms = q.len <= 1.2 ? 40 : q.len <= 1.8 ? 60 : 80, n = Math.max(2, Math.min(MAXN, Math.round(q.len * 1000 / ms))), big = []; let pic;
+  for (let i = 0; i < n; i++) { await seek(q.v, Math.min(q.dur - .02, q.from + i * ms / 1000 + .001)); if (S.vid !== q || q.run !== run) return; if (!i) { S.pic = fit(CV, q.v, 400, 300, q.v.videoWidth, q.v.videoHeight); } fit(ART, q.v, 256, 192, q.v.videoWidth, q.v.videoHeight); big.push(await createImageBitmap(ART)); q.at = (i + 1) / n; screen(); }
+  q.big = big; q.ms = ms; await encode(await titles()); if (S.vid !== q || q.run !== run) return;
+  const d = q.out.data, dv = new DataView(d.buffer), N = dv.getUint16(8, true), h0 = 20 + 4 * N, hl = dv.getUint32(12, true), head = d.subarray(h0, h0 + hl), show = []; let p = h0 + hl; for (let i = 0; i < N; i++) { const e = dv.getUint32(20 + 4 * i, true); show.push(await createImageBitmap(new Blob([head, d.subarray(p, e)], { type: 'image/jpeg' }))); p = e; }
+  if (S.vid !== q || q.run !== run) return; q.show = show; info(); screen(); play(q, run);
+}
+async function encode(T) {                                                 /* less detail and then fewer pictures when the best quality would be too low */
+  const q = S.vid, room = PPFX.videoRoom(T); q.room = room; await sleep(10);
+  for (const [w, h, st, good] of [[256, 192, 1, 24], [208, 160, 1, 14], [208, 160, 2, 0]]) { const f = q.big.filter((x, i) => i % st === 0).map(b => { ART.width = w; ART.height = h; const g = ART.getContext('2d', { willReadFrequently: true }); g.imageSmoothingQuality = 'high'; g.drawImage(b, 0, 0, w, h); return g.getImageData(0, 0, w, h).data; }); try { q.out = PPFX.startVideo(f, w, h, q.ms * st, room); q.oms = q.ms * st; q.n = f.length; if (q.out.quality >= good) break; } catch (e) { if (st === 2) throw e; } await sleep(1); }
+  return q.out.data;
+}
+async function play(q, run) { const g = CV.getContext('2d'); g.imageSmoothingQuality = 'high'; while (S.vid === q && q.run === run) { for (const b of q.show) { if (S.step === 5) g.drawImage(b, 0, 0, 400, 300); await sleep(q.oms); if (S.vid !== q || q.run !== run) return; } await sleep(700); } }
+function info() { const o = $('vinfo'), q = S.vid; if (!o || !q) return; const T = t(); o.textContent = !q.show ? T.wait6 : T.fit6.replace('{n}', q.n).replace('{k}', Math.round(q.out.data.length / 1024)).replace('{r}', Math.floor(q.room / 1024)) + (q.out.quality < 24 ? ' ' + T.soft6 : ''); }
+let vt = 0; const again = () => { S.vid.run++; S.vid.show = null; S.made = null; info(); clearTimeout(vt); vt = setTimeout(() => S.vid && convert().catch(e => { console.error(e); S.vid = null; S.picBad = true; draw(); }), 300); };
+function trim() {                                                          /* strip of the video with a frame that can be moved, and two sliders */
+  const q = S.vid, T = t(), box = el('i'), strip = el('div', { class: 'strip' }, q.strip, box), sec = x => x.toFixed(1).replace('.', S.lang === 'en' || S.lang === 'zh' ? '.' : ',') + ' s', o1 = el('output'), o2 = el('output'), max = Math.min(MAXS, q.dur), a = el('input', { type: 'range', min: 0, max: Math.max(.04, q.dur - .2), step: .04 }), b = el('input', { type: 'range', min: Math.min(.4, max), max, step: .1 });
+  const put = () => { q.len = Math.min(q.len, max); q.from = Math.max(0, Math.min(q.from, q.dur - q.len)); a.value = q.from; b.value = q.len; for (const r of [a, b]) r.style.setProperty('--v', (r.value - r.min) / (r.max - r.min || 1) * 100 + '%'); o1.textContent = sec(q.from); o2.textContent = sec(q.len); box.style.left = q.from / q.dur * 100 + '%'; box.style.width = Math.max(2, q.len / q.dur * 100) + '%'; };
+  a.oninput = () => { q.from = +a.value; put(); again(); }; b.oninput = () => { q.len = +b.value; put(); again(); };
+  const move = e => { const r = strip.getBoundingClientRect(); q.from = (e.clientX - r.left) / r.width * q.dur - q.len / 2; put(); again(); }; strip.onpointerdown = e => { strip.setPointerCapture(e.pointerId); move(e); strip.onpointermove = move; }; strip.onpointerup = strip.onpointercancel = () => { strip.onpointermove = null; };
+  put(); return el('div', { class: 'trim' }, strip, el('label', {}, T.from6, o1, a), el('label', {}, T.len6, o2, b));
 }
 async function choose(f) {
-  S.picBad = false; try { S.img = await createImageBitmap(f, { imageOrientation: 'from-image' }); } catch (e) { try { const u = URL.createObjectURL(f), i = new Image(); i.src = u; await i.decode(); S.img = i; } catch (x) { S.picBad = true; } }
-  picture(); draw();
+  S.picBad = false; S.vid = S.img = null; const video = /^video\//.test(f.type) || /\.(mp4|mov|m4v|webm|mkv)$/i.test(f.name || ''); S.load = video; draw();
+  try { if (video) S.vid = await openVideo(f); else try { S.img = await createImageBitmap(f, { imageOrientation: 'from-image' }); } catch (e) { const i = new Image(); i.src = URL.createObjectURL(f); await i.decode(); S.img = i; } } catch (e) { S.picBad = true; }
+  S.load = false; if (!S.vid) picture(); draw(); if (S.vid) again();
 }
 
 /* ---- the nine steps ---- */
 const V = [
   () => { const m = S.model, T = t(); return [el('ul', { class: 'models' }, ...T.m1.map((x, i) => el('li', {}, el('button', { type: 'button', 'aria-pressed': m === i ? 'true' : 'false', onclick: () => { S.model = i; S.done[0] = 0; draw(); } }, el('b', {}, x), LINE[i] ? el('code', {}, LINE[i]) : null, T.n1[i] ? el('small', { class: ['ok', 'try', 'no', 'no'][i] }, T.n1[i]) : null)))),
     m === 1 ? msg('try', T.b1) : m === 2 || m === 3 ? msg('bad', T.x1) : m === 4 ? msg('bad', T.y1) : null, actions(nextBtn(m === 0 || m === 1), m > 1 ? el('a', { class: 'btn plain', href: REPO, target: '_blank', rel: 'noopener' }, T.source) : null)]; },
-  () => { const f = el('button', { class: 'btn', onclick: () => save(new Uint8Array(0), 'DumpNor2SD.bin') }, t().get2); f.style.margin = '0 0 14px 42px';
+  () => { const f = el('button', { class: 'btn', onclick: () => save(new Uint8Array(0), 'DumpNor2SD.bin') }, t().get2); 
     const w = el('div', { class: 'warn', role: 'note' }); w.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 2.500 23 21.500H1Z" fill="#f0a400"/><path d="M12 9v6M12 17.800v.4" stroke="#201500" stroke-width="2.400" stroke-linecap="round"/></svg>'; w.append(el('span', {}, t().w2));
     return [ticks('b', t().l2, { 1: f, 3: w }), actions(nextBtn(all('b')), skipBtn(t().skip2), backBtn())]; },
   () => [drop(async f => { S.dump = new Uint8Array(await f.arrayBuffer()); S.dumpOk = 'wait'; draw(); const r = await PPFX.checkDump(S.dump); S.dumpOk = S.dump.length < 8000000 ? 'size' : r.every(x => x.ok); draw(); }),
     S.dumpOk === 'wait' ? msg('', t().wait) : S.dumpOk === true ? msg('ok', t().ok3) : S.dumpOk === 'size' ? msg('bad', t().size3) : S.dumpOk === false ? msg('bad', t().bad3) : null,
     S.dump && S.dumpOk !== 'size' && S.dumpOk !== 'wait' ? el('div', { class: 'save' }, el('button', { class: 'btn', onclick: () => save(PPFX.restoreFromDump(S.dump), 'powerplay-original.bin') }, t().save3), el('span', {}, t().hint3)) : null,
-    actions(nextBtn(S.dumpOk === true), S.dumpOk === false || S.dumpOk === true ? null : skipBtn(), backBtn()), S.dumpOk == null ? el('p', { style: 'margin-top:14px;color:var(--soft)' }, t().warn3) : null],
+    actions(nextBtn(S.dumpOk === true), S.dumpOk === false || S.dumpOk === true ? null : skipBtn(), backBtn()), S.dumpOk == null ? el('p', { style: 'margin:14px 0 0' }, t().warn3) : null],
   () => [el('p', {}, el('a', { class: 'btn', href: 'https://orqafpv.freshdesk.com/support/solutions/folders/48000703544', target: '_blank', rel: 'noopener' }, t().link4)),
     drop(async f => { const b = new Uint8Array(await f.arrayBuffer()); if (b.length === 0x800000 || b.length === 0x800020) return backup(b); S.from = false; S.stock = b; S.stockOk = 'wait'; draw(); S.stockOk = await PPFX.checkStock(S.stock); S.made = null; draw(); }),
     S.stockOk === 'wait' ? msg('', t().wait) : S.stockOk ? msg('ok', S.from ? t().ok4b : t().ok4) : S.stockOk === false ? msg('bad', S.from ? t().bad4b : t().bad4) : null,
@@ -174,17 +167,16 @@ const V = [
   () => { const f = el('select', { id: 'font', onchange: () => { S.font = +f.value; S.made = null; keep(); screen(); } }, ...t().fonts.map((n, i) => el('option', { value: i }, n))); f.value = S.font;
     const cur = S.sets[S.set], P = phr(cur), touch = () => { S.texts[cur] = P; S.made = null; keep(); };
     const tab = k => { const q = el('select', { 'aria-label': t().set5 + ' ' + (k + 1), onfocus: () => { if (S.set !== k) { S.set = k; draw(); document.querySelectorAll('.sets select')[k].focus(); } }, onchange: () => { S.sets[k] = q.value; S.set = k; S.chosen = true; S.made = null; keep(); draw(); } }, ...Object.keys(TX).map(l => el('option', { value: l, disabled: l === S.sets[1 - k] ? '' : null }, TX[l].name))); q.value = S.sets[k]; return el('div', { class: S.set === k ? 'on' : null }, el('button', { type: 'button', 'aria-pressed': S.set === k ? 'true' : 'false', onclick: () => { S.set = k; draw(); } }, t().set5 + ' ' + (k + 1)), q); };
-    return [el('div', { class: 'sets' }, tab(0), tab(1)), el('div', { class: 'tools' }, el('label', { for: 'font' }, t().font), f, el('button', { class: 'btn plain', onclick: () => { delete S.texts[cur]; S.made = null; keep(); draw(); } }, t().fill), el('button', { class: 'btn plain', onclick: () => { P.fill(''); touch(); draw(); } }, t().clear)),
+    return [el('div', { class: 'sets' }, tab(0), tab(1)), el('div', { class: 'tools' }, el('label', { for: 'font' }, t().font), f, el('button', { class: 'btn', onclick: () => { delete S.texts[cur]; S.made = null; keep(); draw(); } }, t().fill), el('button', { class: 'btn master', onclick: () => { P.fill(''); touch(); draw(); } }, t().clear)),
       el('div', { class: 'lines' }, ...P.map((x, i) => { const n = el('input', { value: x, maxlength: 40, 'aria-label': i + 1, onfocus: () => { S.line = i; screen(); }, oninput: () => { P[i] = n.value; S.line = i; touch(); screen(); } }); return el('label', {}, i + 1, n); })), actions(nextBtn(true, t().next), backBtn())]; },
-  () => { const f = el('input', { type: 'file', accept: 'image/*', hidden: '', onchange: () => f.files[0] && choose(f.files[0]) });
-    const box = (key, text) => { const c = el('input', { type: 'checkbox', onchange: () => { S[key] = c.checked; picture(); draw(true); } }); c.checked = S[key]; return el('li', {}, el('label', {}, c, el('span', {}, text))); };
-    return [drop(choose, t().pick6, 'image/*'), S.picBad ? msg('bad', t().bad6) : null, S.img ? el('ul', { class: 'tick', style: 'margin-top:16px' }, box('whole', t().whole6), box('sup', t().sup6)) : null,
-      actions(nextBtn(true, t().next), S.img ? el('button', { class: 'btn plain', onclick: () => { S.img = null; S.made = null; picture(); draw(); } }, t().ours6) : null, backBtn())]; },
+  () => { const box = (key, text) => { const c = el('input', { type: 'checkbox', onchange: () => { S[key] = c.checked; if (S.vid) again(); else { picture(); draw(true); } } }); c.checked = S[key]; return el('li', {}, el('label', {}, c, el('span', {}, text))); };
+    const some = S.img || S.vid, i = S.vid ? el('div', { class: 'msg', id: 'vinfo', role: 'status' }) : null; if (i) setTimeout(info); return [drop(choose, t().pick6, 'image/*,video/*'), S.load ? msg('', t().wait6) : S.picBad ? msg('bad', t().bad6) : null, S.vid ? trim() : null, some ? el('ul', { class: 'tick', style: 'margin-top:10px' }, box('whole', t().whole6), box('sup', t().sup6)) : null, i,
+      actions(nextBtn(true, t().next), some ? el('button', { class: 'btn plain', onclick: () => { S.img = S.vid = null; picture(); draw(); } }, t().ours6) : null, backBtn())]; },
   () => [S.stockOk !== true ? msg('bad', t().need6) : null, S.err ? msg('bad', t().err6) : S.made ? msg('ok', t().done6) : null,
     actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
   () => [S.model === 1 ? msg('try', t().b1) : null, ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
   () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + ({ en: 'MANUAL.md', cs: 'NAVOD.md' }[S.lang] || 'MANUAL.' + S.lang + '.md') }, t().manual), backBtn()),
-    el('div', { class: 'coffee' }, el('a', { class: 'qr', href: KOFI, target: '_blank', rel: 'noopener' }, el('img', { src: 'web/kofi-qr.svg', alt: 'QR ko-fi.com/martinfilip', width: 112, height: 112 })), el('p', {}, cup(), t().kofip), el('a', { class: 'go', href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi), el('a', { class: 'star', href: REPO, target: '_blank', rel: 'noopener' }, '★ ', t().star))]
+    el('div', { class: 'coffee' }, el('a', { class: 'qr', href: KOFI, target: '_blank', rel: 'noopener' }, el('img', { src: 'web/kofi-qr.svg', alt: 'QR ko-fi.com/martinfilip', width: 112, height: 112 })), el('p', {}, cup(), t().kofip), el('a', { class: 'btn go', href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi), el('a', { class: 'star', href: REPO, target: '_blank', rel: 'noopener' }, '★ ', t().star))]
 ];
 async function backup(b) {                                                 /* original firmware out of the backup of step 2 */
   S.from = true; S.stockOk = 'wait'; draw(); await new Promise(r => setTimeout(r, 60)); S.stock = await PPFX.stockFromBackup(b); S.stockOk = !!S.stock; S.made = null; draw();
@@ -197,7 +189,7 @@ async function titles() { try { await Promise.all(['a', '\u010d'].map(c => docum
 async function make() {
   if (S.made) return save(S.made, 'powerplay.bin');
   S.busy = true; S.err = false; draw(); await new Promise(r => setTimeout(r, 60));
-  try { S.made = await PPFX.patch(S.stock, await titles(), S.pic && PPFX.startPicture(S.pic, 400, 300)); save(S.made, 'powerplay.bin'); } catch (e) { S.err = true; console.error(e); }
+  try { const T = await titles(); while (S.vid && !S.vid.show) await sleep(200); const film = S.vid ? await encode(T) : null; S.made = await PPFX.patch(S.stock, T, S.pic && PPFX.startPicture(S.pic, 400, 300), film); save(S.made, 'powerplay.bin'); } catch (e) { S.err = true; console.error(e); }
   S.busy = false; draw();
 }
 
@@ -214,7 +206,7 @@ function screen() {
   else if (s === 2) c = [S.dumpOk === true ? centre(sign(1), 'DumpNor2SD.bin') : S.dumpOk === false || S.dumpOk === 'size' ? centre(sign(0), 'DumpNor2SD.bin') : centre('DumpNor2SD.bin', S.dumpOk === 'wait' ? bar(50) : '')];
   else if (s === 3) c = [S.stockOk === true ? centre(sign(1), 'powerplay.bin 2.0032.01') : S.stockOk === false ? centre(sign(0), 'powerplay.bin') : centre('powerplay.bin', S.stockOk === 'wait' ? bar(50) : '')];
   else if (s === 4) { const x = el('div', { class: 'ttl' }, line()); x.style.font = FONTS[S.font].replace('%', 27); c = [live(), x]; }
-  else if (s === 5) c = [S.img ? CV : el('img', { src: 'web/start.jpg', alt: '' })];
+  else if (s === 5) c = [S.vid && !S.vid.show || S.load ? centre(bar(S.vid ? 100 * (S.vid.at || 0) : 8)) : S.img || S.vid ? CV : el('img', { src: 'img/logo-start.webp', alt: '' })];
   else if (s === 6) c = [live(), centre(S.busy ? bar(70) : S.made ? el('i', {}, 'OK') : '')];
   else if (s === 7) c = [n('f') >= 3 ? el('img', { src: FX[0][1], alt: '' }) : centre('Write ARM Firmware', bar([4, 12, 35][n('f')]))];
   else c = [el('img', { src: FX[S.fx][1], alt: fxn() }), el('div', { class: 'name' }, fxn())];
@@ -225,16 +217,17 @@ function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.s
 $('wheel').onclick = $('next').onclick = () => turn(1); $('prev').onclick = () => turn(-1);
 let wt = 0; $('side').addEventListener('wheel', e => { e.preventDefault(); if (Date.now() - wt > 160 && Math.abs(e.deltaY) > 2) { wt = Date.now(); turn(e.deltaY > 0 ? 1 : -1); } }, { passive: false });
 
-const news = T => { const e = (v, x) => el('p', {}, el('b', {}, v), ' ', x), [a, ...z] = T.chv, V = ['v0.10', 'v0.9', 'v0.8', 'v0.7', 'v0.6', 'v0.5']; return [el('h3', { id: 'newsh' }, T.ch), e(V[0], a), el('details', {}, el('summary', {}, T.chOld), ...z.map((x, i) => e(V[i + 1], x)), el('p', {}, el('a', { href: REPO + '/blob/main/CHANGELOG.md' }, T.chAll)))]; };
-const CHECK = '<svg viewBox="0 0 16 16"><path d="M2 8.500l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.600"/></svg>';
+const news = T => { const e = (v, x) => el('p', {}, el('b', {}, v), ' ', x), [a, ...z] = T.chv, V = ['v0.11', 'v0.10', 'v0.9', 'v0.8', 'v0.7', 'v0.6', 'v0.5']; return [el('h3', { id: 'newsh' }, T.ch), e(V[0], a), el('details', {}, el('summary', {}, T.chOld), ...z.map((x, i) => e(V[i + 1], x)), el('p', {}, el('a', { href: REPO + '/blob/main/CHANGELOG.md' }, T.chAll)))]; };
+const CHECK = '<svg class="tk" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.500 8.500l4 4 7-8.500"/></svg>';
+const ICONS = ['<rect x="2.500" y="5.500" width="19" height="13" rx="2"/><path d="M6 9h9v6H6zM18.500 9v3"/>', '<path d="M6 3h8l4 4v14H6zM12 9.500v7m-3-3 3 3 3-3"/>', '<circle cx="10.500" cy="10.500" r="7"/><path d="m7.500 10.500 2.200 2.200 3.800-4M15.700 15.700 21 21"/>', '<rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4m4-4v4m-4 10v4m4-4v4M3 10h4m-4 4h4m10-4h4m-4 4h4"/>', '<path d="M6 7V4.500h12V7M12 4.500v10M9.500 14.500h5M4 19.500h16"/>', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>', '<path d="M12 3v5m0 8v5M3 12h5m8 0h5M6 6l3 3m6 6 3 3M18 6l-3 3m-6 6-3 3"/>', '<path d="M13 2.500 5 14h6l-1 7.500L19 10h-6z"/>', '<circle cx="12" cy="12" r="9"/><path d="m8 12.300 3 3 5-6"/>'].map(x => '<svg viewBox="0 0 24 24" aria-hidden="true">' + x + '</svg>');
 function draw(light) {
-  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi;
-  $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
+  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi; $('ldemo').textContent = T.demo; $('ldemo').href = 'demo.html?lang=' + S.lang;
+  $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); b.insertAdjacentHTML('afterbegin', ICONS[i]); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
   const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
   $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();
   screen();
 }
-for (const l in TX) $('lang').append(el('button', { lang: l, class: l === YOURS ? 'yours' : null, onclick: () => { S.lang = l; if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); } }, TX[l].name));
+for (const l in TX) $('lang').append(el('button', { lang: l, type: 'button', onclick: () => { S.lang = l; if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); } }, TX[l].name));
 draw();
 </script>
 </body>

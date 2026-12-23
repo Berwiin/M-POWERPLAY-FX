@@ -3,7 +3,7 @@
 <b>Wähle deine Sprache:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte. Hier stehen die Einzelheiten. **Version 0.9 läuft auf einem echten weißen PowerPlay.** Version 0.10 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
+> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 0.10 läuft auf einem echten weißen PowerPlay.** Version 0.11 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du machst das auf eigenes Risiko. Keine Verbindung zu ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD-Karte, 32 GB oder kleiner** | Muss **FAT32** sein. Formatieren löscht sie, also nichts Wichtiges darauf lassen. |
 | **SD-Kartenleser** | Zum Kopieren der Dateien. |
 | **Ladegerät oder geladener Akku** | Während des Updates darf der Strom nicht ausfallen. |
-| **Die Anleitung** | Im [Web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de) (jedes System, auch am Handy) oder als Datei [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) für die Arbeit ohne Internet (Windows, macOS). |
+| **Die Anleitung** | Im [Web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de), in jedem Browser, auch am Handy. |
 
 > [!TIP]
 > Schalte unter Windows die Dateiendungen ein: im Explorer **Anzeigen → Einblenden → Dateinamenerweiterungen**. Sonst heißt eine Datei schnell `DumpNor2SD.bin.txt`, ohne dass du es merkst.
@@ -111,7 +111,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 1. Schritt zur originalen Firmware: Zieh die originale `powerplay.bin` v2.0032.01 hinein. Meldet die Seite eine andere Datei, hast du eine andere Version oder eine geänderte. Geht der Download nicht, klick auf **Meine Sicherung verwenden**: Deine Sicherung aus Kapitel 2 enthält dieselbe Firmware und die Anleitung nimmt sie daraus.
 2. Schritt zu den Titeln: zwei Sprachen mit je 30 Zeilen. Wähle die Sprachen, ändere die Zeilen, wähle die Schrift oder lass alles so. Am Gerät wechselst du die Sprache oben in der Titelliste.
-3. Schritt **Startbild**: was du nach dem Einschalten siehst. Behalte unseres oder zieh ein eigenes Bild hinein.
+3. Schritt **Startbild**: was du nach dem Einschalten siehst. Behalte unsere Show mit dem Laser oder zieh ein eigenes Bild oder Video hinein. Ein Video darf 3 Sekunden haben: Schieb den Rahmen auf die gewünschte Stelle und stell die Länge ein. Die Anleitung macht es passend für den Speicher, kurze und ruhige Stellen sehen am besten aus.
 4. Letzter Schritt: ein Klick und die neue `powerplay.bin` wird gespeichert.
 
 > [!NOTE]
@@ -146,7 +146,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 1. Startet der PowerPlay und zeigt das Live-Bild?
 2. Nach einem Update stehen die Einstellungen auf Standard. Prüfe **Datum, Uhrzeit und Videoqualität**.
-3. Zuerst kommt das Startbild mit ein paar Effekten (jede Taste überspringt es), dann das Livebild. Im Menü sind links acht Symbole und daneben die Zeilen. Öffnet sich das originale blaue Menü mit einer Zeile **FX: ...**, wurden die Effekte nicht geladen und das Gerät arbeitet wie das Original. Schick mir bitte diesen Text.
+3. Zuerst kommt die Startshow (jede Taste überspringt sie), dann das Livebild. Im Menü sind links acht Symbole und daneben die Zeilen. Öffnet sich das originale blaue Menü mit einer Zeile **FX: ...**, wurden die Effekte nicht geladen und das Gerät arbeitet wie das Original. Schick mir bitte diesen Text.
 4. **Stell deine Sprache ein:** letzter Reiter (Zahnrad), erste Zeile **Language → Deutsch**. Du kannst sie jederzeit ändern.
 5. Fang mit etwas Leichtem an: *Effekt 1* → *Schwarzweiß*. Nimm einen kurzen Clip auf und spiel ihn ab. Dann probier die anderen.
 
@@ -190,17 +190,17 @@ In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bes
 | Reiter | Was drin ist |
 |---|---|
 | **Dateien** | deine Videos mit Vorschau: abspielen, sperren, löschen. Der Original-Player, alles löschen, formatieren, freier Platz |
-| **Effekte** | fünf Effekte übereinander, Stil und Stärke direkt darunter, automatischer Wechsel, alles aus |
-| **Bild** | Farben, Helligkeit, Kontrast, Sättigung, Farbton von Grün bis Lila, Vignette in Schwarz oder Weiß, Zoom |
-| **Einblendungen** | Rahmen und sein Zoom, Bildschirm eines Fernsehers über allem, Zeichen im Bild, zufällige Störungen, Anfang und Ende eines Clips, Titel mit Stil und Position |
+| **Effekte** | fünf Effekte übereinander, Stil und Stärke direkt darunter, automatischer Wechsel. Der rote Knopf am Ende schaltet alle Effekte aus |
+| **Bild** | Farben, Helligkeit, Kontrast, Sättigung, Farbton von Grün bis Lila, Vignette in Schwarz oder Weiß, Zoom. Der rote Knopf am Ende stellt die Standardwerte her |
+| **Einblendungen** | Rahmen und sein Zoom, Bildschirm eines Fernsehers über allem, Zeichen im Bild, zufällige Störungen, Anfang und Ende eines Clips, Titel mit Stil und Position. Der rote Knopf am Ende schaltet alle aus |
 | **Aufnahme** | Modus, Qualität, Bitrate, 60P/50P oder 30P/25P, Cliplänge, Zeitraffer. Bitrate und Bildrate gelten ab der nächsten Aufnahme |
-| **Ton** | Tonaufnahme, Mikrofon in dB, Pieptöne, Erinnerung bei der Aufnahme, Tastenton, Startmelodie |
+| **Ton** | Tonaufnahme, Mikrofon in dB, Piepton beim Start und beim Stopp, Erinnerung bei der Aufnahme, Tastenton |
 | **Anzeige** | Symbole, Histogramm (auch in RGB), Tonpegel in dB, Platz für REC und Aufnahmezeit, Tempo-Info |
 | **Allgemein** | Sprache, Farben und Transparenz des Menüs, Rad, Effekte merken, Startshow, automatisches Ausschalten, Uhr, Version mit QR-Code, unterstütze mich, zurücksetzen |
 
 **Dateien.** Das neueste Video steht oben. Drück das Rad auf einem Video und wähle *Abspielen*, *Sperren* oder *Löschen*. Ein gesperrtes Video übersteht *Alle löschen*. Verlässt du den Player, bist du wieder in der Liste.
 
-**Pieptöne.** Zwei kurze bedeuten Start, ein langer Stopp. Sie klingen vor dem Beginn und nach dem Ende der Aufnahme, sind also nicht im Video. Wähle im Reiter *Ton* einen anderen, du hörst ihn sofort.
+**Pieptöne.** Einer bedeutet Start, zwei Stopp. Im Reiter *Ton* wählst du für beides einen, zwei, drei oder keinen und hörst es sofort. Sie klingen vor dem Beginn und nach dem Ende der Aufnahme, sind also nicht im Video. Andere Längen oder Töne gehen nicht, der Piepser im PowerPlay kann nur diese.
 
 **Störungen.** Digitale Fehler oder Bandrauschen kommen von selbst und sehen jedes Mal anders aus. *Wie oft* reicht von wenigen Sekunden bis zu einigen Minuten, zum Beispiel alle 5 bis 15 s, und *Wie stark* ist ein Regler.
 

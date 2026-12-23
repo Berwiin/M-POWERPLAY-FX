@@ -3,7 +3,7 @@
 <b>Vyber si jazyk:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** tě provede všemi kroky. Tady jsou podrobnosti. **Verze 0.9 běží na skutečném bílém PowerPlayi.** Verze 0.10 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
+> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** tě provede všemi kroky a v **[demu](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** si vyzkoušíš celé menu. Tady jsou podrobnosti. **Verze 0.10 běží na skutečném bílém PowerPlayi.** Verze 0.11 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Děláš to na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD karta, 32 GB nebo menší** | Musí být na **FAT32**. Formátování ji smaže, takže na ní nesmí být nic důležitého. |
 | **Čtečka SD karet** | Na kopírování souborů. |
 | **Nabíječka nebo nabitá baterie** | Během aktualizace se nesmí vypnout napájení. |
-| **Průvodce** | Na [webu](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs) (každý systém včetně telefonu), nebo jako soubor [`M-POWERPLAY-FX-patcher.html`](../M-POWERPLAY-FX-patcher.html) pro práci bez internetu (Windows, macOS). |
+| **Průvodce** | Na [webu](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs), v každém prohlížeči včetně telefonu. |
 
 > [!TIP]
 > Na Windows si zapni přípony souborů: v Průzkumníkovi **Zobrazit → Zobrazit → Přípony názvů souborů**. Jinak se snadno stane, že soubor bude ve skutečnosti `DumpNor2SD.bin.txt` a nic nebude fungovat.
@@ -111,7 +111,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 1. Krok **Originální firmware**: přetáhni originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený. Kdyby nešel stáhnout, klikni na **Použít moji zálohu**: záloha z kapitoly 2 obsahuje stejný firmware a průvodce si ho vezme z ní.
 2. Krok **Titulky**: dva jazyky a v každém 30 nápisů. Vyber jazyky, přepiš nápisy, zvol písmo, nebo všechno nech. Na zařízení jazyk přepneš nahoře v seznamu titulků.
-3. Krok **Úvodní obrázek**: co uvidíš po zapnutí. Nech náš, nebo tam přetáhni vlastní obrázek.
+3. Krok **Úvod**: co uvidíš po zapnutí. Nech naši show s laserem, nebo tam přetáhni vlastní obrázek či video. Video může mít 3 vteřiny: posuň rámeček na kousek, který chceš, a nastav délku. Průvodce ho sám upraví, aby se vešel do paměti. Nejlíp vypadají krátké a klidné záběry.
 4. Krok **Výroba firmwaru**: jedno kliknutí a uloží se nový `powerplay.bin`.
 
 > [!NOTE]
@@ -146,7 +146,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 1. Naběhne PowerPlay a vidíš živý obraz?
 2. Nastavení se po aktualizaci vrací na výchozí hodnoty. Zkontroluj **datum, čas a kvalitu videa**.
-3. Nejdřív se ukáže úvodní obrázek s pár efekty (kterékoli tlačítko ho přeskočí), pak živý obraz. V menu je vlevo osm ikon a vedle nich řádky. Když se místo toho otevře původní modré menu s řádkem **FX: ...**, efekty se nenačetly a zařízení funguje jako originál. Pošli mi prosím ten text.
+3. Nejdřív se ukáže úvodní show (kterékoli tlačítko ji přeskočí), pak živý obraz. V menu je vlevo osm ikon a vedle nich řádky. Když se místo toho otevře původní modré menu s řádkem **FX: ...**, efekty se nenačetly a zařízení funguje jako originál. Pošli mi prosím ten text.
 4. **Nastav si jazyk:** poslední záložka (ozubené kolečko), první řádek **Language → Čeština**. Změnit ho můžeš kdykoli.
 5. Nejdřív zkus něco lehkého: *Efekt 1* → *Černobílá*. Nahraj krátké video a pusť si ho. Potom zkoušej další.
 
@@ -190,17 +190,17 @@ V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka z
 | Záložka | Co v ní je |
 |---|---|
 | **Soubory** | tvoje videa s náhledem: přehrát, zamknout, smazat. Původní přehrávač, smazat vše, formát, volné místo |
-| **Efekty** | pět efektů na sobě, styl a síla hned pod každým, automatické střídání, vypnout vše |
-| **Obraz** | barvy, jas, kontrast, sytost, odstín od zelené po fialovou, vinětace černá nebo bílá, zoom |
-| **Překryvy** | rámeček a jeho přiblížení, obrazovka televize přes všechno, nápisy v obraze, náhodné rušení, začátek a konec klipu, titulek, jeho styl a místo |
+| **Efekty** | pět efektů na sobě, styl a síla hned pod každým, automatické střídání. Červené tlačítko na konci vypne všechny efekty |
+| **Obraz** | barvy, jas, kontrast, sytost, odstín od zelené po fialovou, vinětace černá nebo bílá, zoom. Červené tlačítko na konci vrátí výchozí hodnoty |
+| **Překryvy** | rámeček a jeho přiblížení, obrazovka televize přes všechno, nápisy v obraze, náhodné rušení, začátek a konec klipu, titulek, jeho styl a místo. Červené tlačítko na konci je všechny vypne |
 | **Nahrávání** | režim, kvalita, datový tok, 60P/50P nebo 30P/25P, délka klipu, časosběr. Datový tok a snímky platí od další nahrávky |
-| **Zvuk** | nahrávání zvuku, mikrofon v dB, pípání, připomínka při nahrávání, pípání tlačítek, znělka při startu |
+| **Zvuk** | nahrávání zvuku, mikrofon v dB, pípnutí na začátku a na konci, připomínka při nahrávání, pípání tlačítek |
 | **Displej** | ikony, histogram (i v RGB), úroveň zvuku v dB, místo pro REC a časomíru, info o rychlosti |
 | **Obecné** | jazyk, barvy a průhlednost menu, kolečko, pamatovat efekty, úvodní show, automatické vypnutí, hodiny, verze s QR kódem, podpoř mě, reset |
 
 **Soubory.** Nejnovější video je nahoře. Stiskni na něm kolečko a vyber *Přehrát*, *Zamknout* nebo *Smazat*. Zamčené video přežije i *Smazat vše*. Když odejdeš z přehrávače, jsi zpátky v seznamu.
 
-**Pípání.** Dvě krátká znamenají start, jedno dlouhé konec. Ozvou se před začátkem nahrávání a po jeho konci, takže ve videu nejsou. V záložce *Zvuk* si vybereš jiné a hned ho uslyšíš.
+**Pípání.** Jedno pípnutí znamená start, dvě konec. V záložce *Zvuk* si pro obojí zvlášť vybereš jedno, dvě, tři nebo žádné a hned to uslyšíš. Ozvou se před začátkem nahrávání a po jeho konci, takže ve videu nejsou. Jiná délka ani tón nejdou, pípák v PowerPlayi jiné neumí.
 
 **Rušení.** Digitální glitch nebo šum z kazety přijde sám a pokaždé vypadá jinak. *Jak často* jde od pár vteřin po několik minut, třeba každých 5 až 15 s, a *Jak silné* je posuvník.
 

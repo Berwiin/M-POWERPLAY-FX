@@ -2,6 +2,24 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v0.11 (24 December 2026)
+
+**New**
+* **Start show:** a laser finds the letter M, which splits it into all colours. When the laser moves, the colours move too.
+* **Your own video at the start.** The web guide cuts it (up to 3 seconds), makes it small and shows how it will look on the device. Your own picture is still possible.
+* **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html):** the whole menu and all effects in the browser, with five clips or your own camera.
+* **Red buttons** at the end of a tab: *Turn All Off* in Effects, *Turn All Off* in Overlays, *Default Values* in Picture. Each one only changes its own tab.
+* The web guide looks like the menu.
+
+**Better**
+* **Start Beep and Stop Beep:** one, two, three or off, each of them on its own. Standard is one for start and two for stop. "Long" and "very long" are gone, the beeper of the PowerPlay cannot do that.
+* *Select Colour* stands above *Menu Colour*.
+* White letters on the blue row, easier to read on the small screen.
+* The name of an effect no longer shows through the open menu.
+
+**Removed**
+* Start Melody.
+
 ## v0.10 (23 December 2026)
 
 **New**
