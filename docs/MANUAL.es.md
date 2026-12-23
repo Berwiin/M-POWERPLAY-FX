@@ -1,0 +1,298 @@
+# M-powerplay-FX: manual paso a paso
+
+<b>Elige tu idioma:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <b>Español</b> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
+
+> [!NOTE]
+> La **[guía web](https://berwiin.github.io/M-powerplay-FX/?lang=es)** te lleva por todos los pasos. Aquí están los detalles. **La versión 0.6 funciona en un PowerPlay blanco real.** La versión 0.8 ha superado todas las pruebas en el emulador, pero nadie la ha confirmado todavía en un aparato.
+
+> [!WARNING]
+> Un firmware modificado puede dañar el aparato. Lo haces bajo tu responsabilidad. Sin relación con ImmersionRC.
+> **Pase lo que pase, no te saltes el paso 2 (copia de seguridad).**
+
+---
+
+1. [Qué necesitas](#s1)
+2. [Copia de seguridad de tu PowerPlay (el paso más importante)](#s2)
+3. [Comprueba que es para tu PowerPlay](#s3)
+4. [Crea el firmware modificado](#s4)
+5. [Instalación y manejo](#s5)
+6. [Volver al estado original](#s6)
+7. [Si algo no va bien](#s7)
+8. [Anexo: formatear la tarjeta en FAT32](#s8)
+
+---
+
+<a id="s1"></a>
+
+## 1. Qué necesitas
+
+| Qué | Por qué |
+|---|---|
+| **ImmersionRC PowerPlay blanco** | Solo este modelo. El PowerPlay SE negro y el Gen2 HDMI **no son compatibles**, llevan otro chip. |
+| **Firmware v2.0032.01 en el PowerPlay** | Lo ves en el menú original: **General → Firmware Version**. |
+| **El `powerplay.bin` original v2.0032.01** | De él se crea el firmware modificado. [Descárgalo del fabricante](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) o usa el que ya tengas. |
+| **Tarjeta microSD de 32 GB o menos** | Tiene que ser **FAT32**. Al formatearla se borra, así que nada importante dentro. |
+| **Lector de tarjetas SD** | Para copiar los archivos. |
+| **Cargador o batería cargada** | Durante la actualización no puede faltar la corriente. |
+| **La guía** | En la [web](https://berwiin.github.io/M-powerplay-FX/?lang=es) (cualquier sistema, también el teléfono) o como archivo [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) para trabajar sin internet (Windows, macOS). |
+
+> [!TIP]
+> En Windows activa las extensiones: en el Explorador, **Ver → Mostrar → Extensiones de nombre de archivo**. Si no, un archivo puede acabar llamándose `DumpNor2SD.bin.txt` sin que te des cuenta.
+
+---
+
+<a id="s2"></a>
+
+## 2. Copia de seguridad de tu PowerPlay (el paso más importante)
+
+El PowerPlay tiene una función oculta que copia **toda su memoria** a la tarjeta SD. No se escribe nada en el aparato, solo se lee. Esta copia es tu red de seguridad.
+
+### 2.1 Prepara la tarjeta
+
+1. Formatea la tarjeta en FAT32 ([anexo](#s8)).
+2. En la tarjeta **no** puede haber ningún `powerplay.bin`, o el PowerPlay empezará una actualización.
+
+### 2.2 Crea un archivo vacío `DumpNor2SD.bin`
+
+La guía web puede guardar este archivo por ti. A mano: tiene que estar directamente en la tarjeta, no en una carpeta, y llamarse **exactamente** `DumpNor2SD.bin`.
+
+**Windows**
+1. Abre la tarjeta en el Explorador.
+2. Clic derecho en un hueco, **Nuevo → Documento de texto**.
+3. Cámbiale el nombre a `DumpNor2SD.bin` y confirma la nueva extensión con **Sí**.
+4. Comprueba que **no** se llama `DumpNor2SD.bin.txt`.
+
+**macOS**
+1. Abre **Terminal** (Cmd + espacio, escribe Terminal).
+2. Escribe `touch ` con un espacio, arrastra el icono de la tarjeta a la ventana, añade `/DumpNor2SD.bin` y pulsa Intro. Queda así:
+   ```
+   touch /Volumes/NO\ NAME/DumpNor2SD.bin
+   ```
+3. Comprueba en el Finder que la tarjeta tiene `DumpNor2SD.bin` con 0 bytes.
+
+### 2.3 Haz la copia
+
+1. Expulsa la tarjeta de forma segura.
+2. Con el PowerPlay **apagado**, mete la tarjeta.
+3. Conecta el cargador o una batería cargada.
+4. **Enciende el PowerPlay.** Empieza a copiar su memoria a la tarjeta.
+5. **Espera al menos 2 minutos** sin tocar nada. Al rato la pantalla dice que el volcado (dump) está bien.
+6. La pantalla **se queda así** (una D verde) y el PowerPlay **no se apaga con el botón**. Es normal.
+7. Para apagarlo, **desconecta el cargador y saca la batería**. Después saca la tarjeta.
+
+### 2.4 Guarda bien la copia
+
+1. Mete la tarjeta en el ordenador.
+2. `DumpNor2SD.bin` debe tener ahora exactamente **8.388.608 bytes** (8 MB). Si tiene 0 bytes, la copia no se hizo ([capítulo 7](#s7)).
+3. **Cópialo en dos sitios distintos**, por ejemplo el ordenador y una nube o un USB.
+4. **Borra `DumpNor2SD.bin` de la tarjeta.** Si no, el PowerPlay hará la copia y se parará en cada arranque.
+
+---
+
+<a id="s3"></a>
+
+## 3. Comprueba que es para tu PowerPlay
+
+1. Abre la guía y ve al paso de comprobación de la copia.
+2. Arrastra tu copia al recuadro.
+
+| Resultado | Qué hacer |
+|---|---|
+| **Coincide** | Sigue adelante. |
+| **No coincide** | **Para. No instales nada.** Tu PowerPlay tiene otro firmware u otro hardware. |
+
+3. Guarda ahora mismo tu vuelta atrás con el botón de debajo. Obtienes `powerplay-original.bin`, que deja tu PowerPlay **exactamente como está hoy**, con sus ajustes. Guárdalo junto a la copia.
+
+---
+
+<a id="s4"></a>
+
+## 4. Crea el firmware modificado
+
+1. Paso del firmware original: arrastra el `powerplay.bin` original v2.0032.01. Si la página dice que es otro archivo, tienes otra versión o uno modificado.
+2. Paso de los títulos: 30 líneas que puedes poner en la imagen. Cámbialas en cualquier idioma, elige la letra o déjalas.
+3. Último paso: un clic y se guarda el nuevo `powerplay.bin`.
+
+> [!NOTE]
+> La guía funciona solo en tu navegador, no se sube nada.
+
+---
+
+<a id="s5"></a>
+
+## 5. Instalación y manejo
+
+### 5.1 Preparación
+
+1. **¿Has hecho los capítulos 2 y 3?** ¿Copia en dos sitios y la comprobación dice que coincide? Si no, vuelve atrás.
+2. **Carga del todo** el PowerPlay y deja el cargador conectado.
+3. Formatea la tarjeta en FAT32.
+4. Copia a la tarjeta **solo** el `powerplay.bin` modificado:
+   * directamente en la tarjeta, no en una carpeta,
+   * con el nombre exacto `powerplay.bin`,
+   * **sin** `mcu.bin` ni `DumpNor2SD.bin` en la tarjeta.
+5. Expulsa la tarjeta de forma segura.
+
+### 5.2 Instalación
+
+1. PowerPlay apagado, mete la tarjeta.
+2. Enciéndelo. La pantalla muestra *Write ARM Firmware* y una barra de progreso.
+3. **No hagas nada durante la actualización:** no lo apagues, no saques la tarjeta, no quites la corriente. Espera a que arranque o se apague solo (de 2 a 5 minutos).
+4. Si se apaga después de actualizar, vuelve a encenderlo.
+5. Apágalo, saca la tarjeta y **borra `powerplay.bin`** de ella para que la actualización no se repita.
+
+### 5.3 Qué comprobar después
+
+1. ¿Arranca el PowerPlay y se ve la imagen en vivo?
+2. Tras una actualización los ajustes vuelven a los de fábrica. Revisa **fecha, hora y calidad de vídeo**.
+3. Los efectos se cargan un segundo después de la imagen, y con ellos el menú nuevo: siete iconos a la izquierda y las filas al lado. Si se abre el menú azul original con una línea **FX: ...**, los efectos no se cargaron y el aparato funciona como el original. Envíame ese texto, por favor.
+4. **Pon tu idioma:** última pestaña (el engranaje), primera fila **Language → Español**. Puedes cambiarlo cuando quieras.
+5. Empieza con algo ligero: *Efecto 1* → *B y N*. Graba un clip corto y reprodúcelo. Luego prueba los demás.
+
+### 5.4 Manejo
+
+| En la imagen en vivo | Resultado |
+|---|---|
+| Rueda abajo | efecto siguiente |
+| Rueda arriba | efecto anterior |
+| Mantener la rueda arriba | más intenso |
+| Mantener la rueda abajo | más suave |
+| Mantener la rueda justo al encender | arranca sin los efectos recordados |
+
+* El nombre del efecto aparece un momento en la pantalla, no se graba.
+* Efectos, colores, marcos y títulos se ven **en la pantalla y en la grabación**. Histograma, iconos e información de velocidad, solo en la pantalla.
+* Si la rueda te molesta: *General* → *Rueda*.
+* **Los ajustes del aparato se quedan siempre:** idioma, colores, iconos, sonidos, micrófono, bitrate, etc.
+* **Con los efectos decides tú:** *General* → *Recordar efectos*.
+  * **No** (por defecto): cada arranque empieza con la imagen limpia.
+  * **Sí**: efectos, colores de imagen, marco y título vuelven unos tres segundos después de encender. Apaga con el botón. Si sacas la batería, solo se guarda lo que pusiste en el menú.
+* Si un efecto recordado da problemas, **mantén la rueda justo al encender** y arranca sin él.
+
+### 5.5 El menú
+
+<img src="img/es/walk.webp" width="480" alt="El menú">
+
+| Botón | Qué hace |
+|---|---|
+| Rueda | fila siguiente. Tras la última sigue la pestaña siguiente |
+| Pulsar la rueda | abre una lista o un deslizador, confirma la elección |
+| Menú (atrás) | sale de la lista sin cambios, de las filas a los iconos, de los iconos fuera |
+
+En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El punto marca lo que está puesto. El menú se abre donde lo dejaste. Un punto en el icono de una pestaña significa que hay algo activo en ella.
+
+**Los deslizadores** se abren como una franja abajo, así ves toda la imagen. Rueda arriba es más, abajo es menos, pulsar confirma, atrás recupera el valor anterior.
+
+**Iconos en la imagen.** La esquina muestra lo que está activo. El número 1, 2 o 3 del icono es el número del efecto en el menú. Elige la esquina o apágalos: *General* → *Iconos*.
+
+**Los marcos de cámaras, del teléfono y de la tele** tienen *Zoom del marco*: del aparato entero a solo el marco de su pantalla.
+
+| Pestaña | Qué contiene |
+|---|---|
+| **Efectos** | tres efectos uno sobre otro, con su estilo e intensidad justo debajo, cambio automático, quitar todo |
+| **Imagen** | colores, brillo, contraste, saturación, viñeta, zoom |
+| **Superposición** | marco y su zoom, pantalla de tele sobre todo, señales en la imagen (REC, hora, visor, barras), título con estilo y lugar |
+| **Grabación** | modo, calidad, bitrate, 60P/50P o 30P/25P, duración del clip, time lapse. Bitrate e imágenes por segundo cuentan desde la siguiente grabación |
+| **Sonido** | grabar sonido, micrófono en dB, pitido al empezar y al terminar, aviso durante la grabación, sonido de botones |
+| **Tarjeta SD** | reproducir, formatear |
+| **General** | idioma, colores del menú, iconos, histograma, rueda, recordar efectos, reloj, velocidad, versión, apóyame (código QR), restablecer |
+
+**Pitidos.** Dos cortos significan inicio, uno largo significa fin. En la pestaña *Sonido* eliges otros y los oyes al momento.
+
+> [!TIP]
+> Tres efectos a la vez son mucho trabajo para el chip. Cuando no llega, calcula menos líneas o solo una imagen de cada dos. **30P / 25P** le da el doble de tiempo. *General* → *Info velocidad* muestra lo que cuesta, envíame esos números, por favor.
+
+### 5.6 Qué probar
+
+En la [página principal](README.es.md) hay doce recetas con imágenes en movimiento.
+
+---
+
+<a id="s6"></a>
+
+## 6. Volver al estado original
+
+Las dos opciones se instalan igual que en el capítulo 5.
+
+| Archivo | Resultado |
+|---|---|
+| **`powerplay.bin` original v2.0032.01** | Vuelve el firmware original, ajustes de fábrica. |
+| **`powerplay-original.bin` del capítulo 3** | Exactamente el estado de la copia, con sus ajustes. **Cámbiale el nombre a `powerplay.bin`** antes de copiarlo. |
+
+1. Formatea la tarjeta en FAT32.
+2. Copia en ella uno de los dos archivos como `powerplay.bin`.
+3. PowerPlay bien cargado y apagado, mete la tarjeta, enciende y espera a que termine.
+4. Borra `powerplay.bin` de la tarjeta.
+
+---
+
+<a id="s7"></a>
+
+## 7. Si algo no va bien
+
+**`DumpNor2SD.bin` sigue con 0 bytes tras la copia**
+* Nombre incorrecto (por ejemplo `DumpNor2SD.bin.txt`) o dentro de una carpeta. Corrígelo e inténtalo otra vez.
+* La tarjeta no es FAT32. Formatéala ([anexo](#s8)) e inténtalo otra vez.
+* También había un `powerplay.bin` en la tarjeta. Tiene prioridad, bórralo.
+
+**Tras la copia el PowerPlay se para y no responde**
+* Es correcto, el botón no funciona ahora. Desconecta el cargador, saca la batería, saca la tarjeta y borra de ella `DumpNor2SD.bin`.
+
+**La guía dice que es otro archivo**
+* Otra versión distinta de 2.0032.01, o un archivo que alguien ya modificó (por ejemplo INVIZ REPLAY). Necesitas exactamente el original v2.0032.01.
+
+**La actualización no empieza**
+* El archivo debe llamarse exactamente `powerplay.bin` y estar directamente en la tarjeta.
+* La tarjeta tiene que ser FAT32. Prueba una de 32 GB o menos.
+
+**El PowerPlay no acepta `powerplay-original.bin`**
+* Usa en su lugar el `powerplay.bin` original v2.0032.01 y pon tus ajustes a mano.
+
+**Después de instalar se abre el menú original**
+* ¿Hay una línea **FX: ...** en él? Envíame el texto, por favor.
+* Mira **General → Firmware Version** y repite la instalación.
+
+**La imagen va a saltos, se congela o un efecto falla**
+* Saca la batería y vuelve a encender. Con *Recordar efectos* activado, mantén la rueda justo al encender.
+* Dime qué efecto era y qué muestra *General* → *Info velocidad*.
+
+**El PowerPlay no arranca después de instalar (pantalla negra)**
+1. **No te asustes y no lo abras todavía.**
+2. Instala el `powerplay.bin` original (capítulo 6). La actualización desde la tarjeta la arranca el control de la tarjeta, no el menú, así que puede funcionar aunque lo demás no vaya.
+3. Si tampoco ayuda, queda escribir la copia directamente en el chip de memoria con un programador (por ejemplo **CH341A** con pinza **SOIC8**). Se escribe el archivo **`DumpNor2SD.bin`** tal cual, no `powerplay.bin`. Hay que abrir el PowerPlay y tener algo de experiencia con electrónica. Si dudas, escríbeme en GitHub.
+
+**Nunca**
+* apagues ni saques la tarjeta durante la actualización,
+* pongas un archivo `mcu.bin` en la tarjeta,
+* instales esto en un PowerPlay SE negro ni en un Gen2 HDMI.
+
+**¿Otra cosa, o un deseo? Escríbeme en GitHub, bastan unas palabras:**
+
+<b><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Informar de un problema</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Pedir un efecto</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Contar cómo ha ido</a></b>
+
+---
+
+<a id="s8"></a>
+
+## 8. Anexo: formatear la tarjeta en FAT32
+
+> [!CAUTION]
+> Formatear borra todo lo que hay en la tarjeta. Copia antes tus grabaciones.
+
+**macOS**
+1. Abre **Utilidad de Discos**.
+2. **Visualización → Mostrar todos los dispositivos**.
+3. Elige a la izquierda la **tarjeta entera** (la entrada de arriba, no el volumen de debajo).
+4. **Borrar**: Formato **MS-DOS (FAT)**, Esquema **Registro de arranque maestro**, confirma con **Borrar**.
+
+**Windows, tarjeta de 32 GB o menos**
+1. Clic derecho en la tarjeta en el Explorador, **Formatear**.
+2. Sistema de archivos **FAT32**, marca **Formato rápido**, **Iniciar**.
+
+**Windows, tarjeta más grande**
+* Windows solo ofrece exFAT para ellas. Lo más fácil es una tarjeta de 32 GB o menos, formatearla en un Mac o una herramienta FAT32 de otro fabricante.
+
+---
+
+<p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/es/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
+
+<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/es/star.svg" width="760" alt="Una estrella en GitHub también ayuda."></a></p>

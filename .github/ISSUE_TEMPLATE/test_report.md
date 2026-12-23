@@ -31,3 +31,5 @@ labels: test-report
 **Colours / sliders / overlays / wheel:**
 
 **Anything else (crashes, freezes, odd menus):**
+
+<!-- English or your own language, both are fine. -->

@@ -1,0 +1,155 @@
+<div align="center">
+
+# M-powerplay-FX
+
+**Efectos en vivo, aspecto de cine, marcos y títulos para el ImmersionRC PowerPlay blanco.**<br>
+En la pantalla y en la grabación, se cambian con la rueda.
+
+<b>Elige tu idioma:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <b>Español</b> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
+
+<img src="img/es/demo.webp" width="480" alt="Los efectos cambian uno tras otro">
+
+### [Abrir la guía paso a paso](https://berwiin.github.io/M-powerplay-FX/?lang=es)
+
+[Manual](MANUAL.es.md) &nbsp;|&nbsp; [Descargar](https://github.com/Berwiin/M-powerplay-FX/releases) &nbsp;|&nbsp; [Apoyar](https://ko-fi.com/martinfilip)
+
+</div>
+
+> [!TIP]
+> **Puedes cambiar el idioma en todas partes.** Esta página: los enlaces de arriba. La guía web: los botones de arriba. El menú del aparato: *General* → *Idioma*.
+
+> [!NOTE]
+> **Funciona.** La versión 0.6 se instaló en un PowerPlay blanco real el 22 de diciembre de 2026: efectos, marcos, títulos, idiomas y grabación están confirmados en el aparato.
+> **La versión 0.8** tiene un menú nuevo con deslizadores, iconos con números, pitidos, un CRT y mejor película, y conserva tu idioma y tus colores (la 0.6 y la 0.7 los olvidan). Supera todas las pruebas en el emulador de CPU, pero nadie la ha confirmado todavía en un aparato. La guía crea la versión 0.8. Si prefieres ir sobre seguro, usa la [v0.6](https://github.com/Berwiin/M-powerplay-FX/releases/tag/v0.6).
+
+> [!WARNING]
+> Un firmware modificado puede dañar el aparato. Lo usas bajo tu responsabilidad y sin garantía. Haz la copia de seguridad del paso 2 de la guía, son tres minutos. Sin relación con ImmersionRC.
+
+## Prueba esto
+
+Tres clips, doce recetas. Cada una son unas pocas vueltas de rueda.
+
+**En el skatepark** ([vídeo](https://berwiin.github.io/M-powerplay-FX/video/skate.mp4))
+
+<table><tr><td width="25%" valign="top"><img src="img/tip-skate-1.webp" width="100%" alt="Cinta de skate de los 90"><br><b>Cinta de skate de los 90</b><br><sub>Efecto 1: <i>Ojo de pez</i><br>Efecto 2: <i>VHS</i>, Intensidad 3<br>Colores: <i>Retro 90</i><br>Marco: <i>Cámara años 90</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-2.webp" width="100%" alt="Líneas de neón"><br><b>Líneas de neón</b><br><sub>Efecto 1: <i>Neón</i>, Intensidad 8</sub></td><td width="25%" valign="top"><img src="img/tip-skate-3.webp" width="100%" alt="Cómic"><br><b>Cómic</b><br><sub>Efecto 1: <i>Dibujo</i><br>Estilo: <i>Cómic</i><br>Colores: <i>Vivo</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-4.webp" width="100%" alt="Verano en 8 mm"><br><b>Verano en 8 mm</b><br><sub>Efecto 1: <i>Película</i><br>Marco: <i>Cine 8 mm</i><br>Viñeta: <i>3</i></sub></td></tr></table>
+
+**Vuelo nocturno** ([vídeo](https://berwiin.github.io/M-powerplay-FX/video/city.mp4))
+
+<table><tr><td width="25%" valign="top"><img src="img/tip-city-1.webp" width="100%" alt="Sueño de neón"><br><b>Sueño de neón</b><br><sub>Efecto 1: <i>Resplandor</i><br>Colores: <i>Vivo</i><br>En imagen: <i>Bandas cine</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-2.webp" width="100%" alt="Cámara térmica"><br><b>Cámara térmica</b><br><sub>Efecto 1: <i>Térmica</i><br>Estilo: <i>Arcoíris</i><br>En imagen: <i>Visor</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-3.webp" width="100%" alt="Caleidoscopio"><br><b>Caleidoscopio</b><br><sub>Efecto 1: <i>Caleidoscopio</i><br>Estilo: <i>6 partes</i><br>Colores: <i>Vivo</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-4.webp" width="100%" alt="CRT antiguo"><br><b>CRT antiguo</b><br><sub>Efecto 1: <i>Glitch</i>, Intensidad 3<br>Efecto 2: <i>Tele CRT</i></sub></td></tr></table>
+
+**Llega el tren** ([vídeo](https://berwiin.github.io/M-powerplay-FX/video/train.mp4))
+
+<table><tr><td width="25%" valign="top"><img src="img/tip-train-1.webp" width="100%" alt="8 mm, cálido"><br><b>8 mm, cálido</b><br><sub>Efecto 1: <i>Película</i><br>Estilo: <i>Cálido</i><br>Marco: <i>Cine 8 mm</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-2.webp" width="100%" alt="Tele en blanco y negro"><br><b>Tele en blanco y negro</b><br><sub>Marco: <i>Tele antigua</i><br>Zoom del marco: <i>4</i><br>Pantalla: <i>Tele B/N</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-3.webp" width="100%" alt="Cine mudo"><br><b>Cine mudo</b><br><sub>Efecto 1: <i>Cine antiguo</i><br>Estilo: <i>Cine mudo</i><br>Marco: <i>Cine años 50</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-4.webp" width="100%" alt="Película que arde, espera un momento"><br><b>Película que arde, espera un momento</b><br><sub>Marco: <i>Cine ardiendo</i></sub></td></tr></table>
+
+Las tres escenas están modeladas y renderizadas para este proyecto ([fuentes](https://github.com/Berwiin/M-powerplay-FX/blob/main/assets/demo)) y han pasado por el mismo motor que funciona en el aparato.
+
+## 30 efectos, hasta tres a la vez
+
+![30 efectos, hasta tres a la vez](img/es/effects.webp)
+
+Elige *Efecto 1*, *Efecto 2* y *Efecto 3* y se ponen uno encima de otro. Cada efecto tiene sus estilos y su propia intensidad en un deslizador del 1 al 10, y puede cambiar solo (*Efectos auto*) tras unos segundos o con cada clip.
+
+<table><tr><td width="50%">
+
+**Mosaico, 12 formas**
+
+![Mosaico, 12 formas](img/es/mosaic.webp)
+
+</td><td>
+
+**Caleidoscopio, 12 espejos**
+
+![Caleidoscopio, 12 espejos](img/es/kaleido.webp)
+
+</td></tr></table>
+
+**Infrarrojo, películas y tramado**
+
+![Infrarrojo, películas y tramado](img/es/looks.webp)
+
+## Televisor antiguo
+
+![Televisor antiguo](img/es/crt.webp)
+
+Cristal curvo, líneas del haz, franjas de fósforo y una barra lenta. Úsalo como efecto o como *Pantalla* sobre todo lo demás.
+
+## Marcos
+
+![Marcos](img/es/frames.webp)
+
+La película va a 16 o 24 imágenes por segundo, con grano, polvo, arañazos, una lámpara que parpadea y una ventanilla que nunca está del todo recta. Las cámaras y la tele son imágenes hechas para este proyecto; la imagen en vivo va dentro de su pantalla y nunca se estira.
+
+**El teléfono entero, o solo su marco.** El deslizador *Zoom del marco* se acerca hasta que solo queda el borde de la pantalla.
+
+![Zoom del marco](img/es/zoom.webp)
+
+<p align="center"><img src="img/burning.webp" width="32%" alt="Cine ardiendo"> <img src="img/es/title.webp" width="32%" alt="Título"> <img src="img/glitch.webp" width="32%" alt="Glitch"></p>
+
+## Tus propios títulos
+
+![Tus propios títulos](img/es/titles.webp)
+
+Escribe 30 líneas en la guía web, en cualquier idioma y con la letra que quieras. En el menú eliges la línea, uno de los 12 estilos y el lugar.
+
+## Un menú hecho para la rueda
+
+<p align="center"><img src="img/es/walk.webp" width="480" alt="Un menú hecho para la rueda"></p>
+
+Siete pestañas en el orden en que las necesitas. El estilo y la intensidad están justo debajo de su efecto. Al moverte la imagen cambia al momento, y atrás la devuelve. El menú se abre donde lo dejaste.
+
+**Deslizadores** para intensidad, brillo, contraste, saturación, viñeta, zoom, micrófono y bitrate. Solo una franja abajo, así ves lo que haces.
+
+**Iconos con números.** La esquina de la pantalla muestra lo que está activo, y el número 1, 2 o 3 del icono es el número del efecto en el menú. Ponlos en cualquier esquina o apágalos. Nunca se graban.
+
+![Un menú hecho para la rueda](img/es/menu.webp)
+
+English, Čeština, Español, Deutsch, Français, Polski, 中文. Siete idiomas, 18 colores para el menú y para la fila elegida.
+
+## Y las cosas útiles
+
+| | |
+|---|---|
+| **Bitrate** | 4, 8, 16, 24, 30 Mbps u original |
+| **Fotogramas/s** | 60P / 50P o 30P / 25P |
+| **Micrófono** | de +18 a −18 dB, silencio, automático |
+| **Imagen** | 12 estilos de color, brillo, contraste, saturación, viñeta, zoom hasta 4×, histograma |
+| **En imagen** | REC, hora, PLAY, rebobinado, visor, barras de cine, tercios |
+| **Pitido inicio** | dos cortos = graba, uno largo = fin. O elige el tuyo |
+| **Rueda** | en la imagen en vivo: girar = efecto, mantener = intensidad |
+| **Quitar todo** | todo fuera de una vez |
+
+**Lo que recuerda.** Idioma, colores, iconos, pitidos, bitrate, micrófono y los demás ajustes se quedan siempre. Para efectos, marcos y títulos decides tú: *General* → *Recordar efectos*. Por defecto está apagado y cada arranque es limpio. Si un efecto recordado da problemas, mantén la rueda justo después de encender y arranca sin él.
+
+## Cómo conseguirlo
+
+1. Abre la **[guía](https://berwiin.github.io/M-powerplay-FX/?lang=es)** y ve paso a paso: copia de seguridad, comprobación, tus títulos, firmware, instalación.
+2. ¿Sin internet en el taller? Descarga [`M-powerplay-FX-patcher.html`](https://github.com/Berwiin/M-powerplay-FX/blob/main/M-powerplay-FX-patcher.html) y ábrelo con doble clic. La misma guía, sin conexión, en Windows y macOS.
+
+Necesitas el `powerplay.bin` original **2.0032.01** de la [página del fabricante](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). No forma parte de este proyecto. La guía añade los efectos a tu copia dentro del navegador, no se sube nada.
+
+| Modelo | |
+|---|---|
+| ImmersionRC PowerPlay blanco, firmware 2.0032.01 | compatible |
+| PowerPlay SE negro, Gen2 HDMI (`SigmastarUpgradeSD.bin`) | **no**, otro chip |
+
+**Vuelta atrás:** instala de la misma forma el `powerplay.bin` original o el archivo que la guía crea con tu copia de seguridad.
+
+## ¿Un problema o un deseo?
+
+¿Algo no funciona, o echas de menos un efecto, un marco o un idioma? No dudes en escribirme aquí en GitHub. Haz clic, escribe unas palabras y envíalo. En inglés o en tu idioma, las dos cosas valen.
+
+<h3 align="center"><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Informar de un problema</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Pedir un efecto</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Contar cómo ha ido</a></h3>
+
+[Para desarrolladores (en inglés)](../README.md)
+
+## Gracias y licencia
+
+Scripts, motor y gráficos: MIT, ver [LICENSE](https://github.com/Berwiin/M-powerplay-FX/blob/main/LICENSE). Letras: Saira y Noto Sans SC, ambas SIL Open Font License. La idea de la rueda y la intensidad viene de firmwares de estilo videocámara como INVIZ REPLAY; todo el código y las imágenes de aquí son propios. El firmware del PowerPlay pertenece a sus dueños y no forma parte de este repositorio.
+
+## Apoya el proyecto
+
+<p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/es/kofi.svg" width="760" alt="Este proyecto funciona con café ko-fi.com/martinfilip"></a></p>
+
+<p align="center">Haz clic en la imagen o apunta con el teléfono al código. El mismo código está en el aparato: <i>General</i> → <i>Apóyame</i>.</p>
+
+<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/es/star.svg" width="760" alt="Una estrella en GitHub también ayuda."></a></p>

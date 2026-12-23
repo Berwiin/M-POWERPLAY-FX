@@ -1,96 +1,99 @@
 # M-powerplay-FX: step by step manual
 
+<b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
+
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-powerplay-FX/)** takes you through all steps. This page has the details.
->
-> **Version 0.6 runs on a real white PowerPlay** (effects, frames, titles and recording). Version 0.8 has a new menu with sliders, icons with numbers, beeps, and it finally remembers language and colours (0.6 and 0.7 lose them when switched off). It passed all tests in the emulator, nobody has confirmed it on a device yet.
+> The **[web guide](https://berwiin.github.io/M-powerplay-FX/?lang=en)** takes you through all steps. This page has the details. **Version 0.6 runs on a real white PowerPlay.** Version 0.8 passed all tests in the emulator, nobody has confirmed it on a device yet.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
 > **Whatever you do, do not skip step 2 (backup).**
 
-Česká verze: [NAVOD.md](NAVOD.md)
+---
+
+1. [What you need](#s1)
+2. [Back up your PowerPlay (the most important step)](#s2)
+3. [Check that it fits your PowerPlay](#s3)
+4. [Make the modified firmware](#s4)
+5. [Install and use it](#s5)
+6. [Go back to the original state](#s6)
+7. [Troubleshooting](#s7)
+8. [Appendix: formatting the card as FAT32](#s8)
 
 ---
 
-## Contents
-
-1. [What you need](#1-what-you-need)
-2. [Back up your PowerPlay](#2-back-up-your-powerplay-the-most-important-step)
-3. [Check that it fits your PowerPlay](#3-check-that-it-fits-your-powerplay)
-4. [Make the modified firmware](#4-make-the-modified-firmware)
-5. [Install](#5-install)
-6. [Go back to the original state](#6-go-back-to-the-original-state)
-7. [Troubleshooting](#7-troubleshooting)
-8. [Appendix: formatting the card as FAT32](#8-appendix-formatting-the-card-as-fat32)
-
----
+<a id="s1"></a>
 
 ## 1. What you need
 
 | What | Why |
 |---|---|
 | **White ImmersionRC PowerPlay** | Only this model. Black PowerPlay SE and Gen2 HDMI are **not supported**, they use a different chip. |
-| **Firmware v2.0032.01** on the PowerPlay | Check it in **General → Firmware Version**. |
-| **Stock `powerplay.bin` v2.0032.01** | The modified firmware is made from it. Download it here: https://orqafpv.freshdesk.com/support/solutions (section *Software & Firmware*, [PowerPlay](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)), or use the copy you already have. |
-| **microSD card**, ideally 32 GB or smaller | Must be **FAT32**. Formatting erases it, so nothing important on it. |
+| **Firmware v2.0032.01 on the PowerPlay** | Check it in the original menu: **General → Firmware Version**. |
+| **The original `powerplay.bin` v2.0032.01** | The modified firmware is made from it. [Download it from the maker](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) or use the copy you already have. |
+| **microSD card, 32 GB or smaller** | Must be **FAT32**. Formatting erases it, so nothing important on it. |
 | **SD card reader** | To copy files. |
 | **Charger or a charged battery** | Power must not drop during an update. |
-| **The patcher** | [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) (Windows, macOS) or https://berwiin.github.io/M-powerplay-FX/ (any system, phones too). |
+| **The guide** | On the [web](https://berwiin.github.io/M-powerplay-FX/?lang=en) (any system, phones too), or as the file [`M-powerplay-FX-patcher.html`](../M-powerplay-FX-patcher.html) for work without internet (Windows, macOS). |
 
 > [!TIP]
-> On Windows turn on file name extensions: File Explorer **View → Show → File name extensions**.
-> Otherwise a file can end up as `DumpNor2SD.bin.txt` without you noticing.
+> On Windows turn on file name extensions: File Explorer, **View → Show → File name extensions**. Otherwise a file can end up as `DumpNor2SD.bin.txt` without you noticing.
 
 ---
 
+<a id="s2"></a>
+
 ## 2. Back up your PowerPlay (the most important step)
 
-The PowerPlay has a hidden function that copies its **whole memory** to the SD card.
-Nothing is written to the device, it is only read. This backup is your safety net.
+The PowerPlay has a hidden function that copies its **whole memory** to the SD card. Nothing is written to the device, it is only read. This backup is your safety net.
 
 ### 2.1 Prepare the card
-1. Format the card as FAT32 ([appendix](#8-appendix-formatting-the-card-as-fat32)).
+
+1. Format the card as FAT32 ([appendix](#s8)).
 2. There must be **no** `powerplay.bin` on the card, otherwise the PowerPlay starts an update instead.
 
 ### 2.2 Create an empty file `DumpNor2SD.bin`
 
-It must be in the root of the card (not in a folder) and named **exactly** `DumpNor2SD.bin`.
+The web guide can save this file for you. By hand: it must be directly on the card, not in a folder, and named **exactly** `DumpNor2SD.bin`.
 
 **Windows**
 1. Open the card in File Explorer.
-2. Right click an empty spot → **New → Text Document**.
-3. Rename it to `DumpNor2SD.bin` and confirm the extension change with **Yes**.
+2. Right click an empty spot, **New → Text Document**.
+3. Rename it to `DumpNor2SD.bin` and confirm the change of the extension with **Yes**.
 4. Make sure it is **not** called `DumpNor2SD.bin.txt`.
 
 **macOS**
 1. Open **Terminal** (Cmd + Space, type Terminal).
-2. Type `touch ` (with a space), drag the card icon into the window, add `/DumpNor2SD.bin`, press Enter. For example:
+2. Type `touch ` with a space, drag the icon of the card into the window, add `/DumpNor2SD.bin` and press Enter. It looks like this:
    ```
    touch /Volumes/NO\ NAME/DumpNor2SD.bin
    ```
 3. In Finder check that the card now has `DumpNor2SD.bin` with 0 bytes.
 
 ### 2.3 Make the backup
+
 1. Eject the card safely.
 2. With the PowerPlay **switched off**, insert the card.
 3. Connect the charger or a charged battery.
 4. **Switch the PowerPlay on.** It starts copying its memory to the card.
-5. **Wait at least 2 minutes** and do not touch anything. After a while the screen says the dump is OK.
+5. **Wait at least 2 minutes** and do not touch anything. After a while the screen says that the dump is OK.
 6. The screen then **stays like that** (a green letter D) and the PowerPlay **cannot be switched off with the button**. That is normal.
 7. To switch it off, **unplug the charger and pull the battery**. Then take the card out.
 
 ### 2.4 Keep the backup safe
+
 1. Put the card in your computer.
-2. `DumpNor2SD.bin` must now have exactly **8,388,608 bytes** (8 MB). If it has 0 bytes the backup did not run (see [chapter 7](#7-troubleshooting)).
-3. **Copy it to two different places** (computer and cloud or a USB stick). Rename the copies, for example `my-powerplay-backup.bin`.
+2. `DumpNor2SD.bin` must now have exactly **8,388,608 bytes** (8 MB). If it has 0 bytes the backup did not run ([chapter 7](#s7)).
+3. **Copy it to two different places**, for example the computer and a cloud or a USB stick.
 4. **Delete `DumpNor2SD.bin` from the card.** Otherwise the PowerPlay backs up and stops on every start.
 
 ---
 
+<a id="s3"></a>
+
 ## 3. Check that it fits your PowerPlay
 
-1. Open the guide (web page, or double click `M-powerplay-FX-patcher.html`) and go to **Check the backup**.
+1. Open the guide and go to the step **Check the backup**.
 2. Drop your backup into the box.
 
 | Result | What to do |
@@ -102,43 +105,49 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 
 ---
 
+<a id="s4"></a>
+
 ## 4. Make the modified firmware
 
-1. Step **Original firmware**: drop the stock `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one.
+1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one.
 2. Step **Titles**: 30 lines you can put on the picture. Change them in any language, choose the lettering, or leave them.
 3. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
 
 > [!NOTE]
-> The guide runs only in your browser, nothing is uploaded. It works offline.
+> The guide runs only in your browser, nothing is uploaded.
 
 ---
 
-## 5. Install
+<a id="s5"></a>
+
+## 5. Install and use it
 
 ### 5.1 Preparation
-1. **Did you do steps 2 and 3?** Backup in two places and the check said it matches? If not, go back.
+
+1. **Did you do chapters 2 and 3?** Backup in two places and the check said it matches? If not, go back.
 2. **Fully charge** the PowerPlay and keep the charger connected.
 3. Format the card as FAT32.
 4. Copy **only** the modified `powerplay.bin` to the card:
-   * in the root, not in a folder,
+   * directly on the card, not in a folder,
    * named exactly `powerplay.bin`,
    * **no** `mcu.bin` and no `DumpNor2SD.bin` on the card.
 5. Eject the card safely.
 
 ### 5.2 Flashing
+
 1. PowerPlay switched off, insert the card.
-2. Switch it on. The update starts: the screen shows *Write ARM Firmware* and a progress bar.
+2. Switch it on. The screen shows *Write ARM Firmware* and a progress bar.
 3. **Do nothing during the update:** do not switch off, do not remove the card, do not unplug power. Wait until it starts or switches off by itself (allow 2 to 5 minutes).
 4. If it switches off after the update, switch it on again.
 5. Switch off, take the card out and **delete `powerplay.bin`** from it so the update does not run again.
 
 ### 5.3 Check after installing
-1. Does the PowerPlay start and show the live camera picture?
-2. Menu settings return to defaults after an update. Check **date, time and video quality**.
-3. The effects load about a second after the picture, and the new menu with them: seven icons on the left, rows beside them, the live picture on the right.
-   If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send us that text.
-4. Start with something light: **Effect 1 → B&W**. Record a short clip and play it back.
-5. Then try the other effects.
+
+1. Does the PowerPlay start and show the live picture?
+2. Settings return to defaults after an update. Check **date, time and video quality**.
+3. The effects load about a second after the picture, and the new menu with them: seven icons on the left, rows beside them. If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send me that text.
+4. **Set your language:** the last tab (the gear), first row **Language**. You can change it any time.
+5. Start with something light: *Effect 1* → *B&W*. Record a short clip and play it back. Then try the others.
 
 ### 5.4 Controls
 
@@ -151,56 +160,54 @@ It must be in the root of the card (not in a folder) and named **exactly** `Dump
 | Hold the wheel right after switching on | starts without the remembered effects |
 
 * The name of the effect shows on the screen for a moment, it is not recorded.
-* Effects, colours, frames, titles and texts are visible **on the screen and in the recording**. Histogram, icons and speed info are only on the screen.
-* To switch the wheel function off: **General → Wheel → Off**.
-* **The settings of the box always stay:** language, menu colours, icons, sounds, microphone, bitrate and so on.
-* **For the effects you decide:** *General → Remember Effects*.
+* Effects, colours, frames and titles are visible **on the screen and in the recording**. Histogram, icons and speed info only on the screen.
+* To switch the wheel function off: *General* → *Wheel*.
+* **The settings of the camera always stay:** language, colours, icons, sounds, microphone, bitrate and so on.
+* **For the effects you decide:** *General* → *Remember Effects*.
   * **Off** (default): every start begins with a clean picture.
-  * **On**: effects, picture colours, frame and title come back about three seconds after switching on, also what you changed with the wheel. Switch off with the button. If you pull the battery, only what you set in the menu is saved.
+  * **On**: effects, picture colours, frame and title come back about three seconds after switching on. Switch off with the button. If you pull the battery, only what you set in the menu is saved.
 * If a remembered effect misbehaves, **hold the wheel right after switching on** and it starts without it.
-
-If something does not work, go back to stock (chapter 6) and tell us in **GitHub Issues → Test report**.
 
 ### 5.5 The menu
 
-![Menu](img/menu.gif)
+<img src="img/en/walk.webp" width="480" alt="The menu">
 
 | Button | What it does |
 |---|---|
 | Wheel | next row. After the last row the next tab follows |
-| Wheel pressed | opens a list, confirms a choice |
+| Wheel pressed | opens a list or a slider, confirms a choice |
 | Menu (back) | out of a list without a change, from the rows to the icons, from the icons out |
 
-In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. Next time the menu opens where you left it. A dot at the icon of a tab means that something in it is on.
+In a list **you see the change in the picture at once**, before you confirm it. The dot marks what is set now. The menu opens where you left it. A dot at the icon of a tab means that something in it is on.
 
-**Sliders.** Strength, brightness, contrast, saturation, vignette, zoom, microphone and bitrate have a slider. It opens as a strip at the bottom, so you see the whole picture. Wheel up is more, down is less, press to confirm, back restores the old value.
+**Sliders** open as a strip at the bottom, so you see the whole picture. Wheel up is more, down is less, press to confirm, back restores the old value.
 
-**Icons on the picture.** The corner shows what is on. The number 1, 2 or 3 on an icon is the number of the effect in the menu, so you know where to go. Choose the corner or switch them off: *General → Icons*. They are never recorded.
+**Icons on the picture.** The corner shows what is on. The number 1, 2 or 3 on an icon is the number of the effect in the menu. Choose the corner or switch them off: *General* → *Icons*.
+
+**Frames of cameras, the phone and the TV** have *Frame Zoom*: from the whole device to only the frame around its screen.
 
 | Tab | What is in it |
 |---|---|
-| **Effects** | Effect 1, 2 and 3 on top of each other, with style and strength right below each. The next rows appear when they make sense. Auto FX, Turn All Off (Cancel / Confirm) |
+| **Effects** | three effects on top of each other, with style and strength right below each, automatic changes, everything off |
 | **Picture** | colours, brightness, contrast, saturation, vignette, zoom |
-| **Overlays** | Frame (films, old cameras, TV, toy cameras), Screen (a CRT over everything), On Picture (REC, time, viewfinder, bars), Title with its style and place |
+| **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture (REC, time, viewfinder, bars), title with its style and place |
 | **Recording** | mode, quality, bitrate, 60P/50P or 30P/25P, clip time, time lapse. Bitrate and frame rate count from the next recording |
 | **Sound** | sound recording, microphone in dB, beep at the start and at the end, reminder while recording, button beep |
 | **SD Card** | playback, format |
 | **General** | language, menu colours, icons, histogram, wheel, remember effects, clock, speed info, version, support me (QR code), reset |
 
-**Beeps.** Default: two short beeps for start, one long for stop. Pick another one in the Sound tab and you hear it at once. The beeper sits on a second chip that only knows "beep once", so the long one is made of several in a row.
+**Beeps.** Two short ones mean start, one long means stop. Pick another one in the tab *Sound* and you hear it at once.
 
 > [!TIP]
-> Three effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30P / 25P** gives it twice the time. **General → Speed Info** shows what it costs, please send us these numbers.
+> Three effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30P / 25P** gives it twice the time. *General* → *Speed Info* shows what it costs, please send me these numbers.
 
-Recipes with moving pictures are in the [README](../README.md#try-this).
+### 5.6 What to try
 
-Did it make you happy? The firmware is free, a coffee is welcome: **[ko-fi.com/martinfilip](https://ko-fi.com/martinfilip)**. The QR code is in the camera too: *General → Support Me*.
-
-<a href="https://ko-fi.com/martinfilip"><img src="web/kofi-qr.svg" width="150" alt="QR code for ko-fi.com/martinfilip"></a>
-
-★ [A star on GitHub](https://github.com/Berwiin/M-powerplay-FX) helps too.
+Twelve recipes with moving pictures are in the [README](../README.md).
 
 ---
+
+<a id="s6"></a>
 
 ## 6. Go back to the original state
 
@@ -208,71 +215,84 @@ Both options are flashed exactly like the install in chapter 5.
 
 | File | Result |
 |---|---|
-| **Stock `powerplay.bin` v2.0032.01** | Original firmware back, settings to defaults. |
-| **`powerplay-original.bin`** from step 3 | Exactly the state of the backup, settings included. **Rename it back to `powerplay.bin`** before copying. |
+| **Original `powerplay.bin` v2.0032.01** | Original firmware back, settings to defaults. |
+| **`powerplay-original.bin` from chapter 3** | Exactly the state of the backup, settings included. **Rename it back to `powerplay.bin`** before copying. |
 
-Steps:
 1. Format the card as FAT32.
 2. Copy one of the two files to it as `powerplay.bin`.
-3. Fully charged PowerPlay, switched off, insert card, switch on, wait until done.
+3. Fully charged PowerPlay, switched off, insert the card, switch on, wait until it is done.
 4. Delete `powerplay.bin` from the card.
 
 ---
 
+<a id="s7"></a>
+
 ## 7. Troubleshooting
 
 **`DumpNor2SD.bin` still has 0 bytes after the backup**
-* Wrong name (for example `DumpNor2SD.bin.txt`) or in a folder. Fix and retry.
-* Card not FAT32. Format it (appendix) and retry.
-* A `powerplay.bin` was also on the card. It wins; delete it.
+* Wrong name (for example `DumpNor2SD.bin.txt`) or in a folder. Fix it and try again.
+* The card is not FAT32. Format it ([appendix](#s8)) and try again.
+* There was also a `powerplay.bin` on the card. It wins, delete it.
 
 **After the backup the PowerPlay stopped and does not react**
-* Expected, it stops after the backup and the button does not work. Unplug the charger, pull the battery, take the card out and delete `DumpNor2SD.bin` from it.
+* That is right, the button does not work now. Unplug the charger, pull the battery, take the card out and delete `DumpNor2SD.bin` from it.
 
-**The patcher says it is not the stock firmware**
-* Different version than 2.0032.01, or an already modified file (for example INVIZ REPLAY). You need the exact stock v2.0032.01.
+**The guide says it is a different file**
+* Another version than 2.0032.01, or a file that somebody already modified (for example INVIZ REPLAY). You need exactly the original v2.0032.01.
 
 **The update does not start**
-* The file must be named exactly `powerplay.bin` and be in the root of the card.
+* The file must be named exactly `powerplay.bin` and be directly on the card.
 * The card must be FAT32. Try a card of 32 GB or less.
 
 **The PowerPlay does not accept `powerplay-original.bin`**
-* Use the stock `powerplay.bin` v2.0032.01 instead and set your settings by hand.
+* Use the original `powerplay.bin` v2.0032.01 instead and set your settings by hand.
 
 **The original menu opens after installing**
-* Is there a line **FX: ...** in it? Please send us its text.
+* Is there a line **FX: ...** in it? Please send me its text.
 * Check **General → Firmware Version** and repeat the install.
 
 **The picture stutters, freezes or an effect misbehaves**
-* Pull the battery and start again. With *Remember Effects* on, hold the wheel right after switching on and it starts without effects.
-* Tell us which effect it was and what **General → Speed Info** shows.
+* Pull the battery and start again. With *Remember Effects* on, hold the wheel right after switching on.
+* Tell me which effect it was and what *General* → *Speed Info* shows.
 
 **The PowerPlay does not start after installing (black screen)**
 1. **Do not panic and do not open it yet.**
-2. Flash the stock `powerplay.bin` (chapter 6). The SD update is started by the SD card handling, not by the menus, so it can still work even if the rest does not.
-3. If that does not help either, the last option is writing the backup straight into the memory chip with a programmer (for example **CH341A** with a **SOIC8** clip). Write the **`DumpNor2SD.bin` file itself**, not `powerplay.bin`. This needs opening the PowerPlay and some electronics experience. Ask in GitHub Issues if unsure.
+2. Flash the original `powerplay.bin` (chapter 6). The update from the card is started by the card handling, not by the menus, so it can work even if the rest does not.
+3. If that does not help either, the last option is writing the backup straight into the memory chip with a programmer (for example **CH341A** with a **SOIC8** clip). Write the file **`DumpNor2SD.bin`** itself, not `powerplay.bin`. This needs opening the PowerPlay and some experience with electronics. If unsure, write to me on GitHub.
 
 **Never**
-* Switch off or remove the card during an update.
-* Put a file named `mcu.bin` on the card.
-* Flash this to a black PowerPlay SE or Gen2 HDMI.
+* switch off or remove the card during an update,
+* put a file named `mcu.bin` on the card,
+* flash this to a black PowerPlay SE or Gen2 HDMI.
+
+**Something else, or a wish? Write to me on GitHub, a few words are enough:**
+
+<b><a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=problem.md">Report a problem</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=effect_request.md">Ask for an effect</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-powerplay-FX/issues/new?template=test_report.md">Tell me how it went</a></b>
 
 ---
+
+<a id="s8"></a>
 
 ## 8. Appendix: formatting the card as FAT32
 
 > [!CAUTION]
 > Formatting erases everything on the card. Copy your recordings off first.
 
-**macOS** (any card size)
+**macOS**
 1. Open **Disk Utility**.
 2. **View → Show All Devices**.
 3. Select the **whole card** on the left (the top entry, not the volume under it).
 4. **Erase**: Format **MS-DOS (FAT)**, Scheme **Master Boot Record**, confirm **Erase**.
 
-**Windows, card 32 GB or smaller**
-1. Right click the card in File Explorer → **Format**.
+**Windows, card of 32 GB or less**
+1. Right click the card in File Explorer, **Format**.
 2. File system **FAT32**, tick **Quick Format**, **Start**.
 
-**Windows, card larger than 32 GB**
-* Windows does not offer FAT32 for these cards (only exFAT). Easiest is a card of 32 GB or less, formatting it on a Mac, or a third party FAT32 formatting tool.
+**Windows, larger card**
+* Windows offers only exFAT for these cards. The easiest way is a card of 32 GB or less, formatting it on a Mac, or a FAT32 formatting tool from somebody else.
+
+---
+
+<p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/en/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
+
+<p align="center"><a href="https://github.com/Berwiin/M-powerplay-FX"><img src="img/en/star.svg" width="760" alt="A star on GitHub helps too."></a></p>

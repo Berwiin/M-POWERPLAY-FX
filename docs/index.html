@@ -19,6 +19,7 @@ a { color: #1d4fb4; }
 header { display: flex; gap: 24px; align-items: flex-start; justify-content: space-between; margin-bottom: 34px; }
 h1 { font-size: 40px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; margin: 0 0 8px; max-width: 18ch; text-wrap: balance; }
 header p { margin: 0; color: var(--soft); max-width: 56ch; }
+#lang { display: grid; grid-template-columns: repeat(4, auto); gap: 6px; flex: none; } #lang button { border: 1px solid var(--line); background: var(--shell2); border-radius: 4px; padding: 6px 12px; font-size: 16px; font-weight: 600; cursor: pointer; } #lang button:hover { border-color: var(--blue1); } #lang button[aria-pressed=true] { background: var(--blue1); border-color: var(--blue1); color: #fff; } #lang button.yours { box-shadow: 0 0 0 2px var(--yel); }
 select { background: var(--shell2); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; }
 .grid { display: grid; grid-template-columns: 236px minmax(0, 1fr) 372px; gap: 40px; align-items: start; }
 /* steps look like the menu of the camera */
@@ -73,7 +74,7 @@ aside { position: sticky; top: 24px; }
 footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; display: grid; gap: 6px; } footer p { margin: 0; max-width: 90ch; }
 @media (max-width: 1080px) { .grid { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; } aside { grid-column: 2; grid-row: 1; position: static; max-width: 340px; } nav { grid-row: 1 / span 2; } }
 @media (max-width: 720px) {
-  .page { padding: 18px 16px 48px; } header { flex-direction: column-reverse; gap: 14px; margin-bottom: 22px; } h1 { font-size: 31px; } h2 { font-size: 26px; }
+  .page { padding: 18px 16px 48px; } #lang button { padding: 6px 8px; font-size: 15px; } header { flex-direction: column-reverse; gap: 14px; margin-bottom: 22px; } h1 { font-size: 31px; } h2 { font-size: 26px; }
   .grid { display: flex; flex-direction: column; align-items: stretch; gap: 22px; } nav { order: 1; } aside { order: 2; width: 270px; max-width: 100%; margin: 0 auto; } main { order: 3; }
   nav ol { display: grid; grid-template-columns: repeat(8, 1fr); } nav button { min-height: 40px; padding: 4px; justify-content: center; border-right: 1px solid #0b1d47; border-bottom: 0; } nav button span, nav small { display: none; } nav button::before { content: attr(data-n); } nav button svg { display: none; }
   .cam { padding: 14px 14px 16px; border-radius: 18px; } .lines { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; }
@@ -83,7 +84,7 @@ footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line);
 </head>
 <body>
 <div class="page">
-  <header><div><h1 id="head"></h1><p id="lead"></p></div><select id="lang" aria-label="Language"></select></header>
+  <header><div><h1 id="head"></h1><p id="lead"></p></div><div id="lang" role="group" aria-label="Language"></div></header>
   <div class="grid">
     <nav><ol id="steps"></ol></nav>
     <main id="main" tabindex="-1"></main>
@@ -100,8 +101,9 @@ const el = (t, a = {}, ...c) => { const e = document.createElement(t); for (cons
 const FX = [['CRT TV', 'web/crt.jpg'], ['1950s Film', 'web/film50.jpg'], ['Thermal', 'web/thermal.jpg'], ['Mosaic', 'web/mosaic.jpg'], ['Kaleido', 'web/kaleido.jpg'], ['Old TV', 'web/tv.jpg'], ['8 mm Film', 'web/8mm.jpg'], ['Infrared', 'web/infrared.jpg'], ['Dither', 'web/dither.jpg'], ['Toy Phone', 'web/toyphone.jpg'], ['Comic', 'web/comic.jpg'], ['Fisheye', 'web/fisheye.jpg']];
 const FONTS = ['800 %px "Arial Black", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '600 %px Verdana, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '700 %px Georgia, "Times New Roman", "Songti SC", SimSun, serif', '700 %px "Courier New", Courier, "PingFang SC", "Microsoft YaHei", monospace', '700 %px "Bradley Hand", "Segoe Print", "Ink Free", "Comic Sans MS", "Kaiti SC", KaiTi, cursive', '700 %px Impact, "Haettenschweiler", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif'];
 let mem = {}; try { mem = JSON.parse(localStorage.getItem('mpfx') || '{}'); } catch (e) { }
-const S = { lang: mem.lang, step: 0, done: Array(8).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, stop: false, font: mem.font || 0, phr: mem.phr || null, own: !!mem.phr, line: 0, fx: 0 };
-if (!TX[S.lang]) { const n = (navigator.language || 'en').slice(0, 2); S.lang = TX[n] ? n : n === 'sk' ? 'cs' : 'en'; }
+const LINK = (location.search.match(/[?&]lang=(\w\w)/) || [])[1], YOURS = { sk: 'cs' }[(navigator.language || '').slice(0, 2)] || (navigator.language || '').slice(0, 2);        /* English first, a link or an earlier choice decides, the language of the browser is only marked */
+const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(8).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, stop: false, font: mem.font || 0, phr: mem.phr || null, own: !!mem.phr, line: 0, fx: 0 };
+if (!TX[S.lang]) S.lang = 'en';
 const t = () => TX[S.lang], keep = () => { try { localStorage.setItem('mpfx', JSON.stringify({ lang: S.lang, font: S.font, phr: S.own ? S.phr : null })); } catch (e) { } };
 if (!S.phr) S.phr = PHR[S.lang].split('|');
 
@@ -147,7 +149,7 @@ const V = [
   () => [S.stockOk !== true ? msg('bad', t().need6) : null, S.err ? msg('bad', t().err6) : S.made ? msg('ok', t().done6) : null,
     actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
   () => [ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
-  () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + (S.lang === 'cs' ? 'NAVOD.md' : 'MANUAL.md') }, t().manual), backBtn()),
+  () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + ({ en: 'MANUAL.md', cs: 'NAVOD.md' }[S.lang] || 'MANUAL.' + S.lang + '.md') }, t().manual), backBtn()),
     el('div', { class: 'coffee' }, el('a', { class: 'qr', href: KOFI, target: '_blank', rel: 'noopener' }, el('img', { src: 'web/kofi-qr.svg', alt: 'QR ko-fi.com/martinfilip', width: 112, height: 112 })), el('p', {}, cup(), t().kofip), el('a', { class: 'go', href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi), el('a', { class: 'star', href: REPO, target: '_blank', rel: 'noopener' }, '★ ', t().star))]
 ];
 async function make() {
@@ -171,23 +173,23 @@ function screen() {
   else if (s === 4) { const x = el('div', { class: 'ttl' }, S.phr[S.line] || ''); x.style.font = FONTS[S.font].replace('%', 27); c = [live(), x]; }
   else if (s === 5) c = [live(), centre(S.busy ? bar(70) : S.made ? el('i', {}, 'OK') : '')];
   else if (s === 6) c = [n('f') >= 3 ? el('img', { src: FX[0][1], alt: '' }) : centre('Write ARM Firmware', bar([4, 12, 35][n('f')]))];
-  else c = [el('img', { src: FX[S.fx][1], alt: FX[S.fx][0] }), el('div', { class: 'name' }, FX[S.fx][0])];
+  else c = [el('img', { src: FX[S.fx][1], alt: fxn() }), el('div', { class: 'name' }, fxn())];
   $('screen').replaceChildren(...c); $('led').className = 'led' + (s === 6 || s === 1 ? ' on' : '');
 }
-function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.setProperty('--r', (parseInt($('wheel').style.getPropertyValue('--r') || 0) + 14 * d) + 'px'); if (S.step < 7) { $('screen').replaceChildren(el('img', { src: FX[S.fx][1], alt: '' }), el('div', { class: 'name' }, FX[S.fx][0])); } else screen(); }
+const fxn = () => t().fxn.split('|')[S.fx];
+function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.setProperty('--r', (parseInt($('wheel').style.getPropertyValue('--r') || 0) + 14 * d) + 'px'); if (S.step < 7) { $('screen').replaceChildren(el('img', { src: FX[S.fx][1], alt: '' }), el('div', { class: 'name' }, fxn())); } else screen(); }
 $('wheel').onclick = () => turn(1);
 let wt = 0; $('wheel').parentNode.parentNode.addEventListener('wheel', e => { e.preventDefault(); if (Date.now() - wt > 160 && Math.abs(e.deltaY) > 2) { wt = Date.now(); turn(e.deltaY > 0 ? 1 : -1); } }, { passive: false });
 
 const CHECK = '<svg viewBox="0 0 16 16"><path d="M2 8.500l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.600"/></svg>';
 function draw(light) {
-  const T = t(); document.documentElement.lang = S.lang; $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('state').textContent = T.state; $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi;
+  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('state').textContent = T.state; $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi;
   $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
   const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
   $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();
   screen();
 }
-for (const l in TX) $('lang').append(el('option', { value: l }, TX[l].name)); $('lang').value = S.lang;
-$('lang').onchange = () => { S.lang = $('lang').value; if (!S.own) { S.phr = PHR[S.lang].split('|'); S.made = null; } keep(); draw(); };
+for (const l in TX) $('lang').append(el('button', { lang: l, class: l === YOURS ? 'yours' : null, onclick: () => { S.lang = l; if (!S.own) { S.phr = PHR[l].split('|'); S.made = null; } keep(); draw(); } }, TX[l].name));
 draw();
 </script>
 </body>
