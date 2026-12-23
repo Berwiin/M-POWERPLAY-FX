@@ -7,9 +7,11 @@ On the screen and in the recording, switched with the wheel.
 
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="docs/README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="docs/README.es.md">Español</a> &nbsp;|&nbsp; <a href="docs/README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="docs/README.fr.md">Français</a> &nbsp;|&nbsp; <a href="docs/README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="docs/README.zh.md">中文</a>
 
-<img src="docs/img/en/demo.webp" width="480" alt="Effects changing one after another">
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=en"><img src="docs/img/en/install.svg" width="760" alt="Install M-POWERPLAY-FX. Opens the step by step guide in your browser"></a>
 
-### [Open the step by step guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)
+<img src="docs/img/en/device.webp" width="640" alt="ImmersionRC PowerPlay: Effects changing one after another">
+
+This is the device: the white **ImmersionRC PowerPlay**.
 
 [Manual](docs/MANUAL.md) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Support](https://ko-fi.com/martinfilip)
 
@@ -144,10 +146,12 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Seven language
 
 ## How to get it
 
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=en"><img src="docs/img/en/install.svg" width="760" alt="Install M-POWERPLAY-FX. Opens the step by step guide in your browser"></a></p>
+
 1. Open the **[guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** and go step by step: backup, check, your titles, start picture, firmware, flashing.
 2. No internet at the workbench? Download [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) and open it with a double click. Same guide, works offline on Windows and macOS.
 
-You need the original `powerplay.bin` **2.0032.01** from the [maker’s download page](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). It is not part of this project. The guide adds the effects to your copy inside the browser, nothing is uploaded.
+You need the original `powerplay.bin` **2.0032.01** from the [maker’s download page](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). It is not part of this project. The guide adds the effects to your copy inside the browser, nothing is uploaded. Download not working? The guide can also take it from the backup you make in step 2.
 
 | Model | |
 |---|---|

@@ -78,7 +78,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 4. **Allume le PowerPlay.** Il copie sa mémoire sur la carte.
 5. **Attends au moins 2 minutes** sans rien toucher. Au bout d’un moment, l’écran indique que la copie (dump) est bonne.
 6. L’écran **reste ensuite figé** (un D vert) et le PowerPlay **ne s’éteint pas avec le bouton**. C’est normal.
-7. Pour l’éteindre, **débranche le chargeur et retire la batterie**. Retire ensuite la carte.
+7. **Attention : retire la batterie seulement quand la sauvegarde est finie**, c’est-à-dire quand l’écran affiche Dump NOR to SD OK. Avant cela, ne touche à rien. Ensuite **débranche le chargeur, retire la batterie** et sors la carte.
 
 ### 2.4 Garde bien la sauvegarde
 
@@ -109,7 +109,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 ## 4. Crée le firmware modifié
 
-1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié.
+1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié. Si le téléchargement ne marche pas, clique sur **Utiliser ma sauvegarde** : ta sauvegarde du chapitre 2 contient le même firmware et le guide le prend là.
 2. Étape des titres : 30 lignes à mettre dans l’image. Change les dans n’importe quelle langue, choisis la police ou laisse les.
 3. Étape **Image de départ** : ce que tu vois à l’allumage. Garde la nôtre ou dépose ta propre image.
 4. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
@@ -139,8 +139,8 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 1. PowerPlay éteint, insère la carte.
 2. Allume le. L’écran affiche *Write ARM Firmware* et une barre de progression.
 3. **Ne fais rien pendant la mise à jour :** ne l’éteins pas, ne retire pas la carte, ne coupe pas le courant. Attends qu’il démarre ou s’éteigne tout seul (2 à 5 minutes).
-4. S’il s’éteint après la mise à jour, rallume le.
-5. Éteins le, retire la carte et **supprime `powerplay.bin`** pour que la mise à jour ne recommence pas.
+4. Ensuite il s’éteint tout seul. C’est normal, rallume le.
+5. Le PowerPlay efface lui-même `powerplay.bin` de la carte. S’il y est encore, supprime le pour que la mise à jour ne recommence pas.
 
 ### 5.3 À vérifier après
 
@@ -231,7 +231,7 @@ Les deux solutions s’installent exactement comme au chapitre 5.
 1. Formate la carte en FAT32.
 2. Copie dessus l’un des deux fichiers sous le nom `powerplay.bin`.
 3. PowerPlay bien chargé et éteint, insère la carte, allume, attends la fin.
-4. Supprime `powerplay.bin` de la carte.
+4. Le PowerPlay efface lui-même `powerplay.bin` de la carte. S’il y est encore, supprime le pour que la mise à jour ne recommence pas.
 
 ---
 

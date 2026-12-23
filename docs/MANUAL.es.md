@@ -78,7 +78,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 4. **Enciende el PowerPlay.** Empieza a copiar su memoria a la tarjeta.
 5. **Espera al menos 2 minutos** sin tocar nada. Al rato la pantalla dice que el volcado (dump) está bien.
 6. La pantalla **se queda así** (una D verde) y el PowerPlay **no se apaga con el botón**. Es normal.
-7. Para apagarlo, **desconecta el cargador y saca la batería**. Después saca la tarjeta.
+7. **Atención: saca la batería solo cuando la copia haya terminado**, es decir, cuando la pantalla diga Dump NOR to SD OK. Antes no toques nada. Después **desconecta el cargador, saca la batería** y retira la tarjeta.
 
 ### 2.4 Guarda bien la copia
 
@@ -109,7 +109,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 ## 4. Crea el firmware modificado
 
-1. Paso del firmware original: arrastra el `powerplay.bin` original v2.0032.01. Si la página dice que es otro archivo, tienes otra versión o uno modificado.
+1. Paso del firmware original: arrastra el `powerplay.bin` original v2.0032.01. Si la página dice que es otro archivo, tienes otra versión o uno modificado. Si la descarga no funciona, pulsa **Usar mi copia**: tu copia del capítulo 2 contiene el mismo firmware y la guía lo saca de ahí.
 2. Paso de los títulos: 30 líneas que puedes poner en la imagen. Cámbialas en cualquier idioma, elige la letra o déjalas.
 3. Paso **Imagen de inicio**: lo que ves al encender. Deja la nuestra o suelta ahí tu propia imagen.
 4. Último paso: un clic y se guarda el nuevo `powerplay.bin`.
@@ -139,8 +139,8 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 1. PowerPlay apagado, mete la tarjeta.
 2. Enciéndelo. La pantalla muestra *Write ARM Firmware* y una barra de progreso.
 3. **No hagas nada durante la actualización:** no lo apagues, no saques la tarjeta, no quites la corriente. Espera a que arranque o se apague solo (de 2 a 5 minutos).
-4. Si se apaga después de actualizar, vuelve a encenderlo.
-5. Apágalo, saca la tarjeta y **borra `powerplay.bin`** de ella para que la actualización no se repita.
+4. Después se apaga solo. Es normal, vuelve a encenderlo.
+5. El PowerPlay borra él mismo `powerplay.bin` de la tarjeta. Si sigue ahí, bórralo para que la actualización no se repita.
 
 ### 5.3 Qué comprobar después
 
@@ -231,7 +231,7 @@ Las dos opciones se instalan igual que en el capítulo 5.
 1. Formatea la tarjeta en FAT32.
 2. Copia en ella uno de los dos archivos como `powerplay.bin`.
 3. PowerPlay bien cargado y apagado, mete la tarjeta, enciende y espera a que termine.
-4. Borra `powerplay.bin` de la tarjeta.
+4. El PowerPlay borra él mismo `powerplay.bin` de la tarjeta. Si sigue ahí, bórralo para que la actualización no se repita.
 
 ---
 

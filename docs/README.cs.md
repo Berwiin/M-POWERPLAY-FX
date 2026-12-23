@@ -7,16 +7,18 @@ Na displeji i v nahrávce, přepínají se kolečkem.
 
 <b>Vyber si jazyk:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
 
-<img src="img/cs/demo.webp" width="480" alt="Efekty se střídají jeden za druhým">
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Otevře průvodce krok za krokem v prohlížeči"></a>
 
-### [Otevřít průvodce krok za krokem](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)
+<img src="img/cs/device.webp" width="640" alt="ImmersionRC PowerPlay: Efekty se střídají jeden za druhým">
+
+Pro tohle zařízení to je: bílý **ImmersionRC PowerPlay**.
 
 [Návod](NAVOD.md) &nbsp;|&nbsp; [Stáhnout](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Podpořit](https://ko-fi.com/martinfilip)
 
 </div>
 
 > [!TIP]
-> **Jazyk si můžeš změnit všude.** Tahle stránka: odkazy nahoře. Webový průvodce: tlačítka nahoře. Menu v krabičce: *Obecné* → *Jazyk*.
+> **Jazyk si můžeš změnit všude.** Tahle stránka: odkazy nahoře. Webový průvodce: tlačítka nahoře. Menu v PowerPlayi: *Obecné* → *Jazyk*.
 
 > [!NOTE]
 > **Funguje to.** Verze 0.8 běží na skutečném bílém PowerPlayi.
@@ -41,7 +43,7 @@ Tři klipy, dvanáct receptů. Každý je otázka pár otočení kolečkem.
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-train-1.webp" width="100%" alt="8 mm, teplé barvy"><br><b>8 mm, teplé barvy</b><br><sub>Efekt 1: <i>Film</i><br>Styl: <i>Teplé</i><br>Rámeček: <i>8 mm film</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-2.webp" width="100%" alt="Černobílá televize"><br><b>Černobílá televize</b><br><sub>Rámeček: <i>Stará televize</i><br>Přiblížení: <i>4</i><br>Obrazovka: <i>Černobílá TV</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-3.webp" width="100%" alt="Němý film"><br><b>Němý film</b><br><sub>Efekt 1: <i>Starý film</i><br>Styl: <i>Němý film</i><br>Rámeček: <i>Film z 50. let</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-4.webp" width="100%" alt="Hořící film, chvilku počkej"><br><b>Hořící film, chvilku počkej</b><br><sub>Rámeček: <i>Hořící film</i></sub></td></tr></table>
 
-Všechny tři scény jsou vymodelované a vykreslené pro tenhle projekt a prošly stejným enginem, který běží v krabičce.
+Všechny tři scény jsou vymodelované a vykreslené pro tenhle projekt a prošly stejným enginem, který běží v zařízení.
 
 ## 37 efektů, až pět najednou
 
@@ -144,10 +146,12 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sedm jazyků, 
 
 ## Jak ho získat
 
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs"><img src="img/cs/install.svg" width="760" alt="Nainstalovat M-POWERPLAY-FX. Otevře průvodce krok za krokem v prohlížeči"></a></p>
+
 1. Otevři **[průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** a jdi krok za krokem: záloha, kontrola, titulky, úvodní obrázek, firmware, nahrání.
 2. Nemáš u stolu internet? Stáhni si [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) a otevři ho dvojklikem. Stejný průvodce, funguje bez připojení na Windows i macOS.
 
-Potřebuješ originální `powerplay.bin` **2.0032.01** ze [stránky výrobce](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Není součástí tohoto projektu. Průvodce přidá efekty do tvojí kopie přímo v prohlížeči, nic se nikam neposílá.
+Potřebuješ originální `powerplay.bin` **2.0032.01** ze [stránky výrobce](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Není součástí tohoto projektu. Průvodce přidá efekty do tvojí kopie přímo v prohlížeči, nic se nikam neposílá. Nejde stáhnout? Průvodce ho umí vzít i ze zálohy, kterou si uděláš v kroku 2.
 
 | Model | |
 |---|---|
@@ -166,12 +170,12 @@ Něco nefunguje, nebo ti chybí efekt, rámeček či jazyk? Neváhej mi napsat t
 
 ## Poděkování a licence
 
-**Stažení a používání je zadarmo, ale není to open source.** Můžeš si ho nahrát do svých krabiček a se svými videi dělat, co chceš. Nesmíš ho upravovat, prodávat ani znovu zveřejňovat. Chceš něco změnit, nebo to použít jinde? Napiš mi. Přesné znění je v [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Písma: Saira a Noto Sans SC, obě SIL Open Font License. Nápad s kolečkem a silou efektu pochází z firmwarů ve stylu videokamer, jako je INVIZ REPLAY, všechen kód a obrázky jsou tady vlastní. Firmware PowerPlaye patří jeho majitelům a není součástí tohoto repozitáře.
+**Stažení a používání je zadarmo, ale není to open source.** Můžeš si ho nahrát do svých zařízení a se svými videi dělat, co chceš. Nesmíš ho upravovat, prodávat ani znovu zveřejňovat. Chceš něco změnit, nebo to použít jinde? Napiš mi. Přesné znění je v [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Písma: Saira a Noto Sans SC, obě SIL Open Font License. Nápad s kolečkem a silou efektu pochází z firmwarů ve stylu videokamer, jako je INVIZ REPLAY, všechen kód a obrázky jsou tady vlastní. Firmware PowerPlaye patří jeho majitelům a není součástí tohoto repozitáře.
 
 ## Podpoř projekt
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/cs/kofi.svg" width="760" alt="Tenhle projekt jede na kafe ko-fi.com/martinfilip"></a></p>
 
-<p align="center">Klikni na obrázek, nebo namiř telefon na kód. Stejný kód je i v krabičce: <i>Obecné</i> → <i>Podpoř mě</i>.</p>
+<p align="center">Klikni na obrázek, nebo namiř telefon na kód. Stejný kód je i v PowerPlayi: <i>Obecné</i> → <i>Podpoř mě</i>.</p>
 
 <p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/cs/star.svg" width="760" alt="Hvězdička na GitHubu taky pomůže."></a></p>

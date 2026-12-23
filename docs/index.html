@@ -8,20 +8,22 @@
 <style>
 @font-face { font-family: Saira; src: url(web/saira.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: Saira; src: url(web/saira-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20C0, U+2C60-2C7F; }
-:root { --shell:#e6e9ee; --shell2:#f6f7f9; --ink:#131a33; --soft:#56607c; --line:#c3c9d6; --blue1:#12306f; --blue2:#3c6fd4; --yel:#eadb2c; --red:#cf1f2b; --ok:#176b38; --scr:#15171c; }
+:root { --shell:#e6e9ee; --shell2:#f6f7f9; --ink:#131a33; --soft:#56607c; --line:#c3c9d6; --blue1:#12306f; --blue2:#3c6fd4; --yel:#eadb2c; --red:#cf1f2b; --ok:#176b38; --scr:#15171c; --link:#1d4fb4; --btn:#131a33; --btnh:#24305c; --off:#a7aec0; --offt:#fff; --gooff:#dcdcb8; --gooft:#77775a; --dash:#8b95ae; --warn:#fff3cf; --shade:#1c274f66; color-scheme:light; }
+/* dark by itself, when the system is dark */
+@media (prefers-color-scheme: dark) { :root { --shell:#0d1016; --shell2:#171c26; --ink:#e9edf5; --soft:#9da8bd; --line:#2d3546; --blue1:#1d4596; --red:#ff5d63; --ok:#3ecb80; --link:#8fb6ff; --btn:#2c3649; --btnh:#3b4862; --off:#1f2632; --offt:#6d7890; --gooff:#35341f; --gooft:#8d8b66; --dash:#46516a; --warn:#33290c; --shade:#000c; color-scheme:dark; } }
 * { box-sizing: border-box; }
 html { background: var(--shell); }
 body { margin: 0; color: var(--ink); font: 400 18px/1.5 Saira, "Avenir Next", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
 button, input, select { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
-a { color: #1d4fb4; }
-.page { max-width: 1240px; margin: 0 auto; padding: 28px 28px 60px; }
+a { color: var(--link); }
+.page { max-width: 1360px; margin: 0 auto; padding: 28px 28px 60px; }
 header { display: flex; gap: 24px; align-items: flex-start; justify-content: space-between; margin-bottom: 34px; }
 h1 { font-size: 40px; line-height: 1.08; font-weight: 700; letter-spacing: -.01em; margin: 0 0 8px; max-width: 18ch; text-wrap: balance; }
 header p { margin: 0; color: var(--soft); max-width: 56ch; }
 #lang { display: grid; grid-template-columns: repeat(4, auto); gap: 6px; flex: none; } #lang button { border: 1px solid var(--line); background: var(--shell2); border-radius: 4px; padding: 6px 12px; font-size: 16px; font-weight: 600; cursor: pointer; } #lang button:hover { border-color: var(--blue1); } #lang button[aria-pressed=true] { background: var(--blue1); border-color: var(--blue1); color: #fff; } #lang button.yours { box-shadow: 0 0 0 2px var(--yel); }
 select { background: var(--shell2); border: 1px solid var(--line); border-radius: 4px; padding: 7px 10px; }
-.grid { display: grid; grid-template-columns: 236px minmax(0, 1fr) 372px; gap: 40px; align-items: start; }
+.grid { display: grid; grid-template-columns: 236px minmax(0, 1fr) 500px; gap: 40px; align-items: start; }
 /* steps look like the menu of the camera */
 nav ol { list-style: none; margin: 0; padding: 0; border: 1px solid #0b1d47; }
 nav button { width: 100%; display: flex; gap: 10px; align-items: center; justify-content: space-between; text-align: left; border: 0; border-bottom: 1px solid #0b1d47; padding: 10px 12px; min-height: 46px; line-height: 1.2; font-weight: 600; color: #fff; background: linear-gradient(var(--blue1) 0 46%, #1a4190 46%, var(--blue2)); cursor: pointer; }
@@ -33,21 +35,23 @@ nav svg { width: 16px; height: 16px; flex: none; }
 h2 { font-size: 30px; line-height: 1.15; font-weight: 700; margin: 0 0 10px; text-wrap: balance; }
 main p { margin: 0 0 18px; max-width: 58ch; }
 .act { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; align-items: center; }
-.btn { border: 0; border-radius: 4px; padding: 12px 22px; font-weight: 700; cursor: pointer; background: var(--ink); color: #fff; text-decoration: none; display: inline-block; }
-.btn:hover { background: #24305c; } .btn:disabled { background: #a7aec0; cursor: default; }
-.btn.go { background: var(--yel); color: #111; box-shadow: inset 0 0 0 1px #b8ab12; } .btn.go:hover { background: #f5e84a; } .btn.go:disabled { background: #dcdcb8; color: #77775a; box-shadow: none; }
-.btn.plain { background: none; color: var(--soft); padding: 12px 6px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+.btn { border: 0; border-radius: 4px; padding: 12px 22px; font-weight: 700; cursor: pointer; background: var(--btn); color: #fff; text-decoration: none; display: inline-block; }
+.btn:hover { background: var(--btnh); } .btn:disabled { background: var(--off); color: var(--offt); cursor: default; }
+.btn.go { background: var(--yel); color: #111; box-shadow: inset 0 0 0 1px #b8ab12; } .btn.go:hover { background: #f5e84a; } .btn.go:disabled { background: var(--gooff); color: var(--gooft); box-shadow: none; }
+.btn.plain, .btn.plain:hover { background: none; color: var(--soft); padding: 12px 6px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
 .tick { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
 .tick li { border-bottom: 1px solid var(--line); }
 .tick label { display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding: 13px 2px; cursor: pointer; align-items: start; }
 .tick input { width: 24px; height: 24px; margin: 2px 0 0; accent-color: var(--blue1); }
 .tick input:checked + span { color: var(--soft); }
+.warn { display: grid; grid-template-columns: 26px 1fr; gap: 12px; margin: 0 0 14px 42px; padding: 12px 14px; background: var(--warn); border-left: 5px solid #f0a400; border-radius: 3px; font-weight: 600; } .warn svg { width: 26px; height: 26px; }
 .tick .btn { margin: 8px 0 0; padding: 7px 14px; font-weight: 600; }
 .plainlist { padding-left: 20px; margin: 0; } .plainlist li { margin: 6px 0; max-width: 58ch; }
-.drop { width: 100%; border: 2px dashed #8b95ae; background: var(--shell2); border-radius: 4px; padding: 34px 20px; text-align: center; cursor: pointer; color: var(--soft); }
+.drop { width: 100%; border: 2px dashed var(--dash); background: var(--shell2); border-radius: 4px; padding: 34px 20px; text-align: center; cursor: pointer; color: var(--soft); }
 .drop.over, .drop:hover { border-color: var(--blue1); color: var(--ink); }
 .msg { margin-top: 16px; padding: 12px 16px; border-left: 5px solid var(--line); background: var(--shell2); max-width: 62ch; }
 .msg.ok { border-color: var(--ok); } .msg.bad { border-color: var(--red); } .msg:empty { display: none; }
+.alt { margin-top: 22px; padding: 16px; border: 1px solid var(--line); border-radius: 4px; display: grid; gap: 6px; justify-items: start; max-width: 62ch; } .alt .btn { margin-top: 8px; padding: 9px 16px; }
 .save { margin-top: 18px; } .save span { display: block; margin-top: 8px; color: var(--soft); font-size: 16px; }
 .tools { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; margin-bottom: 14px; }
 .lines { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
@@ -55,29 +59,29 @@ main p { margin: 0 0 18px; max-width: 58ch; }
 .lines input { width: 100%; background: var(--shell2); border: 1px solid var(--line); border-radius: 3px; padding: 6px 9px; color: var(--ink); min-width: 0; }
 /* the camera itself */
 aside { position: sticky; top: 24px; }
-.cam { background: linear-gradient(160deg, #fff, #eceef2 55%, #d9dde5); border-radius: 26px 26px 34px 34px; padding: 26px 24px 30px; box-shadow: 0 1px 0 #fff inset, 0 18px 40px -22px #1c274f88, 0 0 0 1px #cfd4de; position: relative; }
-.lip { background: #c9ced8; border-radius: 8px; padding: 9px; box-shadow: inset 0 2px 5px #0003; }
-.screen { position: relative; aspect-ratio: 4/3; background: var(--scr); overflow: hidden; border-radius: 2px; color: #fff; font-weight: 600; font-size: 15px; }
+.cam { position: relative; filter: drop-shadow(0 14px 22px var(--shade)); } .cam .dev { display: block; width: 100%; height: auto; position: relative; pointer-events: none; }
+.screen { position: absolute; left: 17.4%; top: 15.4%; width: 61.1%; height: 72.8%; background: var(--scr); overflow: hidden; color: #fff; font-weight: 600; font-size: 15px; }
 .screen img, .screen canvas { width: 100%; height: 100%; object-fit: cover; display: block; }
 .scr-c { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 16px; font-size: 17px; }
 .scr-c i { font-style: normal; color: #37e05b; font-size: 44px; line-height: 1; font-weight: 700; }
+.sign svg { display: block; width: 96px; height: 96px; } @media (max-width: 720px) { .sign svg { width: 72px; height: 72px; } }
 .bar { width: 72%; height: 14px; border: 1px solid #fff; } .bar b { display: block; height: 100%; background: var(--yel); width: 0; }
 .menu { position: absolute; left: 8%; top: 12%; width: 84%; display: grid; grid-template-columns: 1fr 1fr; }
 @media (max-width: 720px) { .screen { font-size: 11px; } .menu div { height: 21px !important; line-height: 21px !important; } }
 .menu div { height: 28px; line-height: 28px; text-align: center; white-space: nowrap; overflow: hidden; } .menu .k { background: linear-gradient(#12306f, #3c6fd4); border-bottom: 1px solid #0b1d47; } .menu .s { background: var(--yel); color: #111; } .menu .v { background: #202227e0; border-bottom: 1px solid #000; }
 .ttl { position: absolute; left: 0; right: 0; bottom: 8%; text-align: center; font-size: 27px; line-height: 1.1; text-shadow: 2px 2px 0 #000a; padding: 0 12px; }
 .name { position: absolute; left: 0; right: 0; bottom: 5%; text-align: center; font-weight: 700; text-shadow: 1px 1px 2px #000, 0 0 6px #000; font-size: 18px; }
-.knob { display: flex; align-items: center; justify-content: space-between; margin-top: 20px; gap: 14px; }
-.wheel { width: 92px; height: 34px; border: 0; border-radius: 8px; cursor: pointer; background: repeating-linear-gradient(90deg, #aab1bf 0 3px, #f5f6f8 3px 7px), #ccc; background-position-x: var(--r, 0); box-shadow: inset 12px 0 12px -8px #0006, inset -12px 0 12px -8px #0006; transition: background-position-x .18s; }
-.led { width: 12px; height: 12px; border-radius: 50%; background: #7d2228; } .led.on { background: #ff2b38; box-shadow: 0 0 10px #ff2b38; }
+.knob { display: flex; align-items: center; justify-content: center; margin-top: 16px; gap: 14px; } .turn { width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 50%; background: var(--shell2); cursor: pointer; padding: 11px; } .turn:hover { border-color: var(--soft); } .turn svg { display: block; width: 100%; height: 100%; }
+.wheel { width: 128px; height: 34px; border: 0; border-radius: 8px; cursor: pointer; background: repeating-linear-gradient(90deg, #aab1bf 0 3px, #f5f6f8 3px 7px), #ccc; background-position-x: var(--r, 0); box-shadow: inset 12px 0 12px -8px #0006, inset -12px 0 12px -8px #0006; transition: background-position-x .18s; }
 .coffee { display: grid; grid-template-columns: 112px 1fr; gap: 10px 20px; align-items: center; margin-top: 34px; padding: 16px; background: #161b26; color: #e4ebf3; border-radius: 6px; } .coffee p { margin: 0; display: flex; gap: 12px; align-items: center; } .coffee .qr { grid-row: 1 / span 2; line-height: 0; } .coffee .go { justify-self: start; background: #ffb21e; color: #101318; font-weight: 700; text-decoration: none; padding: 9px 18px; border-radius: 5px; } .coffee .go:hover { background: #ffc557; } .coffee .star { grid-column: 1 / -1; color: #e4ebf3; text-decoration: none; border-top: 1px solid #38415a; padding-top: 12px; margin-top: 6px; } .coffee .star:hover { color: #ffc557; } .cup { color: #ffb21e; } .cup svg { display: block; width: 34px; height: 34px; }
-footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; display: grid; gap: 6px; } footer p { margin: 0; max-width: 90ch; }
-@media (max-width: 1080px) { .grid { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; } aside { grid-column: 2; grid-row: 1; position: static; max-width: 340px; } nav { grid-row: 1 / span 2; } }
+footer { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--soft); font-size: 16px; display: grid; grid-template-columns: minmax(0, 1fr) 500px; gap: 24px 40px; align-items: start; } footer p { margin: 0 0 8px; max-width: 70ch; } #news h3 { margin: 0 0 8px; font-size: 19px; color: var(--ink); } #news b { color: var(--ink); } #news summary { cursor: pointer; margin-bottom: 8px; width: fit-content; } #news summary:hover { color: var(--ink); }
+@media (max-width: 1080px) { footer { grid-template-columns: 1fr; } }
+@media (max-width: 1080px) { .grid { grid-template-columns: 210px minmax(0, 1fr); gap: 30px; } aside { grid-column: 2; grid-row: 1; position: static; max-width: 500px; } nav { grid-row: 1 / span 2; } }
 @media (max-width: 720px) {
   .page { padding: 18px 16px 48px; } #lang button { padding: 6px 8px; font-size: 15px; } header { flex-direction: column-reverse; gap: 14px; margin-bottom: 22px; } h1 { font-size: 31px; } h2 { font-size: 26px; }
-  .grid { display: flex; flex-direction: column; align-items: stretch; gap: 22px; } nav { order: 1; } aside { order: 2; width: 270px; max-width: 100%; margin: 0 auto; } main { order: 3; }
+  .grid { display: flex; flex-direction: column; align-items: stretch; gap: 22px; } nav { order: 1; } aside { order: 2; width: 100%; max-width: 420px; margin: 0 auto; } main { order: 3; }
   nav ol { display: grid; grid-template-columns: repeat(9, 1fr); } nav button { min-height: 40px; padding: 4px; justify-content: center; border-right: 1px solid #0b1d47; border-bottom: 0; } nav button span, nav small { display: none; } nav button::before { content: attr(data-n); } nav button svg { display: none; }
-  .cam { padding: 14px 14px 16px; border-radius: 18px; } .lines { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; }
+  .warn { margin-left: 0; } .lines { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
@@ -88,9 +92,9 @@ footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line);
   <div class="grid">
     <nav><ol id="steps"></ol></nav>
     <main id="main" tabindex="-1"></main>
-    <aside><div class="cam"><div class="lip"><div class="screen" id="screen"></div></div><div class="knob"><span class="led" id="led"></span><button class="wheel" id="wheel" aria-label="Wheel"></button></div></div></aside>
+    <aside id="side"><div class="cam"><div class="screen" id="screen"></div><img class="dev" src="web/device.webp" width="1000" height="637" alt="ImmersionRC PowerPlay"></div><div class="knob"><button class="turn" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="wheel" id="wheel" aria-label="Wheel"></button><button class="turn" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></aside>
   </div>
-  <footer><p id="risk"></p><p id="state"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-POWERPLAY-FX"></a> &nbsp; <a id="lkofi" href="https://ko-fi.com/martinfilip"></a></p></footer>
+  <footer><div><p id="risk"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-POWERPLAY-FX"></a> &nbsp; <a id="lkofi" href="https://ko-fi.com/martinfilip"></a></p></div><section id="news" aria-labelledby="newsh"></section></footer>
 </div>
 <script src="texts.js"></script>
 <script src="patcher.js"></script>
@@ -102,7 +106,7 @@ const FX = [['CRT TV', 'web/crt.jpg'], ['1950s Film', 'web/film50.jpg'], ['Therm
 const FONTS = ['800 %px "Arial Black", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '600 %px Verdana, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '700 %px Georgia, "Times New Roman", "Songti SC", SimSun, serif', '700 %px "Courier New", Courier, "PingFang SC", "Microsoft YaHei", monospace', '700 %px "Bradley Hand", "Segoe Print", "Ink Free", "Comic Sans MS", "Kaiti SC", KaiTi, cursive', '700 %px Impact, "Haettenschweiler", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif'];
 let mem = {}; try { mem = JSON.parse(localStorage.getItem('mpfx') || '{}'); } catch (e) { }
 const LINK = (location.search.match(/[?&]lang=(\w\w)/) || [])[1], YOURS = { sk: 'cs' }[(navigator.language || '').slice(0, 2)] || (navigator.language || '').slice(0, 2);        /* English first, a link or an earlier choice decides, the language of the browser is only marked */
-const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(9).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, stop: false, font: mem.font || 0, phr: mem.phr || null, own: !!mem.phr, line: 0, fx: 0, img: null, whole: false, sup: true, pic: null, picBad: false };
+const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(9).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, stop: false, font: mem.font || 0, phr: mem.phr || null, own: !!mem.phr, line: 0, fx: 0, from: false, img: null, whole: false, sup: true, pic: null, picBad: false };
 if (!TX[S.lang]) S.lang = 'en';
 const t = () => TX[S.lang], keep = () => { try { localStorage.setItem('mpfx', JSON.stringify({ lang: S.lang, font: S.font, phr: S.own ? S.phr : null })); } catch (e) { } };
 if (!S.phr) S.phr = PHR[S.lang].split('|');
@@ -149,27 +153,36 @@ async function choose(f) {
 const V = [
   () => [actions(el('button', { class: 'btn go', onclick: () => { S.stop = false; finish(); } }, t().yes1), el('button', { class: 'btn', onclick: () => { S.stop = true; draw(); } }, t().no1)), S.stop ? msg('bad', t().stop1) : null],
   () => { const f = el('button', { class: 'btn', onclick: () => save(new Uint8Array(0), 'DumpNor2SD.bin') }, t().get2); f.style.margin = '0 0 14px 42px';
-    return [ticks('b', t().l2, { 1: f }), actions(nextBtn(all('b')), skipBtn(t().skip2), backBtn())]; },
+    const w = el('div', { class: 'warn', role: 'note' }); w.innerHTML = '<svg viewBox="0 0 24 24"><path d="M12 2.500 23 21.500H1Z" fill="#f0a400"/><path d="M12 9v6M12 17.800v.4" stroke="#201500" stroke-width="2.400" stroke-linecap="round"/></svg>'; w.append(el('span', {}, t().w2));
+    return [ticks('b', t().l2, { 1: f, 3: w }), actions(nextBtn(all('b')), skipBtn(t().skip2), backBtn())]; },
   () => [drop(async f => { S.dump = new Uint8Array(await f.arrayBuffer()); S.dumpOk = 'wait'; draw(); const r = await PPFX.checkDump(S.dump); S.dumpOk = S.dump.length < 8000000 ? 'size' : r.every(x => x.ok); draw(); }),
     S.dumpOk === 'wait' ? msg('', t().wait) : S.dumpOk === true ? msg('ok', t().ok3) : S.dumpOk === 'size' ? msg('bad', t().size3) : S.dumpOk === false ? msg('bad', t().bad3) : null,
     S.dump && S.dumpOk !== 'size' && S.dumpOk !== 'wait' ? el('div', { class: 'save' }, el('button', { class: 'btn', onclick: () => save(PPFX.restoreFromDump(S.dump), 'powerplay-original.bin') }, t().save3), el('span', {}, t().hint3)) : null,
     actions(nextBtn(S.dumpOk === true), S.dumpOk === false || S.dumpOk === true ? null : skipBtn(), backBtn()), S.dumpOk == null ? el('p', { style: 'margin-top:14px;color:var(--soft)' }, t().warn3) : null],
   () => [el('p', {}, el('a', { class: 'btn', href: 'https://orqafpv.freshdesk.com/support/solutions/folders/48000703544', target: '_blank', rel: 'noopener' }, t().link4)),
-    drop(async f => { S.stock = new Uint8Array(await f.arrayBuffer()); S.stockOk = 'wait'; draw(); S.stockOk = await PPFX.checkStock(S.stock); S.made = null; draw(); }),
-    S.stockOk === 'wait' ? msg('', t().wait) : S.stockOk ? msg('ok', t().ok4) : S.stockOk === false ? msg('bad', t().bad4) : null, actions(nextBtn(S.stockOk === true), backBtn())],
+    drop(async f => { const b = new Uint8Array(await f.arrayBuffer()); if (b.length === 0x800000 || b.length === 0x800020) return backup(b); S.from = false; S.stock = b; S.stockOk = 'wait'; draw(); S.stockOk = await PPFX.checkStock(S.stock); S.made = null; draw(); }),
+    S.stockOk === 'wait' ? msg('', t().wait) : S.stockOk ? msg('ok', S.from ? t().ok4b : t().ok4) : S.stockOk === false ? msg('bad', S.from ? t().bad4b : t().bad4) : null,
+    S.stockOk === true ? null : el('div', { class: 'alt' }, el('strong', {}, t().alt4), el('span', {}, t().alt4p), pickBtn(t().alt4b)), actions(nextBtn(S.stockOk === true), backBtn())],
   () => { const f = el('select', { id: 'font', onchange: () => { S.font = +f.value; S.made = null; keep(); screen(); } }, ...t().fonts.map((n, i) => el('option', { value: i }, n))); f.value = S.font;
     return [el('div', { class: 'tools' }, el('label', { for: 'font' }, t().font), f, el('button', { class: 'btn plain', onclick: () => { S.phr = PHR[S.lang].split('|'); S.own = false; keep(); draw(); } }, t().fill), el('button', { class: 'btn plain', onclick: () => { S.phr = Array(30).fill(''); S.own = true; keep(); draw(); } }, t().clear)),
-      el('div', { class: 'lines' }, ...S.phr.map((x, i) => { const n = el('input', { value: x, maxlength: 40, 'aria-label': i + 1, onfocus: () => { S.line = i; screen(); }, oninput: () => { S.phr[i] = n.value; S.line = i; S.own = true; S.made = null; keep(); screen(); } }); return el('label', {}, i + 1, n); })), actions(nextBtn(true, S.own ? t().next : t().keep5), backBtn())]; },
+      el('div', { class: 'lines' }, ...S.phr.map((x, i) => { const n = el('input', { value: x, maxlength: 40, 'aria-label': i + 1, onfocus: () => { S.line = i; screen(); }, oninput: () => { S.phr[i] = n.value; S.line = i; S.own = true; S.made = null; keep(); screen(); } }); return el('label', {}, i + 1, n); })), actions(nextBtn(true, t().next), backBtn())]; },
   () => { const f = el('input', { type: 'file', accept: 'image/*', hidden: '', onchange: () => f.files[0] && choose(f.files[0]) });
     const box = (key, text) => { const c = el('input', { type: 'checkbox', onchange: () => { S[key] = c.checked; picture(); draw(true); } }); c.checked = S[key]; return el('li', {}, el('label', {}, c, el('span', {}, text))); };
     return [drop(choose, t().pick6, 'image/*'), S.picBad ? msg('bad', t().bad6) : null, S.img ? el('ul', { class: 'tick', style: 'margin-top:16px' }, box('whole', t().whole6), box('sup', t().sup6)) : null,
-      actions(nextBtn(true, S.img ? t().next : t().keep6), S.img ? el('button', { class: 'btn plain', onclick: () => { S.img = null; S.made = null; picture(); draw(); } }, t().ours6) : null, backBtn())]; },
+      actions(nextBtn(true, t().next), S.img ? el('button', { class: 'btn plain', onclick: () => { S.img = null; S.made = null; picture(); draw(); } }, t().ours6) : null, backBtn())]; },
   () => [S.stockOk !== true ? msg('bad', t().need6) : null, S.err ? msg('bad', t().err6) : S.made ? msg('ok', t().done6) : null,
     actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
   () => [ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
   () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + ({ en: 'MANUAL.md', cs: 'NAVOD.md' }[S.lang] || 'MANUAL.' + S.lang + '.md') }, t().manual), backBtn()),
     el('div', { class: 'coffee' }, el('a', { class: 'qr', href: KOFI, target: '_blank', rel: 'noopener' }, el('img', { src: 'web/kofi-qr.svg', alt: 'QR ko-fi.com/martinfilip', width: 112, height: 112 })), el('p', {}, cup(), t().kofip), el('a', { class: 'go', href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi), el('a', { class: 'star', href: REPO, target: '_blank', rel: 'noopener' }, '★ ', t().star))]
 ];
+async function backup(b) {                                                 /* original firmware out of the backup of step 2 */
+  S.from = true; S.stockOk = 'wait'; draw(); await new Promise(r => setTimeout(r, 60)); S.stock = await PPFX.stockFromBackup(b); S.stockOk = !!S.stock; S.made = null; draw();
+}
+function pickBtn(label) {
+  const i = el('input', { type: 'file', hidden: '', onchange: async () => i.files[0] && backup(new Uint8Array(await i.files[0].arrayBuffer())) });
+  return el('span', {}, el('button', { class: 'btn', onclick: () => S.dump ? backup(S.dump) : i.click() }, label), i);
+}
 async function make() {
   if (S.made) return save(S.made, 'powerplay.bin');
   S.busy = true; S.err = false; draw(); await new Promise(r => setTimeout(r, 60));
@@ -180,29 +193,31 @@ async function make() {
 /* ---- what the camera shows ---- */
 const menu = (rows, sel) => el('div', { class: 'menu' }, ...rows.flatMap(([k, v], i) => [el('div', { class: i === sel ? 'k s' : 'k' }, k), el('div', { class: v ? 'v' : '' }, v || '')]));
 const centre = (...c) => el('div', { class: 'scr-c' }, ...c);
+const sign = ok => { const e = el('span', { class: 'sign' }); e.innerHTML = '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="' + (ok ? '#1fae5a' : '#e0323c') + '"/><path d="' + (ok ? 'M18 33l10 10 19-21' : 'M21 21l22 22M43 21 21 43') + '" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'; return e; };       /* green tick or red cross */
 const bar = p => { const b = el('b'); b.style.width = p + '%'; return el('div', { class: 'bar' }, b); };
 const n = id => (S.ticks[id] || []).filter(Boolean).length;
 function screen() {
   const s = S.step, live = () => el('img', { src: 'web/plain.jpg', alt: '' }); let c;
   if (s === 0) c = [live(), menu([['Clock Setup'], ['Beep', 'Off'], ['Reset'], ['Firmware Version', '2.0032.01']], 3)];
   else if (s === 1) c = [n('b') > 2 ? centre(el('i', {}, 'D'), 'Dump NOR to SD OK') : n('b') === 2 ? centre('Dump NOR to SD', bar(60)) : centre('SD', '32 GB, FAT32')];
-  else if (s === 2) c = [S.dumpOk === true ? centre(el('i', {}, 'OK'), '2.0032.01') : centre('DumpNor2SD.bin', S.dumpOk === 'wait' ? bar(50) : '')];
-  else if (s === 3) c = [S.stockOk === true ? centre(el('i', {}, 'OK'), 'powerplay.bin 2.0032.01') : centre('powerplay.bin')];
+  else if (s === 2) c = [S.dumpOk === true ? centre(sign(1), 'DumpNor2SD.bin') : S.dumpOk === false || S.dumpOk === 'size' ? centre(sign(0), 'DumpNor2SD.bin') : centre('DumpNor2SD.bin', S.dumpOk === 'wait' ? bar(50) : '')];
+  else if (s === 3) c = [S.stockOk === true ? centre(sign(1), 'powerplay.bin 2.0032.01') : S.stockOk === false ? centre(sign(0), 'powerplay.bin') : centre('powerplay.bin', S.stockOk === 'wait' ? bar(50) : '')];
   else if (s === 4) { const x = el('div', { class: 'ttl' }, S.phr[S.line] || ''); x.style.font = FONTS[S.font].replace('%', 27); c = [live(), x]; }
   else if (s === 5) c = [S.img ? CV : el('img', { src: 'web/start.jpg', alt: '' })];
   else if (s === 6) c = [live(), centre(S.busy ? bar(70) : S.made ? el('i', {}, 'OK') : '')];
   else if (s === 7) c = [n('f') >= 3 ? el('img', { src: FX[0][1], alt: '' }) : centre('Write ARM Firmware', bar([4, 12, 35][n('f')]))];
   else c = [el('img', { src: FX[S.fx][1], alt: fxn() }), el('div', { class: 'name' }, fxn())];
-  $('screen').replaceChildren(...c); $('led').className = 'led' + (s === 7 || s === 1 ? ' on' : '');
+  $('screen').replaceChildren(...c);
 }
 const fxn = () => t().fxn.split('|')[S.fx];
 function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.setProperty('--r', (parseInt($('wheel').style.getPropertyValue('--r') || 0) + 14 * d) + 'px'); if (S.step < 8) { $('screen').replaceChildren(el('img', { src: FX[S.fx][1], alt: '' }), el('div', { class: 'name' }, fxn())); } else screen(); }
-$('wheel').onclick = () => turn(1);
-let wt = 0; $('wheel').parentNode.parentNode.addEventListener('wheel', e => { e.preventDefault(); if (Date.now() - wt > 160 && Math.abs(e.deltaY) > 2) { wt = Date.now(); turn(e.deltaY > 0 ? 1 : -1); } }, { passive: false });
+$('wheel').onclick = $('next').onclick = () => turn(1); $('prev').onclick = () => turn(-1);
+let wt = 0; $('side').addEventListener('wheel', e => { e.preventDefault(); if (Date.now() - wt > 160 && Math.abs(e.deltaY) > 2) { wt = Date.now(); turn(e.deltaY > 0 ? 1 : -1); } }, { passive: false });
 
+const news = T => { const e = (v, x) => el('p', {}, el('b', {}, v), ' ', x), [a, ...z] = T.chv, V = ['v0.9', 'v0.8', 'v0.7', 'v0.6', 'v0.5']; return [el('h3', { id: 'newsh' }, T.ch), e(V[0], a), el('details', {}, el('summary', {}, T.chOld), ...z.map((x, i) => e(V[i + 1], x)), el('p', {}, el('a', { href: REPO + '/blob/main/CHANGELOG.md' }, T.chAll)))]; };
 const CHECK = '<svg viewBox="0 0 16 16"><path d="M2 8.500l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.600"/></svg>';
 function draw(light) {
-  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('state').textContent = T.state; $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi;
+  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi;
   $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
   const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
   $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();

@@ -78,7 +78,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 4. **Switch the PowerPlay on.** It starts copying its memory to the card.
 5. **Wait at least 2 minutes** and do not touch anything. After a while the screen says that the dump is OK.
 6. The screen then **stays like that** (a green letter D) and the PowerPlay **cannot be switched off with the button**. That is normal.
-7. To switch it off, **unplug the charger and pull the battery**. Then take the card out.
+7. **Warning: pull the battery only when the backup is finished**, that is when the screen says Dump NOR to SD OK. Before that do not touch anything. Then **unplug the charger and pull the battery** and take the card out.
 
 ### 2.4 Keep the backup safe
 
@@ -109,7 +109,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 ## 4. Make the modified firmware
 
-1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one.
+1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one. If the download does not work, click **Use my backup**: your backup from chapter 2 contains the same firmware and the guide takes it from there.
 2. Step **Titles**: 30 lines you can put on the picture. Change them in any language, choose the lettering, or leave them.
 3. Step **Start picture**: what you see when you switch the camera on. Keep ours or drop your own picture there.
 4. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
@@ -139,8 +139,8 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 1. PowerPlay switched off, insert the card.
 2. Switch it on. The screen shows *Write ARM Firmware* and a progress bar.
 3. **Do nothing during the update:** do not switch off, do not remove the card, do not unplug power. Wait until it starts or switches off by itself (allow 2 to 5 minutes).
-4. If it switches off after the update, switch it on again.
-5. Switch off, take the card out and **delete `powerplay.bin`** from it so the update does not run again.
+4. Then it switches itself off. That is normal, switch it on again.
+5. The PowerPlay deletes `powerplay.bin` from the card by itself. If the file is still there, delete it so the update does not run again.
 
 ### 5.3 Check after installing
 
@@ -231,7 +231,7 @@ Both options are flashed exactly like the install in chapter 5.
 1. Format the card as FAT32.
 2. Copy one of the two files to it as `powerplay.bin`.
 3. Fully charged PowerPlay, switched off, insert the card, switch on, wait until it is done.
-4. Delete `powerplay.bin` from the card.
+4. The PowerPlay deletes `powerplay.bin` from the card by itself. If the file is still there, delete it so the update does not run again.
 
 ---
 

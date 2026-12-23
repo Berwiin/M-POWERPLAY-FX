@@ -7,9 +7,11 @@ Auf dem Bildschirm und in der Aufnahme, umgeschaltet mit dem Rad.
 
 <b>Wähle deine Sprache:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
 
-<img src="img/de/demo.webp" width="480" alt="Effekte wechseln nacheinander">
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Öffnet die Anleitung Schritt für Schritt im Browser"></a>
 
-### [Anleitung Schritt für Schritt öffnen](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)
+<img src="img/de/device.webp" width="640" alt="ImmersionRC PowerPlay: Effekte wechseln nacheinander">
+
+Für dieses Gerät ist es: der weiße **ImmersionRC PowerPlay**.
 
 [Handbuch](MANUAL.de.md) &nbsp;|&nbsp; [Download](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Unterstützen](https://ko-fi.com/martinfilip)
 
@@ -144,10 +146,12 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sieben Sprache
 
 ## So bekommst du es
 
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Öffnet die Anleitung Schritt für Schritt im Browser"></a></p>
+
 1. Öffne die **[Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** und geh Schritt für Schritt: Backup, Prüfung, Titel, Startbild, Firmware, Aufspielen.
 2. Kein Internet an der Werkbank? Lade [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) herunter und öffne sie mit einem Doppelklick. Dieselbe Anleitung, offline unter Windows und macOS.
 
-Du brauchst die originale `powerplay.bin` **2.0032.01** von der [Downloadseite des Herstellers](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Sie ist nicht Teil dieses Projekts. Die Anleitung fügt die Effekte im Browser in deine Kopie ein, nichts wird hochgeladen.
+Du brauchst die originale `powerplay.bin` **2.0032.01** von der [Downloadseite des Herstellers](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Sie ist nicht Teil dieses Projekts. Die Anleitung fügt die Effekte im Browser in deine Kopie ein, nichts wird hochgeladen. Der Download geht nicht? Die Anleitung kann sie auch aus der Sicherung von Schritt 2 nehmen.
 
 | Modell | |
 |---|---|

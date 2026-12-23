@@ -78,7 +78,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 4. **Zapni PowerPlay.** Začne kopírovat paměť na kartu.
 5. **Počkej aspoň 2 minuty** a na nic nesahej. Na displeji se po chvíli objeví, že záloha (dump) proběhla v pořádku.
 6. Displej pak **zůstane stát** (svítí zelené písmeno D) a PowerPlay **nejde vypnout tlačítkem**. To je normální.
-7. Vypneš ho tak, že **odpojíš nabíječku a vytáhneš baterii**. Potom vyndej kartu.
+7. **Pozor: baterii vytáhni, až když je záloha hotová**, tedy když na displeji svítí Dump NOR to SD OK. Předtím na nic nesahej. Pak **odpoj nabíječku a vytáhni baterii** a vyndej kartu.
 
 ### 2.4 Ulož si zálohu na bezpečné místo
 
@@ -109,7 +109,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 ## 4. Výroba upraveného firmwaru
 
-1. Krok **Originální firmware**: přetáhni originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený.
+1. Krok **Originální firmware**: přetáhni originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený. Kdyby nešel stáhnout, klikni na **Použít moji zálohu**: záloha z kapitoly 2 obsahuje stejný firmware a průvodce si ho vezme z ní.
 2. Krok **Titulky**: 30 nápisů, které půjde pustit do obrazu. Přepiš je v jakémkoli jazyce, vyber písmo, nebo je nech.
 3. Krok **Úvodní obrázek**: co uvidíš po zapnutí. Nech náš, nebo tam přetáhni vlastní obrázek.
 4. Krok **Výroba firmwaru**: jedno kliknutí a uloží se nový `powerplay.bin`.
@@ -139,14 +139,14 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 1. Vypnutý PowerPlay, zasuň kartu.
 2. Zapni ho. Na displeji je *Write ARM Firmware* a ukazatel průběhu.
 3. **Během aktualizace nic nedělej:** nevypínej, nevytahuj kartu, neodpojuj napájení. Počkej, dokud se zařízení samo nespustí nebo nevypne (počítej 2 až 5 minut).
-4. Pokud se po aktualizaci vypne, zapni ho znovu.
-5. Vypni ho, vyndej kartu a na počítači z ní **smaž `powerplay.bin`**, aby se aktualizace neopakovala.
+4. Potom se sám vypne. To je v pořádku, znovu ho zapni.
+5. Soubor `powerplay.bin` si PowerPlay z karty smaže sám. Kdyby na ní zůstal, smaž ho, aby se aktualizace neopakovala.
 
 ### 5.3 Co zkontrolovat po instalaci
 
 1. Naběhne PowerPlay a vidíš živý obraz?
 2. Nastavení se po aktualizaci vrací na výchozí hodnoty. Zkontroluj **datum, čas a kvalitu videa**.
-3. Nejdřív se ukáže úvodní obrázek s pár efekty (kterékoli tlačítko ho přeskočí), pak živý obraz. V menu je vlevo osm ikon a vedle nich řádky. Když se místo toho otevře původní modré menu s řádkem **FX: ...**, efekty se nenačetly a krabička funguje jako originál. Pošli mi prosím ten text.
+3. Nejdřív se ukáže úvodní obrázek s pár efekty (kterékoli tlačítko ho přeskočí), pak živý obraz. V menu je vlevo osm ikon a vedle nich řádky. Když se místo toho otevře původní modré menu s řádkem **FX: ...**, efekty se nenačetly a zařízení funguje jako originál. Pošli mi prosím ten text.
 4. **Nastav si jazyk:** poslední záložka (ozubené kolečko), první řádek **Language → Čeština**. Změnit ho můžeš kdykoli.
 5. Nejdřív zkus něco lehkého: *Efekt 1* → *Černobílá*. Nahraj krátké video a pusť si ho. Potom zkoušej další.
 
@@ -163,10 +163,10 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 * Název efektu se na chvíli ukáže na displeji, do nahrávky se nedostane.
 * Efekty, barvy, rámečky, titulky, rušení i začátky klipů jsou vidět **na displeji i v nahrávce**. Histogram, úroveň zvuku, ikony, REC, časomíra a info o rychlosti jen na displeji.
 * Kdyby ti kolečko překáželo: *Obecné* → *Kolečko*.
-* **Nastavení krabičky zůstane vždycky:** jazyk, barvy, ikony, zvuky, mikrofon, datový tok a tak dál.
+* **Nastavení zařízení zůstane vždycky:** jazyk, barvy, ikony, zvuky, mikrofon, datový tok a tak dál.
 * **U efektů si vybereš sám:** *Obecné* → *Pamatovat efekty*.
   * **Vypnuto** (výchozí): každé zapnutí začíná s čistým obrazem.
-  * **Zapnuto**: efekty, barvy obrazu, rámeček i titulek se vrátí asi tři sekundy po zapnutí. Krabičku vypínej tlačítkem, při vytažení baterie se uloží jen to, co jsi nastavil v menu.
+  * **Zapnuto**: efekty, barvy obrazu, rámeček i titulek se vrátí asi tři sekundy po zapnutí. Zařízení vypínej tlačítkem, při vytažení baterie se uloží jen to, co jsi nastavil v menu.
 * Kdyby zapamatovaný efekt zlobil, **podrž kolečko hned po zapnutí** a nastartuje bez něj.
 
 ### 5.5 Menu
@@ -231,7 +231,7 @@ Obě možnosti se nahrávají úplně stejně jako instalace v kapitole 5.
 1. Naformátuj kartu na FAT32.
 2. Nakopíruj na ni jeden z těch dvou souborů pod názvem `powerplay.bin`.
 3. Plně nabitý PowerPlay, vypnutý, zasuň kartu, zapni, počkej na dokončení.
-4. Smaž `powerplay.bin` z karty.
+4. Soubor `powerplay.bin` si PowerPlay z karty smaže sám. Kdyby na ní zůstal, smaž ho, aby se aktualizace neopakovala.
 
 ---
 

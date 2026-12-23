@@ -78,7 +78,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 4. **Schalte den PowerPlay ein.** Er kopiert jetzt seinen Speicher auf die Karte.
 5. **Warte mindestens 2 Minuten** und fass nichts an. Nach einer Weile meldet der Bildschirm, dass der Dump in Ordnung ist.
 6. Der Bildschirm **bleibt danach so stehen** (ein grünes D) und der PowerPlay **lässt sich nicht mit der Taste ausschalten**. Das ist normal.
-7. Zum Ausschalten **Ladegerät abziehen und Akku herausnehmen**. Dann die Karte entnehmen.
+7. **Achtung: Akku erst herausnehmen, wenn die Sicherung fertig ist**, also wenn Dump NOR to SD OK auf dem Bildschirm steht. Vorher nichts anfassen. Dann **Ladegerät abziehen, Akku herausnehmen** und die Karte entnehmen.
 
 ### 2.4 Backup sicher aufbewahren
 
@@ -109,7 +109,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 ## 4. Geänderte Firmware erzeugen
 
-1. Schritt zur originalen Firmware: Zieh die originale `powerplay.bin` v2.0032.01 hinein. Meldet die Seite eine andere Datei, hast du eine andere Version oder eine geänderte.
+1. Schritt zur originalen Firmware: Zieh die originale `powerplay.bin` v2.0032.01 hinein. Meldet die Seite eine andere Datei, hast du eine andere Version oder eine geänderte. Geht der Download nicht, klick auf **Meine Sicherung verwenden**: Deine Sicherung aus Kapitel 2 enthält dieselbe Firmware und die Anleitung nimmt sie daraus.
 2. Schritt zu den Titeln: 30 Zeilen, die du ins Bild setzen kannst. Ändere sie in jeder Sprache, wähle die Schrift oder lass sie so.
 3. Schritt **Startbild**: was du nach dem Einschalten siehst. Behalte unseres oder zieh ein eigenes Bild hinein.
 4. Letzter Schritt: ein Klick und die neue `powerplay.bin` wird gespeichert.
@@ -139,8 +139,8 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 1. PowerPlay ausgeschaltet, Karte einstecken.
 2. Einschalten. Der Bildschirm zeigt *Write ARM Firmware* und einen Fortschrittsbalken.
 3. **Während des Updates nichts tun:** nicht ausschalten, Karte nicht ziehen, Strom nicht trennen. Warte, bis das Gerät von selbst startet oder sich ausschaltet (2 bis 5 Minuten).
-4. Falls es sich nach dem Update ausschaltet, schalte es wieder ein.
-5. Ausschalten, Karte entnehmen und **`powerplay.bin` von ihr löschen**, damit das Update nicht noch einmal läuft.
+4. Danach schaltet es sich selbst aus. Das ist normal, schalte es wieder ein.
+5. Der PowerPlay löscht `powerplay.bin` selbst von der Karte. Ist die Datei noch da, lösch sie, damit das Update nicht noch einmal läuft.
 
 ### 5.3 Nach dem Aufspielen prüfen
 
@@ -231,7 +231,7 @@ Beide Wege werden genauso aufgespielt wie in Kapitel 5.
 1. Formatiere die Karte als FAT32.
 2. Kopiere eine der beiden Dateien als `powerplay.bin` darauf.
 3. PowerPlay voll geladen und ausgeschaltet, Karte einstecken, einschalten, warten bis es fertig ist.
-4. Lösche `powerplay.bin` von der Karte.
+4. Der PowerPlay löscht `powerplay.bin` selbst von der Karte. Ist die Datei noch da, lösch sie, damit das Update nicht noch einmal läuft.
 
 ---
 

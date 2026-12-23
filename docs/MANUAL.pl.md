@@ -78,7 +78,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 4. **Włącz PowerPlaya.** Zacznie kopiować pamięć na kartę.
 5. **Odczekaj co najmniej 2 minuty** i niczego nie dotykaj. Po chwili ekran pokaże, że zrzut (dump) się udał.
 6. Ekran **tak już zostanie** (zielona litera D), a PowerPlaya **nie da się wyłączyć przyciskiem**. To normalne.
-7. Aby go wyłączyć, **odłącz ładowarkę i wyjmij baterię**. Potem wyjmij kartę.
+7. **Uwaga: wyjmij baterię dopiero, gdy kopia jest gotowa**, czyli gdy na ekranie widać Dump NOR to SD OK. Wcześniej niczego nie dotykaj. Potem **odłącz ładowarkę, wyjmij baterię** i kartę.
 
 ### 2.4 Zachowaj kopię
 
@@ -109,7 +109,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 ## 4. Tworzenie zmienionego firmware
 
-1. Krok z oryginalnym firmware: przeciągnij oryginalny `powerplay.bin` v2.0032.01. Jeśli strona powie, że to inny plik, masz inną wersję albo już zmieniony.
+1. Krok z oryginalnym firmware: przeciągnij oryginalny `powerplay.bin` v2.0032.01. Jeśli strona powie, że to inny plik, masz inną wersję albo już zmieniony. Jeśli pobieranie nie działa, kliknij **Użyj mojej kopii**: kopia z rozdziału 2 zawiera ten sam firmware i przewodnik weźmie go stamtąd.
 2. Krok z tytułami: 30 linijek, które możesz pokazać na obrazie. Zmień je w dowolnym języku, wybierz czcionkę albo zostaw.
 3. Krok **Obraz startowy**: co zobaczysz po włączeniu. Zostaw nasz albo upuść tam własny obraz.
 4. Ostatni krok: jedno kliknięcie i zapisuje się nowy `powerplay.bin`.
@@ -139,8 +139,8 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 1. PowerPlay wyłączony, włóż kartę.
 2. Włącz go. Ekran pokazuje *Write ARM Firmware* i pasek postępu.
 3. **Podczas aktualizacji nic nie rób:** nie wyłączaj, nie wyjmuj karty, nie odłączaj zasilania. Poczekaj, aż urządzenie samo się uruchomi albo wyłączy (2 do 5 minut).
-4. Jeśli po aktualizacji się wyłączy, włącz je ponownie.
-5. Wyłącz, wyjmij kartę i **usuń z niej `powerplay.bin`**, żeby aktualizacja się nie powtórzyła.
+4. Potem sam się wyłącza. To normalne, włącz go ponownie.
+5. PowerPlay sam usuwa `powerplay.bin` z karty. Jeśli plik nadal tam jest, usuń go, żeby aktualizacja się nie powtórzyła.
 
 ### 5.3 Co sprawdzić po instalacji
 
@@ -231,7 +231,7 @@ Obie możliwości wgrywa się dokładnie tak jak w rozdziale 5.
 1. Sformatuj kartę w FAT32.
 2. Skopiuj na nią jeden z dwóch plików pod nazwą `powerplay.bin`.
 3. PowerPlay w pełni naładowany i wyłączony, włóż kartę, włącz, poczekaj do końca.
-4. Usuń `powerplay.bin` z karty.
+4. PowerPlay sam usuwa `powerplay.bin` z karty. Jeśli plik nadal tam jest, usuń go, żeby aktualizacja się nie powtórzyła.
 
 ---
 

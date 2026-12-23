@@ -7,9 +7,11 @@ Na ekranie i w nagraniu, przełączane kółkiem.
 
 <b>Wybierz język:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <b>Polski</b> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
 
-<img src="img/pl/demo.webp" width="480" alt="Efekty zmieniają się jeden po drugim">
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl"><img src="img/pl/install.svg" width="760" alt="Zainstaluj M-POWERPLAY-FX. Otwiera przewodnik krok po kroku w przeglądarce"></a>
 
-### [Otwórz przewodnik krok po kroku](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)
+<img src="img/pl/device.webp" width="640" alt="ImmersionRC PowerPlay: Efekty zmieniają się jeden po drugim">
+
+To jest to urządzenie: biały **ImmersionRC PowerPlay**.
 
 [Instrukcja](MANUAL.pl.md) &nbsp;|&nbsp; [Pobierz](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [Wesprzyj](https://ko-fi.com/martinfilip)
 
@@ -144,10 +146,12 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Siedem język�
 
 ## Jak to zdobyć
 
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl"><img src="img/pl/install.svg" width="760" alt="Zainstaluj M-POWERPLAY-FX. Otwiera przewodnik krok po kroku w przeglądarce"></a></p>
+
 1. Otwórz **[przewodnik](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** i idź krok po kroku: kopia, sprawdzenie, tytuły, obraz startowy, firmware, wgranie.
 2. Nie masz internetu przy warsztacie? Pobierz [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html) i otwórz dwuklikiem. Ten sam przewodnik, działa offline w Windows i macOS.
 
-Potrzebujesz oryginalnego `powerplay.bin` **2.0032.01** ze [strony producenta](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Nie jest częścią tego projektu. Przewodnik dodaje efekty do twojej kopii w przeglądarce, nic nie jest wysyłane.
+Potrzebujesz oryginalnego `powerplay.bin` **2.0032.01** ze [strony producenta](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Nie jest częścią tego projektu. Przewodnik dodaje efekty do twojej kopii w przeglądarce, nic nie jest wysyłane. Nie da się pobrać? Przewodnik może go też wziąć z kopii z kroku 2.
 
 | Model | |
 |---|---|

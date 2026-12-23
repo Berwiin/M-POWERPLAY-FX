@@ -19,6 +19,7 @@ Only what was added or fixed. The newest version is on top.
 * Slider for the **transparency** of the menu.
 * Page with the version, QR code and link to this project.
 * Film styles Super 8 and Home Movie.
+* Web guide: dark by itself when the system is dark, picture of the real device, green tick or red cross after the check, original firmware can be taken from your own backup.
 
 **Better**
 * Film, glitch and tape look much closer to the real thing, without blocks.

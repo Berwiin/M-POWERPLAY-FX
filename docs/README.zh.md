@@ -7,9 +7,11 @@
 
 <b>选择语言:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <b>中文</b>
 
-<img src="img/zh/demo.webp" width="480" alt="特效依次切换">
+<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中打开分步指南"></a>
 
-### [打开分步指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)
+<img src="img/zh/device.webp" width="640" alt="ImmersionRC PowerPlay: 特效依次切换">
+
+适用的机器就是它：白色 **ImmersionRC PowerPlay**。
 
 [手册](MANUAL.zh.md) &nbsp;|&nbsp; [下载](https://github.com/Berwiin/M-POWERPLAY-FX/releases) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
 
@@ -144,10 +146,12 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文。 七种语言
 
 ## 如何获取
 
+<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中打开分步指南"></a></p>
+
 1. 打开**[指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)**，一步一步来：备份、检查、字幕、开机画面、固件、刷入。
 2. 工作台没有网络？下载 [`M-POWERPLAY-FX-patcher.html`](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/M-POWERPLAY-FX-patcher.html)，双击打开。同样的指南，在 Windows 和 macOS 上离线可用。
 
-你需要从[厂商下载页面](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)获取原厂 `powerplay.bin` **2.0032.01**。它不属于本项目。指南在浏览器中把特效加入你的文件，不会上传任何内容。
+你需要从[厂商下载页面](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)获取原厂 `powerplay.bin` **2.0032.01**。它不属于本项目。指南在浏览器中把特效加入你的文件，不会上传任何内容。下载不了？指南也可以从第 2 步的备份中取出。
 
 | 型号 | |
 |---|---|
