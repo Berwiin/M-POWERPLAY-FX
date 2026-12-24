@@ -7,7 +7,7 @@ Only what was added or fixed. The newest version is on top.
 **New**
 * **Start show:** a laser finds the letter M, which splits it into all colours. When the laser moves, the colours move too.
 * **Your own video at the start.** The web guide cuts it (up to 3 seconds), makes it small and shows how it will look on the device. Your own picture is still possible.
-* **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html):** the whole menu and all effects in the browser, with five clips or your own camera.
+* **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html):** the whole menu and all effects in the browser, with five clips or your own camera. An arrow on the case puts the menu beside the PowerPlay.
 * **Red buttons** at the end of a tab: *Turn All Off* in Effects, *Turn All Off* in Overlays, *Default Values* in Picture. Each one only changes its own tab.
 * The web guide looks like the menu.
 
