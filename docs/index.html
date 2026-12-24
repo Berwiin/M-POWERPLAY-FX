@@ -17,7 +17,7 @@ main p { margin: 0 0 18px; max-width: 60ch; color: var(--value); }
 .act { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; align-items: center; }
 /* rows */
 .tick { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .tick label { display: grid; grid-template-columns: 1fr 26px; gap: 14px; padding: 11px 14px; cursor: pointer; align-items: center; border-radius: 6px; background: var(--row); } .tick label:hover { background: #283140; }
-.tick input { appearance: none; -webkit-appearance: none; grid-column: 2; grid-row: 1; width: 26px; height: 26px; margin: 0; border-radius: 6px; background: #3a4350; cursor: pointer; } .tick input:checked { background: var(--sel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='m7 13.500 4.200 4.200L19 9' fill='none' stroke='%23fff' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); } .tick span { grid-column: 1; grid-row: 1; } .tick input:checked + span { color: var(--value); }
+.tick input { appearance: none; -webkit-appearance: none; grid-column: 2; grid-row: 1; width: 26px; height: 26px; margin: 0; border-radius: 6px; background: #3a4350; cursor: pointer; } .tick input:checked { background: var(--sel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='m7 13.500 4.200 4.200L19 9' fill='none' stroke='%23fff' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); } .tick label span { grid-column: 1; grid-row: 1; } .tick input:checked + span { color: var(--value); }
 .tick .btn { margin: 6px 0 6px 14px; padding: 8px 16px; } .tick .btn, .alt .btn { background: #2f3a4b; } .tick .btn:hover, .alt .btn:hover { background: #3c4a5f; }
 .warn { display: grid; grid-template-columns: 28px 1fr; gap: 12px; margin: 4px 0 6px; padding: 12px 14px; background: #3a2c0c; color: #ffe2a3; border-radius: 6px; font-weight: 600; } .warn svg { width: 28px; height: 28px; }
 .plainlist { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .plainlist li { background: var(--row); border-radius: 6px; padding: 11px 14px; }
@@ -39,7 +39,6 @@ aside { position: sticky; top: 20px; }
 .menu { position: absolute; left: 8%; top: 12%; width: 84%; display: grid; grid-template-columns: 1fr 1fr; } .menu div { height: 28px; line-height: 28px; text-align: center; white-space: nowrap; overflow: hidden; } .menu .k { background: linear-gradient(#12306f, #3c6fd4); border-bottom: 1px solid #0b1d47; } .menu .s { background: #eadb2c; color: #111; } .menu .v { background: #202227e0; border-bottom: 1px solid #000; }
 .ttl { position: absolute; left: 0; right: 0; bottom: 8%; text-align: center; font-size: 27px; line-height: 1.1; text-shadow: 2px 2px 0 #000a; padding: 0 12px; } .name { position: absolute; left: 0; right: 0; bottom: 5%; text-align: center; font-weight: 700; text-shadow: 1px 1px 2px #000, 0 0 6px #000; font-size: 18px; }
 .knob { display: flex; align-items: center; justify-content: center; margin-top: 16px; gap: 14px; } .try-it { text-align: center; margin: 18px 0 0; }
-.coffee { display: grid; grid-template-columns: 112px 1fr; gap: 10px 20px; align-items: center; margin-top: 26px; padding: 16px; background: var(--row); border-radius: 8px; } .coffee p { margin: 0; display: flex; gap: 12px; align-items: center; color: #fff; } .coffee .qr { grid-row: 1 / span 2; line-height: 0; } .coffee .btn { justify-self: start; } .coffee .star { grid-column: 1 / -1; color: #fff; text-decoration: none; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 6px; } .coffee .star:hover { color: var(--head); } .cup { color: var(--sel); } .cup svg { display: block; width: 34px; height: 34px; }
 footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 34px; align-items: start; } #news { background: var(--rail); border-radius: 8px; padding: 16px 20px; } #news h3 { margin: 0 0 8px; font-size: 19px; font-weight: 600; color: var(--head); } #news b { color: #fff; } #news summary { cursor: pointer; margin-bottom: 8px; width: fit-content; } #news summary:hover { color: #fff; }
 @media (max-width: 1180px) { .grid { grid-template-columns: 252px minmax(0, 1fr); } aside { grid-column: 2; grid-row: 1; position: static; max-width: 480px; margin: 0 auto; width: 100%; } nav { grid-row: 1 / span 2; } footer { grid-template-columns: 1fr; } }
 @media (max-width: 720px) {
@@ -51,13 +50,14 @@ footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 3
 </head>
 <body>
 <div class="page">
+  <div class="top" style="justify-content:flex-end"><a class="btn" id="tdemo" href="demo.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v16l4.500-4 3 6.500 3-1.400-3-6.300 6-.4z" fill="currentColor"/></svg><span></span></a></div>
   <header><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="web/mark.webp" width="424" height="160" alt="M-POWERPLAY-FX"></a><div><h1 id="head"></h1><p id="lead"></p></div><div id="lang" role="group" aria-label="Language"></div></header>
   <div class="grid">
     <nav><ol id="steps"></ol></nav>
     <main id="main" class="panel" tabindex="-1"></main>
     <aside id="side"><div class="cam"><div class="screen" id="screen"></div><img class="dev" src="web/device.webp" width="1000" height="637" alt="PowerPlay"></div><div class="knob"><button class="turn" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="wheel" id="wheel" aria-label="Wheel"></button><button class="turn" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><p class="try-it"><a class="btn" id="ldemo" href="demo.html"></a></p></aside>
   </div>
-  <footer><div><p id="risk"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-POWERPLAY-FX"></a> &nbsp; <a id="lkofi" href="https://ko-fi.com/martinfilip"></a></p></div><section id="news" aria-labelledby="newsh"></section></footer>
+  <footer><div><p id="risk"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-POWERPLAY-FX"></a></p><div class="coffee foot" id="coffee"><a class="qr" href="https://ko-fi.com/martinfilip" target="_blank" rel="noopener"><img src="web/kofi-qr.svg" alt="QR ko-fi.com/martinfilip" width="112" height="112"></a><p><span><strong id="kofih"></strong><span id="kofip"></span></span></p><a class="btn go" id="lkofi" href="https://ko-fi.com/martinfilip" target="_blank" rel="noopener"></a></div></div><section id="news" aria-labelledby="newsh"></section></footer>
 </div>
 <script src="texts.js"></script>
 <script src="patcher.js"></script>
@@ -144,7 +144,7 @@ function trim() {                                                          /* st
   put(); return el('div', { class: 'trim' }, strip, el('label', {}, T.from6, o1, a), el('label', {}, T.len6, o2, b));
 }
 async function choose(f) {
-  S.picBad = false; S.vid = S.img = null; const video = /^video\//.test(f.type) || /\.(mp4|mov|m4v|webm|mkv)$/i.test(f.name || ''); S.load = video; draw();
+  S.file = f; S.picBad = false; S.vid = S.img = null; const video = /^video\//.test(f.type) || /\.(mp4|mov|m4v|webm|mkv)$/i.test(f.name || ''); S.load = video; draw();
   try { if (video) S.vid = await openVideo(f); else try { S.img = await createImageBitmap(f, { imageOrientation: 'from-image' }); } catch (e) { const i = new Image(); i.src = URL.createObjectURL(f); await i.decode(); S.img = i; } } catch (e) { S.picBad = true; }
   S.load = false; if (!S.vid) picture(); draw(); if (S.vid) again();
 }
@@ -171,7 +171,7 @@ const V = [
       el('div', { class: 'lines' }, ...P.map((x, i) => { const n = el('input', { value: x, maxlength: 40, 'aria-label': i + 1, onfocus: () => { S.line = i; screen(); }, oninput: () => { P[i] = n.value; S.line = i; touch(); screen(); } }); return el('label', {}, i + 1, n); })), actions(nextBtn(true, t().next), backBtn())]; },
   () => { const box = (key, text) => { const c = el('input', { type: 'checkbox', onchange: () => { S[key] = c.checked; if (S.vid) again(); else { picture(); draw(true); } } }); c.checked = S[key]; return el('li', {}, el('label', {}, c, el('span', {}, text))); };
     const some = S.img || S.vid, i = S.vid ? el('div', { class: 'msg', id: 'vinfo', role: 'status' }) : null; if (i) setTimeout(info); return [drop(choose, t().pick6, 'image/*,video/*'), S.load ? msg('', t().wait6) : S.picBad ? msg('bad', t().bad6) : null, S.vid ? trim() : null, some ? el('ul', { class: 'tick', style: 'margin-top:10px' }, box('whole', t().whole6), box('sup', t().sup6)) : null, i,
-      actions(nextBtn(true, t().next), some ? el('button', { class: 'btn plain', onclick: () => { S.img = S.vid = null; picture(); draw(); } }, t().ours6) : null, backBtn())]; },
+      actions(nextBtn(true, t().next), some ? el('button', { class: 'btn plain', onclick: () => { S.img = S.vid = S.file = null; picture(); draw(); } }, t().ours6) : null, backBtn())]; },
   () => [S.stockOk !== true ? msg('bad', t().need6) : null, S.err ? msg('bad', t().err6) : S.made ? msg('ok', t().done6) : null,
     actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
   () => [S.model === 1 ? msg('try', t().b1) : null, ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
@@ -195,7 +195,7 @@ async function make() {
 
 /* ---- what the camera shows ---- */
 const menu = (rows, sel) => el('div', { class: 'menu' }, ...rows.flatMap(([k, v], i) => [el('div', { class: i === sel ? 'k s' : 'k' }, k), el('div', { class: v ? 'v' : '' }, v || '')]));
-const centre = (...c) => el('div', { class: 'scr-c' }, ...c);
+const centre = (...c) => el('div', { class: 'scr-c' }, ...c.map(x => typeof x === 'string' ? el('span', {}, x) : x));
 const sign = ok => { const e = el('span', { class: 'sign' }); e.innerHTML = '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="' + (ok ? '#1fae5a' : '#e0323c') + '"/><path d="' + (ok ? 'M18 33l10 10 19-21' : 'M21 21l22 22M43 21 21 43') + '" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'; return e; };       /* green tick or red cross */
 const bar = p => { const b = el('b'); b.style.width = p + '%'; return el('div', { class: 'bar' }, b); };
 const n = id => (S.ticks[id] || []).filter(Boolean).length;
@@ -221,14 +221,25 @@ const news = T => { const e = (v, x) => el('p', {}, el('b', {}, v), ' ', x), [a,
 const CHECK = '<svg class="tk" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.500 8.500l4 4 7-8.500"/></svg>';
 const ICONS = ['<rect x="2.500" y="5.500" width="19" height="13" rx="2"/><path d="M6 9h9v6H6zM18.500 9v3"/>', '<path d="M6 3h8l4 4v14H6zM12 9.500v7m-3-3 3 3 3-3"/>', '<circle cx="10.500" cy="10.500" r="7"/><path d="m7.500 10.500 2.200 2.200 3.800-4M15.700 15.700 21 21"/>', '<rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4m4-4v4m-4 10v4m4-4v4M3 10h4m-4 4h4m10-4h4m-4 4h4"/>', '<path d="M6 7V4.500h12V7M12 4.500v10M9.500 14.500h5M4 19.500h16"/>', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>', '<path d="M12 3v5m0 8v5M3 12h5m8 0h5M6 6l3 3m6 6 3 3M18 6l-3 3m-6 6-3 3"/>', '<path d="M13 2.500 5 14h6l-1 7.500L19 10h-6z"/>', '<circle cx="12" cy="12" r="9"/><path d="m8 12.300 3 3 5-6"/>'].map(x => '<svg viewBox="0 0 24 24" aria-hidden="true">' + x + '</svg>');
 function draw(light) {
-  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi; $('ldemo').textContent = T.demo; $('ldemo').href = 'demo.html?lang=' + S.lang;
+  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi; $('kofih').textContent = T.kofih; $('kofip').textContent = T.kofip; $('coffee').hidden = S.step === 8; $('ldemo').textContent = T.demo; $('ldemo').href = $('tdemo').href = 'demo.html?lang=' + S.lang; $('tdemo').lastElementChild.textContent = T.demo;
   $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); b.insertAdjacentHTML('afterbegin', ICONS[i]); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
   const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
   $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();
   screen();
 }
 for (const l in TX) $('lang').append(el('button', { lang: l, type: 'button', onclick: () => { S.lang = l; if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); } }, TX[l].name));
-draw();
+/* ---- to the demo and back: everything that is filled in waits in this browser and is deleted as soon as it was read ---- */
+const DB = f => new Promise((ok, no) => { const r = indexedDB.open('mpfx', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = no; r.onsuccess = () => { try { const x = r.result.transaction('s', 'readwrite'), q = f(x.objectStore('s')); x.oncomplete = () => { r.result.close(); ok(q && q.result); }; x.onerror = x.onabort = no; } catch (e) { r.result.close(); no(e); } }; });
+const HOLD = ['step', 'done', 'ticks', 'dump', 'dumpOk', 'stock', 'stockOk', 'made', 'model', 'from', 'whole', 'sup', 'file', 'set'];
+for (const i of ['ldemo', 'tdemo']) $(i).addEventListener('click', async e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || (!S.step && S.model == null)) return; e.preventDefault(); const h = $(i).href, o = {}; for (const k of HOLD) o[k] = S[k]; if (o.dumpOk === 'wait') o.dump = o.dumpOk = null; if (o.stockOk === 'wait') o.stock = o.stockOk = null; if (S.vid) o.cut = [S.vid.from, S.vid.len];
+  try { await Promise.race([DB(s => s.put(o, 'state')), sleep(3000)]); sessionStorage.setItem('mpfx-back', '1'); } catch (x) { console.warn(x); } location.href = h;
+});
+async function comeBack() {
+  let was = null; try { was = sessionStorage.getItem('mpfx-back'); sessionStorage.removeItem('mpfx-back'); const o = was ? await DB(s => s.get('state')) : null; DB(s => s.clear()).catch(() => { }); if (!o) return; if (!LINK && TX[mem.lang]) S.lang = mem.lang; const cut = o.cut; delete o.cut; Object.assign(S, o); draw(); if (S.file) { await choose(S.file); if (cut && S.vid) { [S.vid.from, S.vid.len] = cut; draw(); again(); } } } catch (e) { console.warn(e); }
+}
+draw(); comeBack();
+addEventListener('pageshow', e => { if (e.persisted) { try { sessionStorage.removeItem('mpfx-back'); const l = JSON.parse(localStorage.getItem('mpfx') || '{}').lang; if (TX[l] && l !== S.lang) { S.lang = l; draw(); } } catch (x) { } DB(s => s.clear()).catch(() => { }); } });
 </script>
 </body>
 </html>
