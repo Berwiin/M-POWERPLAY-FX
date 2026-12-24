@@ -101,3 +101,11 @@ fr: 'MA VIDÉO|ÉTÉ 1994|VACANCES|NOËL|ANNIVERSAIRE|MARIAGE|EN BALADE|À LA ME
 pl: 'MÓJ FILM|LATO 1994|WAKACJE|BOŻE NARODZENIE|URODZINY|ŚLUB|WYCIECZKA|NAD MORZEM|W GÓRACH|W DOMU|RODZINA|PRZYJACIELE|FESTIWAL|KONCERT|IMPREZA|ZIMA|WIOSNA|JESIEŃ|NOC|PORANEK|DZIEŃ PIERWSZY|DZIEŃ DRUGI|DZIEŃ TRZECI|POCZĄTEK|KONIEC|STO LAT|LETNIA KASETA|BRAK SYGNAŁU|TYMCZASEM...|CIĄG DALSZY NASTĄPI',
 zh: '我的视频|1994年夏天|假期|圣诞节|生日|婚礼|旅行|海边|山里|在家|家人|朋友|音乐节|演唱会|聚会|冬天|春天|秋天|夜晚|早晨|第一天|第二天|第三天|开始|剧终|生日快乐|夏日磁带|无信号|与此同时……|未完待续'
 };
+/* the button for the language, used by the guide and the demo. pick(language) is called after a choice, the result shows which one is on */
+window.langMenu = (host, pick) => {
+  const now = document.createElement('button'), list = document.createElement('div'), name = document.createElement('span'), show = on => { list.hidden = !on; now.setAttribute('aria-expanded', String(on)); if (on) (list.querySelector('[aria-pressed=true]') || list.firstChild).focus(); };
+  now.type = 'button'; now.className = 'lang-now'; now.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.600 2.600 3.800 5.600 3.800 9s-1.200 6.400-3.800 9c-2.600-2.600-3.800-5.600-3.800-9S9.400 5.600 12 3z"/></svg>'; now.append(name); now.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 5.500 5 5 5-5"/></svg>'); list.className = 'lang-list';
+  for (const l in TX) { const b = document.createElement('button'); b.type = 'button'; b.lang = l; b.textContent = TX[l].name; b.onclick = () => { show(false); now.focus(); pick(l); }; list.append(b); }
+  now.onclick = () => show(list.hidden); addEventListener('pointerdown', e => { if (!host.contains(e.target)) show(false); }); host.addEventListener('keydown', e => { if (list.hidden) return; const a = [...list.children], i = a.indexOf(document.activeElement), d = { ArrowDown: 2, ArrowUp: -2, ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (e.key === 'Escape') { show(false); now.focus(); } else if (d) (a[i + d] || a[i]).focus(); else return; e.preventDefault(); e.stopPropagation(); });
+  host.append(now, list); show(false); return l => { name.textContent = TX[l].name; now.setAttribute('aria-label', 'Language: ' + TX[l].name); for (const b of list.children) b.setAttribute('aria-pressed', String(b.lang === l)); };
+};

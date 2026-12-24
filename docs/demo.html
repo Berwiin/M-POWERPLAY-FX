@@ -29,7 +29,7 @@ footer { display: flex; flex-wrap: wrap; gap: 10px 40px; justify-content: space-
 </head>
 <body>
 <div class="page">
-  <div class="top"><a class="btn" id="back" href="index.html"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg><span></span></a></div>
+  <div class="top"><a class="way g" id="back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5.500 4.500 12l6.500 6.500"/></svg><span></span></a></div>
   <header><a href="index.html" id="home"><img src="web/mark.webp" width="424" height="160" alt="M-POWERPLAY-FX"></a><div><h1 id="head"></h1><p id="lead"></p></div><div id="lang" role="group" aria-label="Language"></div></header>
   <div class="stage">
     <main class="work">
@@ -101,12 +101,12 @@ hold($('kl'), 1, 6); hold($('kr'), 2, 7); $('kok').onclick = () => key(3); $('kb
 addEventListener('keydown', e => { if (e.ctrlKey || e.metaKey || e.altKey) return; const k = { ArrowLeft: 1, ArrowUp: 1, ArrowRight: 2, ArrowDown: 2, Enter: 3, ' ': 3, Escape: 4, Backspace: 4, r: 5, R: 5 }[e.key]; if (!k || (k === 3 && document.activeElement && document.activeElement !== lcd && document.activeElement !== sideC && /^(BUTTON|A)$/.test(document.activeElement.tagName))) return; e.preventDefault(); key(k); });
 
 function words() {
-  const D = T(); document.documentElement.lang = lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', String(b.lang === lang)); $('head').textContent = D.head; $('lead').textContent = D.lead; $('kback').textContent = D.menu; $('tip').textContent = $('tip2').textContent = $('tip3').textContent = D.tip; pull(out); $('hclips').textContent = D.clips; $('hhow').textContent = D.how; $('get').textContent = D.get; $('priv').textContent = D.priv; $('lsrc').textContent = TX[lang].source; $('lkofi').textContent = TX[lang].kofi; $('kofih').textContent = TX[lang].kofih; $('kofip').textContent = TX[lang].kofip; $('back').lastElementChild.textContent = D.back; $('back').href = $('get').href = $('home').href = 'index.html?lang=' + lang; lcd.setAttribute('aria-label', D.head); sideC.setAttribute('aria-label', D.menu);
+  const D = T(); document.documentElement.lang = lang; setLang(lang); $('head').textContent = D.head; $('lead').textContent = D.lead; $('kback').textContent = D.menu; $('tip').textContent = $('tip2').textContent = $('tip3').textContent = D.tip; pull(out); $('hclips').textContent = D.clips; $('hhow').textContent = D.how; $('get').textContent = D.get; $('priv').textContent = D.priv; $('lsrc').textContent = TX[lang].source; $('lkofi').textContent = TX[lang].kofi; $('kofih').textContent = TX[lang].kofih; $('kofip').textContent = TX[lang].kofip; $('back').lastElementChild.textContent = D.back; $('back').href = $('get').href = $('home').href = 'index.html?lang=' + lang; lcd.setAttribute('aria-label', D.head); sideC.setAttribute('aria-label', D.menu);
   $('kl').setAttribute('aria-label', D.k[1][0] + ' <'); $('kr').setAttribute('aria-label', D.k[1][0] + ' >'); $('kok').setAttribute('aria-label', D.k[2][0]);
   $('how').replaceChildren(...D.k.flatMap(([a, b]) => { const x = document.createElement('dt'), y = document.createElement('dd'); x.textContent = a; y.textContent = b; return [x, y]; }));
   $('clips').replaceChildren(...[...D.c, D.cam].map((n, i) => { const li = document.createElement('li'), b = document.createElement('button'), s = document.createElement('span'); b.type = 'button'; b.innerHTML = i < 5 ? '<img src="web/demo-' + CLIPS[i] + '.jpg" alt="" width="160" height="120">' : '<span class="own"><svg viewBox="0 0 24 24"><rect x="2.500" y="6" width="13" height="12" rx="2"/><path d="m15.500 10.500 6-3v9l-6-3z"/></svg></span>'; s.textContent = n; b.append(s); b.onclick = () => pick(i); li.append(b); return li; })); marks();
 }
-for (const l of L) { const b = document.createElement('button'); b.type = 'button'; b.lang = l; b.textContent = TX[l].name; b.onclick = () => { lang = l; mem.lang = l; try { localStorage.setItem('mpfx', JSON.stringify(mem)); } catch (e) { } words(); if (E) E.language(L.indexOf(l)); }; $('lang').append(b); }
+const setLang = langMenu($('lang'), l => { lang = l; mem.lang = l; try { localStorage.setItem('mpfx', JSON.stringify(mem)); } catch (e) { } words(); if (E) E.language(L.indexOf(l)); });
 words(); source(0);
 (async () => {
   note(T().load); try {

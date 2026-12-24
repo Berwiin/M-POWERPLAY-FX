@@ -50,7 +50,7 @@ footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 3
 </head>
 <body>
 <div class="page">
-  <div class="top" style="justify-content:flex-end"><a class="btn" id="tdemo" href="demo.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3v16l4.500-4 3 6.500 3-1.400-3-6.300 6-.4z" fill="currentColor"/></svg><span></span></a></div>
+  <div class="top r"><a class="way" id="tdemo" href="demo.html"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5.500 19.500 12 13 18.500"/></svg></a></div>
   <header><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="web/mark.webp" width="424" height="160" alt="M-POWERPLAY-FX"></a><div><h1 id="head"></h1><p id="lead"></p></div><div id="lang" role="group" aria-label="Language"></div></header>
   <div class="grid">
     <nav><ol id="steps"></ol></nav>
@@ -107,7 +107,7 @@ const CV = el('canvas', { width: 400, height: 300 }), ART = el('canvas'), sleep 
 function fit(c, i, w, h, iw, ih) {                                          /* draws a picture into w x h like the camera will show it */
   c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }), k = (S.whole ? Math.min : Math.max)(w / iw, h / ih), x = iw * k, y = ih * k;
   g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.imageSmoothingQuality = 'high'; g.drawImage(i, (w - x) / 2, (h - y) / 2, x, y);
-  if (S.sup) { const z = w / 400; g.font = '600 ' + 17 * z + 'px Saira, Verdana, sans-serif'; g.textAlign = 'right'; g.shadowColor = '#000'; g.shadowBlur = 5 * z; g.fillStyle = '#fff'; for (let n = 0; n < 2; n++) g.fillText("don't forget to support me", w - 11 * z, h - 14 * z); g.shadowBlur = 0; }
+  if (S.sup) { const z = w / 400; g.font = '600 ' + 17 * z + 'px Saira, Verdana, sans-serif'; g.textAlign = 'center'; g.shadowColor = '#000'; g.shadowBlur = 5 * z; g.fillStyle = '#fff'; for (let n = 0; n < 2; n++) g.fillText("don't forget to support me", w / 2, h - 14 * z); g.shadowBlur = 0; }
   return g.getImageData(0, 0, w, h).data;
 }
 function picture() { S.made = null; S.pic = S.img ? fit(CV, S.img, 400, 300, S.img.width, S.img.height) : null; }
@@ -220,14 +220,15 @@ let wt = 0; $('side').addEventListener('wheel', e => { e.preventDefault(); if (D
 const news = T => { const e = (v, x) => el('p', {}, el('b', {}, v), ' ', x), [a, ...z] = T.chv, V = ['v0.11', 'v0.10', 'v0.9', 'v0.8', 'v0.7', 'v0.6', 'v0.5']; return [el('h3', { id: 'newsh' }, T.ch), e(V[0], a), el('details', {}, el('summary', {}, T.chOld), ...z.map((x, i) => e(V[i + 1], x)), el('p', {}, el('a', { href: REPO + '/blob/main/CHANGELOG.md' }, T.chAll)))]; };
 const CHECK = '<svg class="tk" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.500 8.500l4 4 7-8.500"/></svg>';
 const ICONS = ['<rect x="2.500" y="5.500" width="19" height="13" rx="2"/><path d="M6 9h9v6H6zM18.500 9v3"/>', '<path d="M6 3h8l4 4v14H6zM12 9.500v7m-3-3 3 3 3-3"/>', '<circle cx="10.500" cy="10.500" r="7"/><path d="m7.500 10.500 2.200 2.200 3.800-4M15.700 15.700 21 21"/>', '<rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4m4-4v4m-4 10v4m4-4v4M3 10h4m-4 4h4m10-4h4m-4 4h4"/>', '<path d="M6 7V4.500h12V7M12 4.500v10M9.500 14.500h5M4 19.500h16"/>', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>', '<path d="M12 3v5m0 8v5M3 12h5m8 0h5M6 6l3 3m6 6 3 3M18 6l-3 3m-6 6-3 3"/>', '<path d="M13 2.500 5 14h6l-1 7.500L19 10h-6z"/>', '<circle cx="12" cy="12" r="9"/><path d="m8 12.300 3 3 5-6"/>'].map(x => '<svg viewBox="0 0 24 24" aria-hidden="true">' + x + '</svg>');
+let setLang;
 function draw(light) {
-  const T = t(); document.documentElement.lang = S.lang; for (const b of $('lang').children) b.setAttribute('aria-pressed', b.lang === S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi; $('kofih').textContent = T.kofih; $('kofip').textContent = T.kofip; $('coffee').hidden = S.step === 8; $('ldemo').textContent = T.demo; $('ldemo').href = $('tdemo').href = 'demo.html?lang=' + S.lang; $('tdemo').lastElementChild.textContent = T.demo;
+  const T = t(); document.documentElement.lang = S.lang; setLang(S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi; $('kofih').textContent = T.kofih; $('kofip').textContent = T.kofip; $('coffee').hidden = S.step === 8; $('ldemo').textContent = T.demo; $('ldemo').href = $('tdemo').href = 'demo.html?lang=' + S.lang; $('tdemo').firstElementChild.textContent = T.demo;
   $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); b.insertAdjacentHTML('afterbegin', ICONS[i]); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
   const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
   $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();
   screen();
 }
-for (const l in TX) $('lang').append(el('button', { lang: l, type: 'button', onclick: () => { S.lang = l; if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); } }, TX[l].name));
+setLang = langMenu($('lang'), l => { S.lang = l; if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); });
 /* ---- to the demo and back: everything that is filled in waits in this browser and is deleted as soon as it was read ---- */
 const DB = f => new Promise((ok, no) => { const r = indexedDB.open('mpfx', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = no; r.onsuccess = () => { try { const x = r.result.transaction('s', 'readwrite'), q = f(x.objectStore('s')); x.oncomplete = () => { r.result.close(); ok(q && q.result); }; x.onerror = x.onabort = no; } catch (e) { r.result.close(); no(e); } }; });
 const HOLD = ['step', 'done', 'ticks', 'dump', 'dumpOk', 'stock', 'stockOk', 'made', 'model', 'from', 'whole', 'sup', 'file', 'set'];
