@@ -11,7 +11,7 @@ Only what was added or fixed. The newest version is on top.
 * **Icon Guide** in General: every icon with its name, in the order of the alphabet.
 * A crossed out eye beside *Display*: these things are only on the screen, never in the video.
 * **More languages:** Japanese, Korean, Italian and Portuguese in the web guide, the demo and the README. For the PowerPlay you add them in the guide. The guide also sets the language it speaks after switching on.
-* **Web guide:** titles in two columns of 15 lines, or your own set. A page for the way back to the original firmware. It takes the ZIP file of the maker and remembers the original in your browser.
+* **Web guide:** titles in two columns of 15 lines, or your own set. A page for the way back to the original firmware. It takes the ZIP file of the maker and remembers the original in your browser. The small screen shows a moving clip, five of them to choose from.
 
 **Better**
 * The newest videos are at the top of the list.

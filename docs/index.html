@@ -44,6 +44,8 @@ aside { position: sticky; top: 20px; }
 /* step 1 shows the menu of the original firmware */
 .menu { position: absolute; left: 8%; top: 12%; width: 84%; display: grid; grid-template-columns: 1fr 1fr; } .menu div { height: 28px; line-height: 28px; text-align: center; white-space: nowrap; overflow: hidden; } .menu .k { background: linear-gradient(#12306f, #3c6fd4); border-bottom: 1px solid #0b1d47; } .menu .s { background: #eadb2c; color: #111; } .menu .v { background: #202227e0; border-bottom: 1px solid #000; }
 .ttl { position: absolute; left: 0; right: 0; bottom: 8%; text-align: center; font-size: 27px; line-height: 1.1; text-shadow: 2px 2px 0 #000a; padding: 0 12px; } .name { position: absolute; left: 0; right: 0; bottom: 5%; text-align: center; font-weight: 700; text-shadow: 1px 1px 2px #000, 0 0 6px #000; font-size: 18px; }
+.film, .film video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; } .film video { object-fit: cover; opacity: 0; } .film video.on { opacity: 1; } .film { background: center / cover no-repeat; }
+.clips5 { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 62px)); justify-content: center; gap: 8px; margin: 16px 0 0; padding: 0; } .clips5[hidden] { display: none; } .clips5 button { display: block; width: 100%; padding: 3px; border: 0; border-radius: 6px; background: var(--row); } .clips5 button:hover { background: #3a4657; } .clips5 button[aria-pressed=true] { background: var(--sel); } .clips5 img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; }
 .knob { display: flex; align-items: center; justify-content: center; margin-top: 16px; gap: 14px; } .try-it { text-align: center; margin: 18px 0 0; }
 footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 34px; align-items: start; } #news { background: var(--rail); border-radius: 8px; padding: 16px 20px; } #news h3 { margin: 0 0 8px; font-size: 19px; font-weight: 600; color: var(--head); } #news b { color: #fff; } #news summary { cursor: pointer; margin-bottom: 8px; width: fit-content; } #news summary:hover { color: #fff; }
 @media (max-width: 1180px) { .grid { grid-template-columns: 252px minmax(0, 1fr); } aside { grid-column: 2; grid-row: 1; position: static; max-width: 480px; margin: 0 auto; width: 100%; } nav { grid-row: 1 / span 2; } footer { grid-template-columns: 1fr; } }
@@ -61,7 +63,7 @@ footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 3
   <div class="grid">
     <nav><ol id="steps"></ol><ol id="return"></ol></nav>
     <main id="main" class="panel" tabindex="-1"></main>
-    <aside id="side"><div class="cam"><div class="screen" id="screen"></div><img class="dev" src="web/device.webp" width="1000" height="637" alt="PowerPlay"></div><div class="knob"><button class="turn" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="wheel" id="wheel" aria-label="Wheel"></button><button class="turn" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><p class="try-it"><a class="btn" id="ldemo" href="demo.html"></a></p></aside>
+    <aside id="side"><div class="cam"><div class="screen" id="screen"></div><img class="dev" src="web/device.webp" width="1000" height="637" alt="PowerPlay"></div><div class="knob"><button class="turn" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="wheel" id="wheel" aria-label="Wheel"></button><button class="turn" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><ul class="clips5" id="clips"></ul><p class="try-it"><a class="btn" id="ldemo" href="demo.html"></a></p></aside>
   </div>
   <footer><div><p id="risk"></p><p><a id="lsrc" href="https://github.com/Berwiin/M-POWERPLAY-FX"></a></p><div class="coffee foot" id="coffee"><a class="qr" href="https://ko-fi.com/martinfilip" target="_blank" rel="noopener"><img src="web/kofi-qr.svg" alt="QR ko-fi.com/martinfilip" width="112" height="112"></a><p><span><strong id="kofih"></strong><span id="kofip"></span></span></p><a class="btn go" id="lkofi" href="https://ko-fi.com/martinfilip" target="_blank" rel="noopener"></a></div></div><section id="news" aria-labelledby="newsh"></section></footer>
 </div>
@@ -77,7 +79,7 @@ const CJK = { ja: '"Hiragino Sans", "Yu Gothic", Meiryo, "PingFang SC"', ko: '"A
 const FONTS = ['800 %px "Arial Black", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '600 %px Verdana, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '700 %px Georgia, "Times New Roman", "Songti SC", SimSun, serif', '700 %px "Courier New", Courier, "PingFang SC", "Microsoft YaHei", monospace', '700 %px "Bradley Hand", "Segoe Print", "Ink Free", "Comic Sans MS", "Kaiti SC", KaiTi, cursive', '700 %px Impact, "Haettenschweiler", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif'];
 let mem = {}; try { mem = JSON.parse(localStorage.getItem('mpfx') || '{}'); } catch (e) { }
 const LINK = (location.search.match(/[?&]lang=(\w\w)/) || [])[1];        /* English first, a link or an earlier choice decides */
-const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(10).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, model: null, font: mem.font || 0, texts: mem.texts || {}, sets: Array.isArray(mem.sets) && mem.sets.length === 2 ? mem.sets : null, set: 0, line: 0, fx: 0, from: false, img: null, whole: false, langs: [], first: null, pic: null, picBad: false, vid: null };
+const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(10).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, model: null, font: mem.font || 0, texts: mem.texts || {}, sets: Array.isArray(mem.sets) && mem.sets.length === 2 ? mem.sets : null, set: 0, line: 0, fx: 0, from: false, img: null, whole: false, langs: [], first: null, pic: null, picBad: false, vid: null, clip: 0 };
 if (!TX[S.lang]) S.lang = 'en';
 const t = () => TX[S.lang], keep = () => { try { localStorage.setItem('mpfx', JSON.stringify({ lang: S.lang, font: S.font, texts: S.texts, sets: S.chosen ? S.sets : null })); } catch (e) { } };
 /* titles: two languages, changed ones are kept for every language. own0, own1: written by the owner */
@@ -231,8 +233,20 @@ const centre = (...c) => el('div', { class: 'scr-c' }, ...c.map(x => typeof x ==
 const sign = ok => { const e = el('span', { class: 'sign' }); e.innerHTML = '<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="' + (ok ? '#1fae5a' : '#e0323c') + '"/><path d="' + (ok ? 'M18 33l10 10 19-21' : 'M21 21l22 22M43 21 21 43') + '" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>'; return e; };       /* green tick or red cross */
 const bar = p => { const b = el('b'); b.style.width = p + '%'; return el('div', { class: 'bar' }, b); };
 const n = id => (S.ticks[id] || []).filter(Boolean).length;
+/* our five clips behind the menu, the same ones as in the demo. Two players take turns, so the end and the start meet without a gap */
+const NAMES = ['drift', 'skate', 'balloon', 'city', 'train'], calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const PL = [0, 1].map(() => { const v = el('video', { preload: 'auto', playsinline: '', muted: '', 'aria-hidden': 'true', tabindex: '-1' }); v.muted = true; v.playsInline = true; return v; }), FILM = el('div', { class: 'film' }, ...PL); let cur = 0, clip = -1, still = calm, looping = false;
+const roll = () => { if (!still && FILM.isConnected) PL[cur].play().catch(() => { }); };
+function film() {
+  if (clip !== S.clip) { clip = S.clip; cur = 0; FILM.style.backgroundImage = 'url(web/demo-' + NAMES[clip] + '.jpg)'; for (const v of PL) { v.className = ''; v.src = 'web/demo-' + NAMES[clip] + '.mp4'; v.load(); } PL[0].onplaying = PL[1].onplaying = e => { if (e.target === PL[cur]) { e.target.className = 'on'; PL[1 - cur].className = ''; } }; }
+  if (!looping) { looping = true; requestAnimationFrame(function f() { if (!FILM.isConnected) { looping = false; PL.forEach(v => v.pause()); return; } const v = PL[cur], n = PL[1 - cur];
+    if (v.ended || !v.paused && v.duration - v.currentTime < .03) { if (n.readyState < 2) { v.currentTime = 0; roll(); } else { cur = 1 - cur; n.className = 'on'; v.className = ''; roll(); v.pause(); v.currentTime = 0; } } requestAnimationFrame(f); }); }
+}
+NAMES.forEach((x, i) => $('clips').append(el('li', {}, el('button', { type: 'button', onclick: () => { S.clip = i; still = false; keep(); screen(); } }, el('img', { src: 'web/demo-' + x + '.jpg', alt: '', width: 160, height: 120 })))));
+addEventListener('pointerdown', () => { if (PL[cur].paused) roll(); });                      /* phones that save power only start a video after a touch */
+document.addEventListener('visibilitychange', () => { if (!document.hidden) roll(); });
 function screen() {
-  const s = S.step, live = () => el('img', { src: 'web/plain.jpg', alt: '' }); let c;
+  const s = S.step, live = () => { film(); return FILM; }; let c;
   if (s === 0) c = [live(), menu([['Clock Setup'], ['Beep', 'Off'], ['Reset'], ['Firmware Version', '2.0032.01']], 3)];
   else if (s === 1) c = [n('b') > 2 ? centre(el('i', {}, 'D'), 'Dump NOR to SD OK') : n('b') === 2 ? centre('Dump NOR to SD', bar(60)) : centre('SD', '32 GB, FAT32')];
   else if (s === 2) c = [S.dumpOk === true ? centre(sign(1), 'DumpNor2SD.bin') : S.dumpOk === false || S.dumpOk === 'size' ? centre(sign(0), 'DumpNor2SD.bin') : centre('DumpNor2SD.bin', S.dumpOk === 'wait' ? bar(50) : '')];
@@ -243,7 +257,8 @@ function screen() {
   else if (s === 7) c = [live(), centre(S.busy ? bar(70) : S.made ? el('i', {}, 'OK') : '')];
   else if (s === 8 || s === BACK) c = [n(s === BACK ? 'r' : 'f') >= 3 ? el('img', { src: FX[0][1], alt: '' }) : centre('Write ARM Firmware', bar([4, 12, 35][n(s === BACK ? 'r' : 'f')]))];
   else c = [el('img', { src: FX[S.fx][1], alt: fxn() }), el('div', { class: 'name' }, fxn())];
-  $('screen').replaceChildren(...c);
+  const box = $('screen'); if (c[0] === FILM && box.firstChild === FILM) { while (box.childNodes.length > 1) box.lastChild.remove(); box.append(...c.slice(1)); } else box.replaceChildren(...c); roll();
+  $('clips').hidden = c[0] !== FILM; [...$('clips').querySelectorAll('button')].forEach((b, i) => { b.setAttribute('aria-pressed', i === S.clip); b.title = CLIPS[S.lang][i]; b.setAttribute('aria-label', CLIPS[S.lang][i]); });
 }
 const fxn = () => t().fxn.split('|')[S.fx];
 function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.setProperty('--r', (parseInt($('wheel').style.getPropertyValue('--r') || 0) + 14 * d) + 'px'); if (S.step !== 9) { $('screen').replaceChildren(el('img', { src: FX[S.fx][1], alt: '' }), el('div', { class: 'name' }, fxn())); } else screen(); }
@@ -265,7 +280,7 @@ function draw(light) {
 setLang = langMenu($('lang'), l => { S.lang = l; if (!S.langsSet) S.langs = EXTRA.includes(l) ? [l] : []; if (!S.langsSet && S.langs.length) packs().catch(() => { }); if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); });
 /* ---- to the demo and back: everything that is filled in waits in this browser and is deleted as soon as it was read ---- */
 const DB = f => new Promise((ok, no) => { const r = indexedDB.open('mpfx', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = no; r.onsuccess = () => { try { const x = r.result.transaction('s', 'readwrite'), q = f(x.objectStore('s')); x.oncomplete = () => { r.result.close(); ok(q && q.result); }; x.onerror = x.onabort = no; } catch (e) { r.result.close(); no(e); } }; });
-const HOLD = ['step', 'done', 'ticks', 'dump', 'dumpOk', 'stock', 'stockOk', 'made', 'model', 'from', 'whole', 'file', 'set', 'langs', 'langsSet', 'first'];
+const HOLD = ['step', 'done', 'ticks', 'dump', 'dumpOk', 'stock', 'stockOk', 'made', 'model', 'from', 'whole', 'file', 'set', 'langs', 'langsSet', 'first', 'clip'];
 for (const i of ['ldemo', 'tdemo']) $(i).addEventListener('click', async e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey || (!S.step && S.model == null)) return; e.preventDefault(); const h = $(i).href, o = {}; for (const k of HOLD) o[k] = S[k]; if (o.dumpOk === 'wait') o.dump = o.dumpOk = null; if (o.stockOk === 'wait') o.stock = o.stockOk = null; if (S.vid) o.cut = [S.vid.from, S.vid.len];
   try { await Promise.race([DB(s => s.put(o, 'state')), sleep(3000)]); sessionStorage.setItem('mpfx-back', '1'); } catch (x) { console.warn(x); } location.href = h;
