@@ -2,6 +2,30 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v1.0.0 (27 December 2026)
+
+**New**
+* **Effects page:** five places side by side. Press one and effect, style and strength unfold below it, then the place shows the icon of the effect. The big red *Turn All Off* is at the end.
+* **Bounce Fix:** the two halves of every TV picture are put to the same height, so nothing trembles up and down. It is in Recording and on from the start.
+* **Sound level at the side:** at the bottom, at the top, or standing on the left or right. It never covers the histogram.
+* **Icon Guide** in General: every icon with its name, in the order of the alphabet.
+* A crossed out eye beside *Display*: these things are only on the screen, never in the video.
+* **More languages:** Japanese, Korean, Italian and Portuguese in the web guide, the demo and the README. For the PowerPlay you add them in the guide. The guide also sets the language it speaks after switching on.
+* **Web guide:** titles in two columns of 15 lines, or your own set. A page for the way back to the original firmware. It takes the ZIP file of the maker and remembers the original in your browser.
+
+**Better**
+* The newest videos are at the top of the list.
+* *Frame Rate* also says NTSC and PAL.
+* *Beep During REC* says what it does: a beep after 1, 5 or 10 minutes, so you know it is still recording.
+* The QR codes are easier to scan, with our M in the middle.
+* The start show ends with a line about support in your language, also over your own picture or video.
+* **Demo:** the drifting car is first, all clips run in a loop without a jump, the lever at the side can be clicked in every direction, a green back button is on the case.
+
+**Fixed**
+* The start show was cut off right after switching on. A message about the battery was taken for a button.
+* The bar and the time in the player flickered.
+* The demo flickered and got slow in Safari on a Mac when the menu was pulled out.
+
 ## v0.11 (24 December 2026)
 
 **New**

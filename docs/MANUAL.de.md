@@ -3,7 +3,7 @@
 <b>Wähle deine Sprache:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 0.10 läuft auf einem echten weißen PowerPlay.** Version 0.11 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
+> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 0.11 läuft auf einem echten weißen PowerPlay.** Version 1.0.0 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du machst das auf eigenes Risiko. Keine Verbindung zu ImmersionRC.
@@ -110,7 +110,8 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 ## 4. Geänderte Firmware erzeugen
 
 1. Schritt zur originalen Firmware: Zieh die originale `powerplay.bin` v2.0032.01 hinein. Meldet die Seite eine andere Datei, hast du eine andere Version oder eine geänderte. Geht der Download nicht, klick auf **Meine Sicherung verwenden**: Deine Sicherung aus Kapitel 2 enthält dieselbe Firmware und die Anleitung nimmt sie daraus.
-2. Schritt zu den Titeln: zwei Sprachen mit je 30 Zeilen. Wähle die Sprachen, ändere die Zeilen, wähle die Schrift oder lass alles so. Am Gerät wechselst du die Sprache oben in der Titelliste.
+2. Schritt **Menüsprache**: Sieben Sprachen sind immer dabei. Hak Japanisch, Koreanisch, Italienisch oder Portugiesisch an, wenn du sie auch willst, und wähle die Sprache nach dem Einschalten. Auch die Zeile unten auf dem Startbild benutzt sie.
+2. Schritt **Titel**: zwei Spalten, eine pro Sprache, mit je 15 Zeilen von oben nach unten. Wähle die Sprachen und ändere die Zeilen, oder nimm **Eigene** und schreib alle 15 selbst. Dann die Schrift, oder lass alles so. Am Gerät wechselst du die Sprache oben in der Titelliste.
 3. Schritt **Startbild**: was du nach dem Einschalten siehst. Behalte unsere Show mit dem Laser oder zieh ein eigenes Bild oder Video hinein. Ein Video darf 3 Sekunden haben: Schieb den Rahmen auf die gewünschte Stelle und stell die Länge ein. Die Anleitung macht es passend für den Speicher, kurze und ruhige Stellen sehen am besten aus.
 4. Letzter Schritt: ein Klick und die neue `powerplay.bin` wird gespeichert.
 
@@ -147,7 +148,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 1. Startet der PowerPlay und zeigt das Live-Bild?
 2. Nach einem Update stehen die Einstellungen auf Standard. Prüfe **Datum, Uhrzeit und Videoqualität**.
 3. Zuerst kommt die Startshow (jede Taste überspringt sie), dann das Livebild. Im Menü sind links acht Symbole und daneben die Zeilen. Öffnet sich das originale blaue Menü mit einer Zeile **FX: ...**, wurden die Effekte nicht geladen und das Gerät arbeitet wie das Original. Schick mir bitte diesen Text.
-4. **Stell deine Sprache ein:** letzter Reiter (Zahnrad), erste Zeile **Language → Deutsch**. Du kannst sie jederzeit ändern.
+4. **Deine Sprache:** Eingestellt ist die aus der Anleitung. Du kannst sie jederzeit im letzten Reiter (Zahnrad) ändern, Zeile **Language → Deutsch**.
 5. Fang mit etwas Leichtem an: *Effekt 1* → *Schwarzweiß*. Nimm einen kurzen Clip auf und spiel ihn ab. Dann probier die anderen.
 
 ### 5.4 Bedienung
@@ -190,13 +191,13 @@ In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bes
 | Reiter | Was drin ist |
 |---|---|
 | **Dateien** | deine Videos mit Vorschau: abspielen, sperren, löschen. Der Original-Player, alles löschen, formatieren, freier Platz |
-| **Effekte** | fünf Effekte übereinander, Stil und Stärke direkt darunter, automatischer Wechsel. Der rote Knopf am Ende schaltet alle Effekte aus |
+| **Effekte** | fünf Plätze nebeneinander für fünf Effekte übereinander. Drück einen Platz, und darunter klappen Effekt, Stil und Stärke auf, zurück schließt ihn und der Platz zeigt das Symbol. Darunter der automatische Wechsel und ein großer roter Knopf, der alle Effekte ausschaltet |
 | **Bild** | Farben, Helligkeit, Kontrast, Sättigung, Farbton von Grün bis Lila, Vignette in Schwarz oder Weiß, Zoom. Der rote Knopf am Ende stellt die Standardwerte her |
 | **Einblendungen** | Rahmen und sein Zoom, Bildschirm eines Fernsehers über allem, Zeichen im Bild, zufällige Störungen, Anfang und Ende eines Clips, Titel mit Stil und Position. Der rote Knopf am Ende schaltet alle aus |
-| **Aufnahme** | Modus, Qualität, Bitrate, 60P/50P oder 30P/25P, Cliplänge, Zeitraffer. Bitrate und Bildrate gelten ab der nächsten Aufnahme |
-| **Ton** | Tonaufnahme, Mikrofon in dB, Piepton beim Start und beim Stopp, Erinnerung bei der Aufnahme, Tastenton |
+| **Aufnahme** | Modus, Qualität, Bitrate, NTSC 60P / PAL 50P oder NTSC 30P / PAL 25P, gegen Springen, Cliplänge, Zeitraffer. Bitrate und Bildrate gelten ab der nächsten Aufnahme |
+| **Ton** | Tonaufnahme, Mikrofon in dB, Piepton beim Start und beim Stopp, alle paar Minuten ein Piep als Erinnerung, dass noch aufgenommen wird, Tastenton |
 | **Anzeige** | Symbole, Histogramm (auch in RGB), Tonpegel in dB, Platz für REC und Aufnahmezeit, Tempo-Info |
-| **Allgemein** | Sprache, Farben und Transparenz des Menüs, Rad, Effekte merken, Startshow, automatisches Ausschalten, Uhr, Version mit QR-Code, unterstütze mich, zurücksetzen |
+| **Allgemein** | Symbolerklärung, Sprache, Farben und Transparenz des Menüs, Rad, Effekte merken, Startshow, automatisches Ausschalten, Uhr, Version mit QR-Code, unterstütze mich, zurücksetzen |
 
 **Dateien.** Das neueste Video steht oben. Drück das Rad auf einem Video und wähle *Abspielen*, *Sperren* oder *Löschen*. Ein gesperrtes Video übersteht *Alle löschen*. Verlässt du den Player, bist du wieder in der Liste.
 
@@ -204,7 +205,11 @@ In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bes
 
 **Störungen.** Digitale Fehler oder Bandrauschen kommen von selbst und sehen jedes Mal anders aus. *Wie oft* reicht von wenigen Sekunden bis zu einigen Minuten, zum Beispiel alle 5 bis 15 s, und *Wie stark* ist ein Regler.
 
-**Histogramm und Tonpegel.** Links ist dunkel, rechts hell. Ein roter Balken ganz rechts bedeutet ausgebranntes Weiß, ganz links verlorenes Schwarz. Der Tonpegel hat die Skala eines Camcorders: Grün ist gut, Gelb laut, Rot zu viel.
+**Histogramm und Tonpegel.** Links ist dunkel, rechts hell. Ein roter Balken ganz rechts bedeutet ausgebranntes Weiß, ganz links verlorenes Schwarz. Der Tonpegel hat die Skala eines Camcorders: Grün ist gut, Gelb laut, Rot zu viel. Der Pegel kann unten, oben oder stehend links oder rechts sein und verdeckt nie das Histogramm.
+
+**Was ein Symbol bedeutet.** *Allgemein* → *Symbolerklärung* zeigt alle Symbole mit Namen in alphabetischer Reihenfolge. Das durchgestrichene Auge neben der Überschrift *Anzeige* sagt, dass alles in diesem Reiter nur auf dem Bildschirm steht und nie im Video.
+
+**Gegen Springen.** Eine analoge Kamera schickt jedes Bild in zwei Hälften, und eine davon gehört eine Zeile tiefer. Die Original-Firmware zeigt beide auf derselben Höhe, darum zittert alles auf und ab. *Aufnahme* → *Gegen Springen* findet heraus, welche Hälfte welche ist, und schiebt sie an ihren Platz. Es ist von Anfang an eingeschaltet und betrifft nur 60P / 50P.
 
 **Automatisches Ausschalten.** *Allgemein* → *Abschaltung*. Nach der gewählten Zeit ohne Kamerabild und ohne Taste schaltet sich der PowerPlay selbst aus. Zehn Sekunden vorher warnt er dich, während einer Aufnahme passiert es nie.
 
@@ -221,7 +226,7 @@ Zwölf Rezepte mit bewegten Bildern stehen auf der [Hauptseite](README.de.md).
 
 ## 6. Zurück zum Original
 
-Beide Wege werden genauso aufgespielt wie in Kapitel 5.
+Beide Wege werden genauso aufgespielt wie in Kapitel 5. Die Anleitung hat dafür eine Seite, **Zurück zum Original** unter dem letzten Schritt: Leg dein Backup dort ab, und sie speichert die fertige `powerplay.bin`.
 
 | Datei | Ergebnis |
 |---|---|

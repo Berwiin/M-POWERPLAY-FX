@@ -3,7 +3,7 @@
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 0.10 tourne sur un vrai PowerPlay blanc.** La 0.11 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 0.11 tourne sur un vrai PowerPlay blanc.** La 1.0.0 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -110,7 +110,8 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 ## 4. Crée le firmware modifié
 
 1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié. Si le téléchargement ne marche pas, clique sur **Utiliser ma sauvegarde** : ta sauvegarde du chapitre 2 contient le même firmware et le guide le prend là.
-2. Étape des titres : deux langues avec 30 lignes chacune. Choisis les langues, change les lignes, choisis la police ou laisse tout. Sur l’appareil tu changes de langue en haut de la liste des titres.
+2. Étape **Langue du menu** : sept langues sont toujours là. Coche le japonais, le coréen, l’italien ou le portugais si tu en veux aussi, et choisis la langue du PowerPlay à l’allumage. La ligne en bas de l’écran de démarrage l’utilise aussi.
+2. Étape **Titres** : deux colonnes, une par langue, avec 15 lignes de haut en bas. Choisis les langues et change les lignes, ou prends **Personnel** et écris les 15 toi-même. Puis la police, ou laisse tout. Sur l’appareil tu changes de langue en haut de la liste des titres.
 3. Étape **Démarrage** : ce que tu vois à l’allumage. Garde notre animation avec le laser, ou dépose ta propre image ou vidéo. Une vidéo peut durer 3 secondes : déplace le cadre sur le passage voulu et règle la durée. Le guide la fait tenir dans la mémoire tout seul, les passages courts et calmes sont les plus beaux.
 4. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
 
@@ -147,7 +148,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 1. Le PowerPlay démarre et montre l’image en direct ?
 2. Après une mise à jour, les réglages reviennent aux valeurs par défaut. Vérifie **la date, l’heure et la qualité vidéo**.
 3. D’abord vient l’animation de départ (n’importe quel bouton la passe), puis l’image en direct. Dans le menu il y a huit icônes à gauche et les lignes à côté. Si le menu bleu d’origine s’ouvre avec une ligne **FX: ...**, les effets ne se sont pas chargés et la caméra fonctionne comme l’originale. Envoie-moi ce texte, s’il te plaît.
-4. **Règle ta langue :** dernier onglet (l’engrenage), première ligne **Language → Français**. Tu peux la changer à tout moment.
+4. **Ta langue :** celle que tu as choisie dans le guide est déjà réglée. Tu peux la changer à tout moment dans le dernier onglet (l’engrenage), ligne **Language → Français**.
 5. Commence par quelque chose de léger : *Effet 1* → *Noir et blanc*. Enregistre un petit clip et regarde le. Essaie ensuite les autres.
 
 ### 5.4 Commandes
@@ -190,13 +191,13 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 | Onglet | Ce qu’il contient |
 |---|---|
 | **Fichiers** | tes vidéos avec aperçu : lire, verrouiller, supprimer. Le lecteur d’origine, tout supprimer, formater, espace libre |
-| **Effets** | cinq effets superposés, style et force juste en dessous de chacun, changement automatique. Le bouton rouge à la fin éteint tous les effets |
+| **Effets** | cinq places côte à côte pour cinq effets superposés. Appuie sur une place et son effet, son style et sa force s’ouvrent dessous, retour la ferme et la place montre l’icône. En dessous, le changement automatique et un grand bouton rouge qui éteint tous les effets |
 | **Image** | couleurs, luminosité, contraste, saturation, teinte du vert au violet, vignettage noir ou blanc, zoom. Le bouton rouge à la fin remet les valeurs par défaut |
 | **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip, titre avec style et position. Le bouton rouge à la fin les éteint tous |
-| **Enregistrer** | mode, qualité, débit, 60P/50P ou 30P/25P, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
-| **Son** | enregistrement du son, micro en dB, bip de début et de fin, rappel pendant l’enregistrement, bip des touches |
+| **Enregistrer** | mode, qualité, débit, NTSC 60P / PAL 50P ou NTSC 30P / PAL 25P, anti-sautillement, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
+| **Son** | enregistrement du son, micro en dB, bip de début et de fin, un bip toutes les quelques minutes pour rappeler que ça enregistre toujours, bip des touches |
 | **Affichage** | icônes, histogramme (aussi en RGB), niveau du son en dB, place de REC et de la durée, info vitesse |
-| **Général** | langue, couleurs et transparence du menu, molette, garder les effets, intro, arrêt automatique, horloge, version avec code QR, soutiens-moi, réinitialiser |
+| **Général** | sens des icônes, langue, couleurs et transparence du menu, molette, garder les effets, intro, arrêt automatique, horloge, version avec code QR, soutiens-moi, réinitialiser |
 
 **Fichiers.** La vidéo la plus récente est en haut. Appuie sur la molette et choisis *Lire*, *Verrouiller* ou *Supprimer*. Une vidéo verrouillée survit à *Tout supprimer*. En quittant le lecteur tu reviens à la liste.
 
@@ -204,7 +205,11 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 
 **Parasites.** Des défauts numériques ou du bruit de bande arrivent tout seuls, chaque fois différents. *Fréquence* va de quelques secondes à quelques minutes, par exemple toutes les 5 à 15 s, et *Force* est un curseur.
 
-**Histogramme et niveau du son.** À gauche le sombre, à droite le clair. Une barre rouge tout à droite signifie un blanc brûlé, tout à gauche un noir perdu. Le niveau du son a les repères d’un caméscope : vert c’est bien, jaune c’est fort, rouge c’est trop.
+**Histogramme et niveau du son.** À gauche le sombre, à droite le clair. Une barre rouge tout à droite signifie un blanc brûlé, tout à gauche un noir perdu. Le niveau du son a les repères d’un caméscope : vert c’est bien, jaune c’est fort, rouge c’est trop. Le niveau peut être en bas, en haut ou debout à gauche ou à droite, et il ne cache jamais l’histogramme.
+
+**Ce que veut dire une icône.** *Général* → *Sens des icônes* montre toutes les icônes avec leur nom par ordre alphabétique. L’œil barré à côté du titre *Affichage* dit que tout ce qui est dans cet onglet n’est que sur l’écran et jamais dans la vidéo.
+
+**Anti-sautillement.** Une caméra analogique envoie chaque image en deux moitiés, et l’une d’elles va une ligne plus bas. Le firmware d’origine montre les deux à la même hauteur, alors tout tremble de haut en bas. *Enregistrer* → *Anti-sautillement* trouve quelle moitié est laquelle et la remet à sa place. C’est activé d’office et ne concerne que 60P / 50P.
 
 **Arrêt automatique.** *Général* → *Arrêt auto*. Après le temps choisi sans image de caméra et sans bouton, le PowerPlay s’éteint tout seul. Il prévient dix secondes avant et ne le fait jamais pendant un enregistrement.
 
@@ -221,7 +226,7 @@ Douze recettes avec des images animées sont sur la [page principale](README.fr.
 
 ## 6. Revenir à l’état d’origine
 
-Les deux solutions s’installent exactement comme au chapitre 5.
+Les deux solutions s’installent exactement comme au chapitre 5. Le guide a une page pour ça, **Retour à l’original** sous la dernière étape : dépose ta sauvegarde et il enregistre le `powerplay.bin` prêt.
 
 | Fichier | Résultat |
 |---|---|

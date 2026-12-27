@@ -3,7 +3,7 @@
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 0.10 runs on a real white PowerPlay.** Version 0.11 passed all tests in the emulator, the device test is still to come.
+> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 0.11 runs on a real white PowerPlay.** Version 1.0.0 passed all tests in the emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -110,7 +110,8 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 ## 4. Make the modified firmware
 
 1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one. If the download does not work, click **Use my backup**: your backup from chapter 2 contains the same firmware and the guide takes it from there.
-2. Step **Titles**: two languages with 30 lines each. Choose the languages, change the lines, choose the lettering, or leave everything. On the device you change the language at the top of the title list.
+2. Step **Menu language**: seven languages are always inside. Tick Japanese, Korean, Italian or Portuguese when you want one of them too, and choose the language the PowerPlay speaks after switching on. The line at the bottom of the start screen uses it as well.
+2. Step **Titles**: two columns, one for each language, with 15 lines from top to bottom. Choose the languages and change the lines, or choose **Custom** and write all 15 yourself. Then the lettering, or leave everything. On the device you change the language at the top of the title list.
 3. Step **Start screen**: what you see when you switch the camera on. Keep our show with the laser, or drop your own picture or video there. A video may have 3 seconds: move the frame to the part you want and set the length. The guide makes it fit into the memory by itself, short and calm parts look best.
 4. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
 
@@ -147,7 +148,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 1. Does the PowerPlay start and show the live picture?
 2. Settings return to defaults after an update. Check **date, time and video quality**.
 3. First comes the start show (any button skips it), then the live picture. In the menu there are eight icons on the left and rows beside them. If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send me that text.
-4. **Set your language:** the last tab (the gear), first row **Language**. You can change it any time.
+4. **Your language:** the one you chose in the guide is already set. You can change it any time in the last tab (the gear), row **Language**.
 5. Start with something light: *Effect 1* → *B&W*. Record a short clip and play it back. Then try the others.
 
 ### 5.4 Controls
@@ -190,13 +191,13 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 | Tab | What is in it |
 |---|---|
 | **Files** | your videos with a preview: play, lock, delete. The original player, delete all, format, free space |
-| **Effects** | five effects on top of each other, with style and strength right below each, automatic changes. The red button at the end switches all effects off |
+| **Effects** | five places side by side for five effects on top of each other. Press a place and its effect, style and strength unfold below it, back closes it and the place shows the icon. Below them automatic changes, and a big red button that switches all effects off |
 | **Picture** | colours, brightness, contrast, saturation, tint from green to purple, vignette in black or white, zoom. The red button at the end brings back the default values |
 | **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture, random disturbance, start and end of a clip, title with its style and place. The red button at the end switches all of them off |
-| **Recording** | mode, quality, bitrate, 60P/50P or 30P/25P, clip time, time lapse. Bitrate and frame rate count from the next recording |
-| **Sound** | sound recording, microphone in dB, start beep and stop beep, reminder while recording, button beep |
+| **Recording** | mode, quality, bitrate, NTSC 60P / PAL 50P or NTSC 30P / PAL 25P, bounce fix, clip time, time lapse. Bitrate and frame rate count from the next recording |
+| **Sound** | sound recording, microphone in dB, start beep and stop beep, a beep every few minutes that reminds you that it is still recording, button beep |
 | **Display** | icons, histogram (also in RGB), sound level in dB, place of REC and of the recording time, speed info |
-| **General** | language, colours and transparency of the menu, wheel, remember effects, start show, automatic power off, clock, version with a QR code, support me, reset |
+| **General** | a guide to all icons, language, colours and transparency of the menu, wheel, remember effects, start show, automatic power off, clock, version with a QR code, support me, reset |
 
 **Files.** The newest video is on top. Press the wheel on a video and choose *Play*, *Lock* or *Delete*. A locked video survives *Delete All*. When you leave the player you are back in the list.
 
@@ -204,7 +205,11 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 
 **Disturbance.** Digital glitches or noise from a tape come by themselves, every time different. *How Often* goes from every few seconds to every few minutes, for example every 5 to 15 s, and *How Strong* is a slider.
 
-**Histogram and sound level.** Left is dark, right is bright. A red bar at the right end means burnt out white, at the left end lost black. The sound level has the marks of a camcorder: green is fine, yellow is loud, red is too much.
+**Histogram and sound level.** Left is dark, right is bright. A red bar at the right end means burnt out white, at the left end lost black. The sound level has the marks of a camcorder: green is fine, yellow is loud, red is too much. The level can be at the bottom, at the top or stand on the left or right, and it never covers the histogram.
+
+**What an icon means.** *General* → *Icon Guide* lists all icons with their names in the order of the alphabet. The crossed out eye beside the heading *Display* says that everything in that tab is only on the screen and never in the video.
+
+**Bounce fix.** An analog camera sends every picture in two halves, and one of them belongs one row lower. The original firmware shows both at the same height, so everything trembles up and down. *Recording* → *Bounce Fix* finds out which half is which and moves it to its place. It is on by default and only matters for 60P / 50P.
 
 **Automatic power off.** *General* → *Auto Power Off*. After the chosen time without a camera picture and without a button the PowerPlay switches itself off. Ten seconds before that it warns you, and it never does so while recording.
 
@@ -221,7 +226,7 @@ Twelve recipes with moving pictures are in the [README](../README.md).
 
 ## 6. Go back to the original state
 
-Both options are flashed exactly like the install in chapter 5.
+Both options are flashed exactly like the install in chapter 5. The guide has a page for this, **Back to the original** below the last step: drop your backup there and it saves the finished `powerplay.bin`.
 
 | File | Result |
 |---|---|

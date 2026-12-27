@@ -5,7 +5,7 @@
 **Live effects, film looks, frames and titles for the ImmersionRC PowerPlay.**<br>
 On the screen and in the recording, switched with the wheel.
 
-<b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="docs/README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="docs/README.es.md">Español</a> &nbsp;|&nbsp; <a href="docs/README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="docs/README.fr.md">Français</a> &nbsp;|&nbsp; <a href="docs/README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="docs/README.zh.md">中文</a>
+<b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="docs/README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="docs/README.es.md">Español</a> &nbsp;|&nbsp; <a href="docs/README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="docs/README.fr.md">Français</a> &nbsp;|&nbsp; <a href="docs/README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="docs/README.zh.md">中文</a> &nbsp;|&nbsp; <a href="docs/README.ja.md">日本語</a> &nbsp;|&nbsp; <a href="docs/README.ko.md">한국어</a> &nbsp;|&nbsp; <a href="docs/README.it.md">Italiano</a> &nbsp;|&nbsp; <a href="docs/README.pt.md">Português</a>
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=en"><img src="docs/img/en/install.svg" width="760" alt="Install M-POWERPLAY-FX. Step by step in your browser"></a>
 
@@ -22,11 +22,11 @@ This is what it is for: the **ImmersionRC PowerPlay**, a small recorder with a s
 </div>
 
 > [!TIP]
-> **You can change the language everywhere.** This page: the links at the top. The web guide: the buttons at the top. The menu in the camera: *General* → *Language*.
+> **You can change the language everywhere.** This page: the links at the top. The web guide: the button at the top. The menu in the camera: *General* → *Language*. Japanese, Korean, Italian and Portuguese are added to the menu in the guide.
 
 > [!NOTE]
-> **It works.** Version 0.10 runs on a real white PowerPlay.
-> **Version 0.11 is new:** a start show with a laser, your own short video at the start, red buttons that switch a whole tab off, one, two or three beeps, and a [demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en) you can click through ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come. If you want to play safe, take [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **It works.** Version 0.11 runs on a real white PowerPlay.
+> **Version 1.0.0 is new:** a page with five places for effects, a picture that no longer bounces, level bars on the side, a guide to all icons, more languages, and a [demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en) you can click through ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come. If you want to play safe, take [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
 
 > [!WARNING]
 > Modified firmware can damage the device. You use it at your own risk, without any warranty. Make the backup from step 2 of the guide, it takes three minutes. Not affiliated with ImmersionRC.
@@ -105,7 +105,7 @@ Film runs at 16 or 24 pictures a second, with grain, dust, scratches, a lamp tha
 
 ![Your own titles](docs/img/en/titles.webp)
 
-Write 30 lines in each of two languages in the web guide, with a font of your choice. On the device you change the language at the top of the list, pick the line, one of 12 styles and the place. You see the title in the picture while you choose it.
+Write 15 lines in each of two languages in the web guide, or make a set of your own, with a font of your choice. On the device you change the language at the top of the list, pick the line, one of 12 styles and the place. You see the title in the picture while you choose it.
 
 ## A start of your own
 
@@ -119,7 +119,7 @@ Switch it on and a laser finds the letter, which splits it into all colours of l
 
 **Your videos.** The first tab is the list of your videos with a preview. Play them, lock them, delete them and see how much space is left. The bar of the player has the same look as the menu.
 
-Eight tabs in the order you need them. Style and strength sit right below their effect. While you scroll the picture changes at once, back takes it back. The menu opens where you left it.
+Eight tabs in the order you need them. Effects have five places side by side: press one and its effect, style and strength unfold below it, and the place then shows the icon. While you scroll the picture changes at once, back takes it back. The menu opens where you left it.
 
 **Sliders** for strength, brightness, contrast, saturation, vignette, zoom, microphone, bitrate and the transparency of the menu. Wheel right is always more. Only a strip at the bottom, so you see what you are doing.
 
@@ -127,16 +127,17 @@ Eight tabs in the order you need them. Style and strength sit right below their 
 
 ![A menu made for the wheel](docs/img/en/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文. Seven languages, 18 colours for the menu and for the selected row.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Seven languages are always inside, four more are added in the guide. 18 colours for the menu and for the selected row.
 
 ## And the useful things
 
 | | |
 |---|---|
 | **Bitrate** | 4, 8, 16, 24, 30 Mbps or stock |
-| **Frame Rate** | 60P / 50P or 30P / 25P |
+| **Frame Rate** | NTSC 60P / PAL 50P or NTSC 30P / PAL 25P |
+| **Bounce Fix** | the two halves of every TV picture are put on the same height, so nothing trembles up and down |
 | **Mic Volume** | +18 to −18 dB, mute, automatic |
-| **Sound Level** | in dB with green, yellow and red, like on a camcorder |
+| **Sound Level** | in dB with green, yellow and red, like on a camcorder, at the bottom, at the top or standing on the left or right |
 | **Histogram** | brightness or RGB, red marks for burnt out white and lost black |
 | **REC Sign** | REC and the recording time, each where you want it |
 | **Picture** | 12 looks, brightness, contrast, saturation, tint to green or purple, black or white vignette, zoom up to 4× |
@@ -152,7 +153,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Seven language
 
 <p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=en"><img src="docs/img/en/install.svg" width="760" alt="Install M-POWERPLAY-FX. Step by step in your browser"></a></p>
 
-1. Open the **[guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** and go step by step: backup, check, your titles, your start, firmware, flashing.
+1. Open the **[guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** and go step by step: backup, check, languages, your titles, your start, firmware, flashing. The way back to the original is there too.
 2. Want to try it first? The **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** is the real menu with all effects, right in the browser.
 
 You need the original `powerplay.bin` **2.0032.01** from the [maker’s download page](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). It is not part of this project. The guide adds the effects to your copy inside the browser, nothing is uploaded. Download not working? The guide can also take it from the backup you make in step 2.
@@ -175,13 +176,13 @@ Something does not work, or you miss an effect, a frame or a language? Do not he
 
 ## What is changed in the firmware
 
-The guide changes your own copy of the original file, and only from the exact original (SHA256). A small resident part replaces the self test functions of the maker, which can only be reached from a serial console. Twenty calls in the firmware go through it. 29 unused entries of the settings table hold our settings. The effect engine with its data lies in an area of the flash that is empty (`0x450000` to `0x570000`), and the start picture is replaced. The engine is copied to RAM after switching on and checked by CRC. If anything is wrong it is not used and the camera works like the original. The boot loader and the function that updates from the card are not touched.
+The guide changes your own copy of the original file, and only from the exact original (SHA256). A small resident part replaces the self test functions of the maker, which can only be reached from a serial console. Twenty calls in the firmware go through it. 29 unused entries of the settings table hold our settings. Languages that were added in the guide and your own start video lie behind the titles in the same area. The effect engine with its data lies in an area of the flash that is empty (`0x450000` to `0x570000`), and the start picture is replaced. The engine is copied to RAM after switching on and checked by CRC. If anything is wrong it is not used and the camera works like the original. The boot loader and the function that updates from the card are not touched.
 
-**Tested before every release:** more than 1200 combinations of effects, frames, titles and picture sizes with memory checks, own start videos of every kind, also damaged ones, 230 settings compared byte for byte on an emulated CPU, every value of every row of the menu in seven languages, switching off and on with the settings files the firmware writes, damaged flash data, full memory.
+**Tested before every release:** more than 1200 combinations of effects, frames, titles and picture sizes with memory checks, own start videos of every kind, also damaged ones, 230 settings compared byte for byte on an emulated CPU, every value of every row of the menu, all words in eleven languages, damaged language packs, switching off and on with the settings files the firmware writes, damaged flash data, full memory.
 
 ## Thanks and licence
 
-**Free to use, but not open source.** You may put it into your own cameras and do what you like with your videos. You may not change it, sell it or publish it again. Do you want something changed, or do you want to use it elsewhere? Write to me. The exact words are in [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Fonts: Saira and Noto Sans SC, both SIL Open Font License. The idea of a wheel and a strength knob comes from camcorder style firmware such as INVIZ REPLAY, all code and pictures here are our own. The PowerPlay firmware belongs to its owners and is not part of this repository.
+**Free to use, but not open source.** You may put it into your own cameras and do what you like with your videos. You may not change it, sell it or publish it again. Do you want something changed, or do you want to use it elsewhere? Write to me. The exact words are in [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Fonts: Saira and Noto Sans SC, JP, KR, all SIL Open Font License. The idea of a wheel and a strength knob comes from camcorder style firmware such as INVIZ REPLAY, all code and pictures here are our own. The PowerPlay firmware belongs to its owners and is not part of this repository.
 
 ## Support the project
 

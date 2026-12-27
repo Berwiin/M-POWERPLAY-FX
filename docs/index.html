@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>M-POWERPLAY-FX</title>
 <meta name="description" content="Unofficial live effects, titles and frames for the ImmersionRC PowerPlay. Step by step in the browser.">
+<link rel="icon" href="favicon.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <style>
 .grid { display: grid; grid-template-columns: 252px minmax(0, 1fr) 480px; gap: 10px 34px; align-items: start; } .grid > nav { margin-right: -24px; }
@@ -27,9 +29,13 @@ main p { margin: 0 0 18px; max-width: 60ch; color: var(--value); }
 .save { margin-top: 14px; } .save > span { display: block; margin-top: 8px; color: var(--value); font-size: 16px; }
 .models { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .models button { width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 0 14px; align-items: center; text-align: left; padding: 10px 14px; border: 0; border-radius: 6px; background: var(--row); } .models button:hover { background: #283140; } .models b { font-weight: 700; } .models code { grid-row: 2; font: 500 16px/1.3 Saira, sans-serif; color: var(--value); } .models small { grid-column: 2; grid-row: 1 / span 2; font-size: 16px; font-weight: 600; text-align: right; max-width: 21ch; } .models .ok { color: var(--ok); } .models .try { color: var(--warn); } .models .no { color: var(--dim); }
 .models button[aria-pressed=true] { background: var(--sel); } .models button[aria-pressed=true] * { color: #fff; }
-.sets { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 12px; } .sets > div { display: grid; gap: 8px; padding: 10px 12px 12px; border-radius: 6px; background: var(--row); } .sets .on { background: var(--sel); } .sets button { border: 0; background: none; text-align: left; padding: 0; font-weight: 700; } .sets select { width: 100%; background: #0b0e1399; color: #fff; }
+/* titles: two columns, each one is a language from 1 to 15 */
+.sets { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } .set { display: grid; gap: 8px; align-content: start; padding: 12px; border-radius: 8px; background: #0b0e1366; } .set h3 { margin: 0; font-size: 18px; } .set select { width: 100%; background: var(--row); color: #fff; font-weight: 600; } .set.on select { background: var(--sel); } .set .tools { margin: 4px 0 0; gap: 6px; flex-wrap: nowrap; } .set .tools .btn { padding: 8px 11px; font-size: 16px; }
+.cap { display: block; margin: 0 0 8px; } .chips { list-style: none; margin: 0 0 20px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; } .chips li { background: var(--row); border-radius: 6px; padding: 7px 13px; font-weight: 600; color: var(--value); } .duo { grid-template-columns: 1fr 1fr; gap: 6px; } .duo small { color: var(--dim); font-size: 15px; font-weight: 500; } .firstl { margin-top: 22px; display: grid; gap: 8px; justify-items: start; } .firstl select { min-width: 220px; } .firstl > span { color: var(--value); font-size: 16px; } .hint { font-size: 16px; margin: 12px 0 0 !important; }
+.two { display: flex; flex-wrap: wrap; gap: 10px; } .btn.mine { background: #1f7a45; color: #fff; } .btn.mine:hover { background: #279757; } .way2 { padding: 16px; margin-bottom: 10px; border-radius: 8px; background: #0b0e1366; } .way2 h3, .then { margin: 0 0 6px; font-size: 20px; } .way2 p { margin-bottom: 12px; } .way2 .act, .way2 .two { margin: 12px 0 0; } .then { margin-top: 22px !important; }
+.say { position: absolute; left: 0; right: 0; bottom: 3.500%; text-align: center; font-size: clamp(12px, 1.150vw, 17px); font-weight: 600; color: #e4e2f0; text-shadow: 0 0 4px #000, 0 1px 2px #000; } .say.film { bottom: 0; padding: 14px 0 3.500%; background: linear-gradient(#0000, #000b 45%); } #return { margin-top: 26px; }
 .tools { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 12px; } .tools label { font-weight: 600; } .tools .btn { padding: 8px 16px; } .tools .master { margin-left: auto; }
-.lines { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 6px; } .lines label { display: grid; grid-template-columns: 32px 1fr; align-items: center; font-size: 16px; color: var(--dim); background: var(--row); border-radius: 6px; padding-left: 6px; font-weight: 600; } .lines input { width: 100%; background: none; border: 0; border-radius: 6px; padding: 8px 9px 8px 0; color: #fff; min-width: 0; font-weight: 500; } .lines label:focus-within { background: var(--sel); color: #fff; } .lines input:focus-visible { outline: none; }
+.lines { display: grid; grid-template-columns: 1fr; gap: 4px 6px; } .lines label { display: grid; grid-template-columns: 32px 1fr; align-items: center; font-size: 16px; color: var(--dim); background: var(--row); border-radius: 6px; padding-left: 6px; font-weight: 600; } .lines input { width: 100%; background: none; border: 0; border-radius: 6px; padding: 8px 9px 8px 0; color: #fff; min-width: 0; font-weight: 500; } .lines label:focus-within { background: var(--sel); color: #fff; } .lines input:focus-visible { outline: none; }
 .trim { margin-top: 10px; background: var(--row); border-radius: 6px; padding: 14px; display: grid; gap: 12px; } .trim label { display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; font-weight: 600; } .trim output { color: var(--head); } .trim input { grid-column: 1 / -1; } .strip { position: relative; border-radius: 5px; overflow: hidden; touch-action: none; cursor: grab; } .strip canvas { display: block; width: 100%; height: auto; } .strip i { position: absolute; top: 0; bottom: 0; border: 3px solid var(--sel); border-radius: 5px; box-shadow: 0 0 0 2000px #0b0e13b8; }
 /* the camera itself */
 aside { position: sticky; top: 20px; }
@@ -43,8 +49,8 @@ footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 3
 @media (max-width: 1180px) { .grid { grid-template-columns: 252px minmax(0, 1fr); } aside { grid-column: 2; grid-row: 1; position: static; max-width: 480px; margin: 0 auto; width: 100%; } nav { grid-row: 1 / span 2; } footer { grid-template-columns: 1fr; } }
 @media (max-width: 720px) {
   .grid { display: flex; flex-direction: column; align-items: stretch; gap: 14px; } .grid > nav { margin: 0; order: 1; } aside { order: 2; max-width: 400px; } main { order: 3; }
-  nav ol { grid-template-columns: repeat(9, 1fr); padding: 5px; gap: 1px; } nav button { display: flex; justify-content: center; min-height: 42px; padding: 4px 0; position: relative; } nav button span, nav small { display: none; } nav svg { width: 23px; height: 23px; } nav .tk { position: absolute; right: 1px; top: 1px; width: 12px; height: 12px; stroke-width: 4; }
-  .lines { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; } .menu div { height: 21px; line-height: 21px; } .sign svg { width: 72px; height: 72px; }
+  #steps { grid-template-columns: repeat(10, 1fr); padding: 5px; gap: 1px; } nav button { display: flex; justify-content: center; min-height: 42px; padding: 4px 0; position: relative; } nav button span, nav small { display: none; } nav svg { width: 23px; height: 23px; } nav .tk { position: absolute; right: 1px; top: 1px; width: 12px; height: 12px; stroke-width: 4; } #return { margin-top: 6px; padding: 5px; } #return button { justify-content: flex-start; gap: 10px; padding: 4px 12px; } #return button span { display: inline; }
+  .set { padding: 8px 6px; } .lines label { grid-template-columns: 24px 1fr; padding-left: 4px; } .duo { grid-template-columns: 1fr; } .btn.go { flex: 1 1 auto; text-align: center; } .menu div { height: 21px; line-height: 21px; } .sign svg { width: 72px; height: 72px; }
 }
 </style>
 </head>
@@ -53,7 +59,7 @@ footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 3
   <div class="top r"><a class="way" id="tdemo" href="demo.html"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5.500 19.500 12 13 18.500"/></svg></a></div>
   <header><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="web/mark.webp" width="424" height="160" alt="M-POWERPLAY-FX"></a><div><h1 id="head"></h1><p id="lead"></p></div><div id="lang" role="group" aria-label="Language"></div></header>
   <div class="grid">
-    <nav><ol id="steps"></ol></nav>
+    <nav><ol id="steps"></ol><ol id="return"></ol></nav>
     <main id="main" class="panel" tabindex="-1"></main>
     <aside id="side"><div class="cam"><div class="screen" id="screen"></div><img class="dev" src="web/device.webp" width="1000" height="637" alt="PowerPlay"></div><div class="knob"><button class="turn" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="wheel" id="wheel" aria-label="Wheel"></button><button class="turn" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><p class="try-it"><a class="btn" id="ldemo" href="demo.html"></a></p></aside>
   </div>
@@ -63,31 +69,32 @@ footer { display: grid; grid-template-columns: minmax(0, 1fr) 480px; gap: 24px 3
 <script src="patcher.js"></script>
 <script>
 'use strict';
-const $ = i => document.getElementById(i), REPO = 'https://github.com/Berwiin/M-POWERPLAY-FX', KOFI = 'https://ko-fi.com/martinfilip';
+const $ = i => document.getElementById(i), MAKER = 'https://orqafpv.freshdesk.com/support/solutions/folders/48000703544', REPO = 'https://github.com/Berwiin/M-POWERPLAY-FX', KOFI = 'https://ko-fi.com/martinfilip';
 const el = (t, a = {}, ...c) => { const e = document.createElement(t); for (const k in a) k.startsWith('on') ? e[k] = a[k] : a[k] !== false && a[k] != null && e.setAttribute(k, a[k]); e.append(...c.filter(x => x != null)); return e; };
 const FX = [['CRT TV', 'web/crt.jpg'], ['1950s Film', 'web/film50.jpg'], ['Thermal', 'web/thermal.jpg'], ['Mosaic', 'web/mosaic.jpg'], ['Kaleido', 'web/kaleido.jpg'], ['Old TV', 'web/tv.jpg'], ['8 mm Film', 'web/8mm.jpg'], ['Infrared', 'web/infrared.jpg'], ['Dither', 'web/dither.jpg'], ['Toy Phone', 'web/toyphone.jpg'], ['Comic', 'web/comic.jpg'], ['Fisheye', 'web/fisheye.jpg']];
 const LINE = ['0002.0032.0001', '0002.0032.0001', 'RS_M860_V…', 'RS_M860_HDMI_V…', ''];                /* what stands in the menu of each model */
+const CJK = { ja: '"Hiragino Sans", "Yu Gothic", Meiryo, "PingFang SC"', ko: '"Apple SD Gothic Neo", "Malgun Gothic", "PingFang SC"' }, KEY = [1, 2, 3, 4, 'L', 5, 6, 7, 8, 9, 'B'], BACK = 10, NT = 15;       /* names of the texts of every step. The last one is the way back to the original, it stands alone */
 const FONTS = ['800 %px "Arial Black", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '600 %px Verdana, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif', '700 %px Georgia, "Times New Roman", "Songti SC", SimSun, serif', '700 %px "Courier New", Courier, "PingFang SC", "Microsoft YaHei", monospace', '700 %px "Bradley Hand", "Segoe Print", "Ink Free", "Comic Sans MS", "Kaiti SC", KaiTi, cursive', '700 %px Impact, "Haettenschweiler", "Arial Narrow", "PingFang SC", "Microsoft YaHei", sans-serif'];
 let mem = {}; try { mem = JSON.parse(localStorage.getItem('mpfx') || '{}'); } catch (e) { }
 const LINK = (location.search.match(/[?&]lang=(\w\w)/) || [])[1];        /* English first, a link or an earlier choice decides */
-const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(9).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, model: null, font: mem.font || 0, texts: mem.texts || {}, sets: Array.isArray(mem.sets) && mem.sets.length === 2 ? mem.sets : null, set: 0, line: 0, fx: 0, from: false, img: null, whole: false, sup: true, pic: null, picBad: false, vid: null };
+const S = { lang: TX[LINK] ? LINK : mem.lang, step: 0, done: Array(10).fill(0), ticks: {}, dump: null, dumpOk: null, stock: null, stockOk: null, made: null, model: null, font: mem.font || 0, texts: mem.texts || {}, sets: Array.isArray(mem.sets) && mem.sets.length === 2 ? mem.sets : null, set: 0, line: 0, fx: 0, from: false, img: null, whole: false, langs: [], first: null, pic: null, picBad: false, vid: null };
 if (!TX[S.lang]) S.lang = 'en';
 const t = () => TX[S.lang], keep = () => { try { localStorage.setItem('mpfx', JSON.stringify({ lang: S.lang, font: S.font, texts: S.texts, sets: S.chosen ? S.sets : null })); } catch (e) { } };
-/* titles: two languages, changed ones are kept for every language */
-const pair = () => [S.lang, S.lang === 'en' ? 'cs' : 'en'], phr = l => S.texts[l] || PHR[l].split('|'), line = () => phr(S.sets[S.set])[S.line] || '';
-if (mem.phr) S.texts[S.lang] = mem.phr;
-S.chosen = !!S.sets && S.sets.every(l => PHR[l]); if (!S.chosen) S.sets = pair();
+/* titles: two languages, changed ones are kept for every language. own0, own1: written by the owner */
+const pair = () => [S.lang, S.lang === 'en' ? 'cs' : 'en'], isOwn = l => /^own[01]$/.test(l), phr = l => S.texts[l] || (isOwn(l) ? Array(NT).fill('') : PHR[l].split('|')), line = () => phr(S.sets[S.set])[S.line] || '', setName = k => isOwn(S.sets[k]) ? t().own + (isOwn(S.sets[1 - k]) ? ' ' + (k + 1) : '') : TX[S.sets[k]].name;
+for (const l in S.texts) if (!Array.isArray(S.texts[l]) || S.texts[l].length !== NT) delete S.texts[l];
+S.chosen = !!S.sets && S.sets.every((l, k) => PHR[l] || l === 'own' + k); if (!S.chosen) S.sets = pair();
 
 function save(bytes, name) { const a = el('a', { href: URL.createObjectURL(new Blob([bytes], { type: 'application/octet-stream' })), download: name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 8000); }
-function go(i) { S.step = i; draw(); $('main').focus({ preventScroll: true }); if (innerWidth < 720) scrollTo({ top: 0, behavior: 'smooth' }); }
-function finish(how = 1) { S.done[S.step] = how; go(Math.min(8, S.step + 1)); }
-const open = i => i === 0 || S.done[i - 1] || i <= S.step;
+function go(i) { if (i === BACK && S.step !== BACK) S.was = S.step; S.step = i; draw(); $('main').focus({ preventScroll: true }); if (innerWidth < 720) scrollTo({ top: 0, behavior: 'smooth' }); }
+function finish(how = 1) { S.done[S.step] = how; go(Math.min(9, S.step + 1)); }
+const open = i => i === 0 || i === BACK || S.done[i - 1] || i <= S.step;
 
 /* ---- building blocks ---- */
 const actions = (...b) => el('div', { class: 'act' }, ...b);
 const nextBtn = (on, label) => el('button', { class: 'btn go', disabled: on ? null : '', onclick: () => finish() }, label || t().next);
 const skipBtn = label => el('button', { class: 'btn plain', onclick: () => finish(2) }, label || t().skip);
-const backBtn = () => S.step ? el('button', { class: 'btn plain', onclick: () => go(S.step - 1) }, t().back) : null;
+const backBtn = () => S.step ? el('button', { class: 'btn plain', onclick: () => go(S.step === BACK ? S.was || 0 : S.step - 1) }, t().back) : null;
 function ticks(id, list, extra) {
   const v = S.ticks[id] = S.ticks[id] || list.map(() => false);
   return el('ul', { class: 'tick' }, ...list.map((x, i) => { const c = el('input', { type: 'checkbox', onchange: () => { v[i] = c.checked; draw(true); } }); c.checked = v[i]; return el('li', {}, el('label', {}, c, el('span', {}, x)), i in (extra || {}) ? extra[i] : null); }));
@@ -104,13 +111,13 @@ const cup = () => { const s = el('span', { class: 'cup', 'aria-hidden': 'true' }
 
 /* ---- start picture, start video ---- */
 const CV = el('canvas', { width: 400, height: 300 }), ART = el('canvas'), sleep = ms => new Promise(r => setTimeout(r, ms));
-function fit(c, i, w, h, iw, ih) {                                          /* draws a picture into w x h like the camera will show it */
+function fit(c, i, w, h, iw, ih, say) {                                     /* draws a picture into w x h like the camera will show it. say: with the line at the bottom. In the video the camera writes it itself */
   c.width = w; c.height = h; const g = c.getContext('2d', { willReadFrequently: true }), k = (S.whole ? Math.min : Math.max)(w / iw, h / ih), x = iw * k, y = ih * k;
   g.fillStyle = '#000'; g.fillRect(0, 0, w, h); g.imageSmoothingQuality = 'high'; g.drawImage(i, (w - x) / 2, (h - y) / 2, x, y);
-  if (S.sup) { const z = w / 400; g.font = '600 ' + 17 * z + 'px Saira, Verdana, sans-serif'; g.textAlign = 'center'; g.shadowColor = '#000'; g.shadowBlur = 5 * z; g.fillStyle = '#fff'; for (let n = 0; n < 2; n++) g.fillText("don't forget to support me", w / 2, h - 14 * z); g.shadowBlur = 0; }
+  if (say) { const z = w / 400, f = g.createLinearGradient(0, h - 44 * z, 0, h - 30 * z); f.addColorStop(0, '#0000'); f.addColorStop(1, '#0009'); g.fillStyle = f; g.fillRect(0, h - 44 * z, w, 44 * z); g.font = '600 ' + 17 * z + 'px Saira, ' + (CJK[first()] || '"PingFang SC", "Microsoft YaHei"') + ', sans-serif'; g.textAlign = 'center'; g.shadowColor = '#000'; g.shadowBlur = 5 * z; g.fillStyle = '#fff'; for (let n = 0; n < 2; n++) g.fillText(SAY[first()], w / 2, h - 14 * z); g.shadowBlur = 0; }
   return g.getImageData(0, 0, w, h).data;
 }
-function picture() { S.made = null; S.pic = S.img ? fit(CV, S.img, 400, 300, S.img.width, S.img.height) : null; }
+function picture() { S.made = null; S.pic = S.img ? fit(CV, S.img, 400, 300, S.img.width, S.img.height, true) : null; }
 const MAXS = 3, MAXN = 40;                                                 /* longest video, most pictures */
 function seek(v, x) { return new Promise(r => { let t; const f = () => { clearTimeout(t); v.removeEventListener('seeked', f); r(); }; v.addEventListener('seeked', f); t = setTimeout(f, 2500); v.currentTime = x; }); }
 async function openVideo(f) {
@@ -123,17 +130,17 @@ async function openVideo(f) {
 async function convert() {                                                 /* the chosen part -> small pictures -> the best quality that fits */
   const q = S.vid, run = ++q.run; S.made = null; q.at = 0; q.show = null; screen(); info();
   const ms = q.len <= 1.2 ? 40 : q.len <= 1.8 ? 60 : 80, n = Math.max(2, Math.min(MAXN, Math.round(q.len * 1000 / ms))), big = []; let pic;
-  for (let i = 0; i < n; i++) { await seek(q.v, Math.min(q.dur - .02, q.from + i * ms / 1000 + .001)); if (S.vid !== q || q.run !== run) return; if (!i) { S.pic = fit(CV, q.v, 400, 300, q.v.videoWidth, q.v.videoHeight); } fit(ART, q.v, 256, 192, q.v.videoWidth, q.v.videoHeight); big.push(await createImageBitmap(ART)); q.at = (i + 1) / n; screen(); }
+  for (let i = 0; i < n; i++) { await seek(q.v, Math.min(q.dur - .02, q.from + i * ms / 1000 + .001)); if (S.vid !== q || q.run !== run) return; if (!i) { S.pic = fit(CV, q.v, 400, 300, q.v.videoWidth, q.v.videoHeight, true); } fit(ART, q.v, 256, 192, q.v.videoWidth, q.v.videoHeight); big.push(await createImageBitmap(ART)); q.at = (i + 1) / n; screen(); }
   q.big = big; q.ms = ms; await encode(await titles()); if (S.vid !== q || q.run !== run) return;
   const d = q.out.data, dv = new DataView(d.buffer), N = dv.getUint16(8, true), h0 = 20 + 4 * N, hl = dv.getUint32(12, true), head = d.subarray(h0, h0 + hl), show = []; let p = h0 + hl; for (let i = 0; i < N; i++) { const e = dv.getUint32(20 + 4 * i, true); show.push(await createImageBitmap(new Blob([head, d.subarray(p, e)], { type: 'image/jpeg' }))); p = e; }
   if (S.vid !== q || q.run !== run) return; q.show = show; info(); screen(); play(q, run);
 }
 async function encode(T) {                                                 /* less detail and then fewer pictures when the best quality would be too low */
-  const q = S.vid, room = PPFX.videoRoom(T); q.room = room; await sleep(10);
+  const q = S.vid, room = PPFX.videoRoom(T, await packs()); q.room = room; await sleep(10);
   for (const [w, h, st, good] of [[256, 192, 1, 24], [208, 160, 1, 14], [208, 160, 2, 0]]) { const f = q.big.filter((x, i) => i % st === 0).map(b => { ART.width = w; ART.height = h; const g = ART.getContext('2d', { willReadFrequently: true }); g.imageSmoothingQuality = 'high'; g.drawImage(b, 0, 0, w, h); return g.getImageData(0, 0, w, h).data; }); try { q.out = PPFX.startVideo(f, w, h, q.ms * st, room); q.oms = q.ms * st; q.n = f.length; if (q.out.quality >= good) break; } catch (e) { if (st === 2) throw e; } await sleep(1); }
   return q.out.data;
 }
-async function play(q, run) { const g = CV.getContext('2d'); g.imageSmoothingQuality = 'high'; while (S.vid === q && q.run === run) { for (const b of q.show) { if (S.step === 5) g.drawImage(b, 0, 0, 400, 300); await sleep(q.oms); if (S.vid !== q || q.run !== run) return; } await sleep(700); } }
+async function play(q, run) { const g = CV.getContext('2d'); g.imageSmoothingQuality = 'high'; while (S.vid === q && q.run === run) { for (const b of q.show) { if (S.step === 6) g.drawImage(b, 0, 0, 400, 300); await sleep(q.oms); if (S.vid !== q || q.run !== run) return; } await sleep(700); } }
 function info() { const o = $('vinfo'), q = S.vid; if (!o || !q) return; const T = t(); o.textContent = !q.show ? T.wait6 : T.fit6.replace('{n}', q.n).replace('{k}', Math.round(q.out.data.length / 1024)).replace('{r}', Math.floor(q.room / 1024)) + (q.out.quality < 24 ? ' ' + T.soft6 : ''); }
 let vt = 0; const again = () => { S.vid.run++; S.vid.show = null; S.made = null; info(); clearTimeout(vt); vt = setTimeout(() => S.vid && convert().catch(e => { console.error(e); S.vid = null; S.picBad = true; draw(); }), 300); };
 function trim() {                                                          /* strip of the video with a frame that can be moved, and two sliders */
@@ -149,7 +156,22 @@ async function choose(f) {
   S.load = false; if (!S.vid) picture(); draw(); if (S.vid) again();
 }
 
-/* ---- the nine steps ---- */
+/* ---- languages of the menu: seven are always there, others are put in from here ---- */
+const BASE = ['en', 'cs', 'es', 'de', 'fr', 'pl', 'zh'], EXTRA = Object.keys(TX).filter(l => !BASE.includes(l)), PACK = {}, first = () => S.first && (BASE.includes(S.first) || S.langs.includes(S.first)) ? S.first : BASE.includes(S.lang) || S.langs.includes(S.lang) ? S.lang : 'en';
+async function packs() { for (const l of S.langs) if (!PACK[l]) { const r = await fetch('web/lang-' + l + '.dat', { cache: 'no-cache' }); if (!r.ok) throw new Error('language'); const b = new Uint8Array(await r.arrayBuffer()); if (!PPFX.checkPack(b)) throw new Error('language'); PACK[l] = b; } return S.langs.map(l => PACK[l]); }
+function langs(l, on) { S.langs = EXTRA.filter(x => x === l ? on : S.langs.includes(x)); S.langsSet = true; S.badL = false; S.made = null; draw(true); packs().catch(e => { console.error(e); S.langs = S.langs.filter(x => PACK[x]); S.badL = true; draw(); }); if (S.vid) again(); else picture(); }
+/* ---- the original firmware: a packed file is opened here, and the browser keeps it for the next time ---- */
+async function unpack(b) {
+  if (b[0] !== 0x50 || b[1] !== 0x4b) return b; const d = new DataView(b.buffer, b.byteOffset, b.length); let e = b.length - 22; while (e > 0 && d.getUint32(e, true) !== 0x06054b50) e--; if (e <= 0) return null; let p = d.getUint32(e + 16, true);
+  for (let i = d.getUint16(e + 10, true); i && d.getUint32(p, true) === 0x02014b50; i--) { const nl = d.getUint16(p + 28, true), name = new TextDecoder().decode(b.subarray(p + 46, p + 46 + nl)), z = d.getUint32(p + 20, true), h = d.getUint32(p + 42, true), how = d.getUint16(p + 10, true); if (/(^|\/)powerplay\.bin$/i.test(name) && !/__MACOSX/.test(name)) { const a = h + 30 + d.getUint16(h + 26, true) + d.getUint16(h + 28, true), x = b.subarray(a, a + z); return how ? new Uint8Array(await new Response(new Blob([x]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).arrayBuffer()) : x.slice(); } p += 46 + nl + d.getUint16(p + 30, true) + d.getUint16(p + 32, true); }
+  return null;
+}
+async function original(b) {
+  if (b.length === 0x800000 || b.length === 0x800020) return backup(b); S.zip = false; S.from = false; S.stockOk = 'wait'; draw(); let f = null; try { f = await unpack(b); } catch (e) { console.warn(e); } if (!f) { S.stock = null; S.stockOk = null; S.zip = true; draw(); return; }
+  S.stock = f; S.stockOk = await PPFX.checkStock(f); S.made = null; draw(); if (S.stockOk) DB(s => s.put(f, 'original')).then(() => { S.kept = true; if (S.step === 3) draw(); }).catch(() => { });
+}
+
+/* ---- the ten steps, and the way back ---- */
 const V = [
   () => { const m = S.model, T = t(); return [el('ul', { class: 'models' }, ...T.m1.map((x, i) => el('li', {}, el('button', { type: 'button', 'aria-pressed': m === i ? 'true' : 'false', onclick: () => { S.model = i; S.done[0] = 0; draw(); } }, el('b', {}, x), LINE[i] ? el('code', {}, LINE[i]) : null, T.n1[i] ? el('small', { class: ['ok', 'try', 'no', 'no'][i] }, T.n1[i]) : null)))),
     m === 1 ? msg('try', T.b1) : m === 2 || m === 3 ? msg('bad', T.x1) : m === 4 ? msg('bad', T.y1) : null, actions(nextBtn(m === 0 || m === 1), m > 1 ? el('a', { class: 'btn plain', href: REPO, target: '_blank', rel: 'noopener' }, T.source) : null)]; },
@@ -160,23 +182,32 @@ const V = [
     S.dumpOk === 'wait' ? msg('', t().wait) : S.dumpOk === true ? msg('ok', t().ok3) : S.dumpOk === 'size' ? msg('bad', t().size3) : S.dumpOk === false ? msg('bad', t().bad3) : null,
     S.dump && S.dumpOk !== 'size' && S.dumpOk !== 'wait' ? el('div', { class: 'save' }, el('button', { class: 'btn', onclick: () => save(PPFX.restoreFromDump(S.dump), 'powerplay-original.bin') }, t().save3), el('span', {}, t().hint3)) : null,
     actions(nextBtn(S.dumpOk === true), S.dumpOk === false || S.dumpOk === true ? null : skipBtn(), backBtn()), S.dumpOk == null ? el('p', { style: 'margin:14px 0 0' }, t().warn3) : null],
-  () => [el('p', {}, el('a', { class: 'btn', href: 'https://orqafpv.freshdesk.com/support/solutions/folders/48000703544', target: '_blank', rel: 'noopener' }, t().link4)),
-    drop(async f => { const b = new Uint8Array(await f.arrayBuffer()); if (b.length === 0x800000 || b.length === 0x800020) return backup(b); S.from = false; S.stock = b; S.stockOk = 'wait'; draw(); S.stockOk = await PPFX.checkStock(S.stock); S.made = null; draw(); }),
-    S.stockOk === 'wait' ? msg('', t().wait) : S.stockOk ? msg('ok', S.from ? t().ok4b : t().ok4) : S.stockOk === false ? msg('bad', S.from ? t().bad4b : t().bad4) : null,
+  () => [el('p', { class: 'two' }, el('a', { class: 'btn', href: MAKER, target: '_blank', rel: 'noopener' }, t().link4), S.kept && S.stockOk !== true ? el('button', { class: 'btn mine', onclick: async () => { const b = await DB(s => s.get('original')); if (b) original(b); } }, t().use4) : null),
+    drop(async f => original(new Uint8Array(await f.arrayBuffer()))), S.zip ? msg('bad', t().zip4) : null,
+    S.stockOk === 'wait' ? msg('', t().wait) : S.stockOk ? msg('ok', S.from ? t().ok4b : t().ok4 + (S.kept ? ' ' + t().saved4 : '')) : S.stockOk === false ? msg('bad', S.from ? t().bad4b : t().bad4) : null,
     S.stockOk === true ? null : el('div', { class: 'alt' }, el('strong', {}, t().alt4), el('span', {}, t().alt4p), pickBtn(t().alt4b)), actions(nextBtn(S.stockOk === true), backBtn())],
+  () => { const T = t(), f = el('select', { id: 'first', onchange: () => { S.first = f.value; S.made = null; if (S.vid) again(); else picture(); draw(true); } }, ...[...BASE, ...S.langs].map(l => el('option', { value: l }, TX[l].name))); f.value = first();
+    return [el('strong', { class: 'cap' }, T.baseL), el('ul', { class: 'chips' }, ...BASE.map(l => el('li', { lang: l }, TX[l].name))), el('strong', { class: 'cap' }, T.extraL),
+      el('ul', { class: 'tick duo' }, ...EXTRA.map(l => { const c = el('input', { type: 'checkbox', onchange: () => langs(l, c.checked) }); c.checked = S.langs.includes(l); return el('li', {}, el('label', {}, c, el('span', { lang: l }, TX[l].name, el('small', {}, ' ' + Math.ceil(PPFX.DATA.langs[l] / 1024) + ' KB')))); })), S.badL ? msg('bad', T.errL) : null,
+      el('div', { class: 'firstl' }, el('label', { for: 'first' }, el('strong', {}, T.mainL)), f, el('span', {}, T.mainLp)), actions(nextBtn(true), backBtn())]; },
   () => { const f = el('select', { id: 'font', onchange: () => { S.font = +f.value; S.made = null; keep(); screen(); } }, ...t().fonts.map((n, i) => el('option', { value: i }, n))); f.value = S.font;
-    const cur = S.sets[S.set], P = phr(cur), touch = () => { S.texts[cur] = P; S.made = null; keep(); };
-    const tab = k => { const q = el('select', { 'aria-label': t().set5 + ' ' + (k + 1), onfocus: () => { if (S.set !== k) { S.set = k; draw(); document.querySelectorAll('.sets select')[k].focus(); } }, onchange: () => { S.sets[k] = q.value; S.set = k; S.chosen = true; S.made = null; keep(); draw(); } }, ...Object.keys(TX).map(l => el('option', { value: l, disabled: l === S.sets[1 - k] ? '' : null }, TX[l].name))); q.value = S.sets[k]; return el('div', { class: S.set === k ? 'on' : null }, el('button', { type: 'button', 'aria-pressed': S.set === k ? 'true' : 'false', onclick: () => { S.set = k; draw(); } }, t().set5 + ' ' + (k + 1)), q); };
-    return [el('div', { class: 'sets' }, tab(0), tab(1)), el('div', { class: 'tools' }, el('label', { for: 'font' }, t().font), f, el('button', { class: 'btn', onclick: () => { delete S.texts[cur]; S.made = null; keep(); draw(); } }, t().fill), el('button', { class: 'btn master', onclick: () => { P.fill(''); touch(); draw(); } }, t().clear)),
-      el('div', { class: 'lines' }, ...P.map((x, i) => { const n = el('input', { value: x, maxlength: 40, 'aria-label': i + 1, onfocus: () => { S.line = i; screen(); }, oninput: () => { P[i] = n.value; S.line = i; touch(); screen(); } }); return el('label', {}, i + 1, n); })), actions(nextBtn(true, t().next), backBtn())]; },
+    const col = k => {                                                       /* one language: what it is, then its fifteen lines */
+      const cur = S.sets[k], P = [...phr(cur)], touch = () => { S.texts[cur] = P; S.made = null; keep(); }, q = el('select', { 'aria-label': t().set5 + ' ' + (k + 1), onchange: () => { S.sets[k] = q.value; S.set = k; S.line = 0; S.chosen = true; S.made = null; keep(); draw(); if (isOwn(q.value)) document.querySelectorAll('.set')[k].querySelector('input').focus(); } }, ...Object.keys(TX).map(l => el('option', { value: l, disabled: l === S.sets[1 - k] ? '' : null }, TX[l].name)), el('option', { value: 'own' + k }, t().own)); q.value = cur;
+      return el('section', { class: 'set' + (S.set === k ? ' on' : '') }, el('h3', {}, t().set5 + ' ' + (k + 1)), q, el('div', { class: 'lines' }, ...P.map((x, i) => { const n = el('input', { value: x, maxlength: 40, 'aria-label': i + 1, onfocus: () => { S.set = k; S.line = i; document.querySelectorAll('.set').forEach((e, j) => e.classList.toggle('on', j === k)); screen(); }, oninput: () => { P[i] = n.value; S.line = i; touch(); screen(); }, onkeydown: e => { if (e.key === 'Enter') { const a = [...document.querySelectorAll('.set')[k].querySelectorAll('input')]; (a[i + 1] || a[0]).focus(); } } }); return el('label', {}, i + 1, n); })),
+        el('div', { class: 'tools' }, isOwn(cur) ? null : el('button', { class: 'btn', onclick: () => { delete S.texts[cur]; S.made = null; keep(); draw(); } }, t().fill), el('button', { class: 'btn master', onclick: () => { P.fill(''); touch(); draw(); } }, t().clear))); };
+    return [el('div', { class: 'tools' }, el('label', { for: 'font' }, t().font), f), el('div', { class: 'sets' }, col(0), col(1)), actions(nextBtn(true, t().next), backBtn())]; },
   () => { const box = (key, text) => { const c = el('input', { type: 'checkbox', onchange: () => { S[key] = c.checked; if (S.vid) again(); else { picture(); draw(true); } } }); c.checked = S[key]; return el('li', {}, el('label', {}, c, el('span', {}, text))); };
-    const some = S.img || S.vid, i = S.vid ? el('div', { class: 'msg', id: 'vinfo', role: 'status' }) : null; if (i) setTimeout(info); return [drop(choose, t().pick6, 'image/*,video/*'), S.load ? msg('', t().wait6) : S.picBad ? msg('bad', t().bad6) : null, S.vid ? trim() : null, some ? el('ul', { class: 'tick', style: 'margin-top:10px' }, box('whole', t().whole6), box('sup', t().sup6)) : null, i,
+    const some = S.img || S.vid, i = S.vid ? el('div', { class: 'msg', id: 'vinfo', role: 'status' }) : null; if (i) setTimeout(info); return [drop(choose, t().pick6, 'image/*,video/*'), S.load ? msg('', t().wait6) : S.picBad ? msg('bad', t().bad6) : null, S.vid ? trim() : null, some ? el('ul', { class: 'tick', style: 'margin-top:10px' }, box('whole', t().whole6)) : null, i, el('p', { class: 'hint' }, t().sup6),
       actions(nextBtn(true, t().next), some ? el('button', { class: 'btn plain', onclick: () => { S.img = S.vid = S.file = null; picture(); draw(); } }, t().ours6) : null, backBtn())]; },
   () => [S.stockOk !== true ? msg('bad', t().need6) : null, S.err ? msg('bad', t().err6) : S.made ? msg('ok', t().done6) : null,
     actions(el('button', { class: 'btn ' + (S.made ? '' : 'go'), disabled: S.stockOk === true && !S.busy ? null : '', onclick: make }, S.made ? t().again6 : t().make6), S.made ? nextBtn(true) : null, backBtn())],
   () => [S.model === 1 ? msg('try', t().b1) : null, ticks('f', t().l7), actions(nextBtn(all('f')), backBtn())],
-  () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + ({ en: 'MANUAL.md', cs: 'NAVOD.md' }[S.lang] || 'MANUAL.' + S.lang + '.md') }, t().manual), backBtn()),
-    el('div', { class: 'coffee' }, el('a', { class: 'qr', href: KOFI, target: '_blank', rel: 'noopener' }, el('img', { src: 'web/kofi-qr.svg', alt: 'QR ko-fi.com/martinfilip', width: 112, height: 112 })), el('p', {}, cup(), t().kofip), el('a', { class: 'btn go', href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi), el('a', { class: 'star', href: REPO, target: '_blank', rel: 'noopener' }, '★ ', t().star))]
+  () => [el('ul', { class: 'plainlist' }, ...t().l8.map(x => el('li', {}, x))), actions(el('a', { class: 'btn go', href: REPO + '/issues/new?template=test_report.md' }, t().report), el('a', { class: 'btn', href: REPO + '/blob/main/docs/' + (S.lang === 'cs' ? 'NAVOD.md' : S.lang === 'en' || EXTRA.includes(S.lang) ? 'MANUAL.md' : 'MANUAL.' + S.lang + '.md') }, t().manual), backBtn()),
+    el('div', { class: 'coffee' }, el('a', { class: 'qr', href: KOFI, target: '_blank', rel: 'noopener' }, el('img', { src: 'web/kofi-qr.svg', alt: 'QR ko-fi.com/martinfilip', width: 112, height: 112 })), el('p', {}, cup(), t().kofip), el('a', { class: 'btn go', href: KOFI, target: '_blank', rel: 'noopener' }, t().kofi), el('a', { class: 'star', href: REPO, target: '_blank', rel: 'noopener' }, '★ ', t().star))],
+  () => { const T = t(), ready = async f => { S.old = new Uint8Array(await f.arrayBuffer()); S.oldOk = 'wait'; draw(); if (S.old.length === 0x800020) S.old = S.old.subarray(0x20); const r = S.old.length === 0x800000 && await PPFX.checkDump(S.old); S.oldOk = r ? r.every(x => x.ok) ? true : 'own' : 'size'; draw(); };
+    return [el('section', { class: 'way2' }, el('h3', {}, T.bk), el('p', {}, T.bkp), drop(ready), S.oldOk === 'wait' ? msg('', T.wait) : S.oldOk === 'size' ? msg('bad', T.size3) : S.oldOk === 'own' ? msg('bad', T.bad4b) : S.oldOk ? el('p', { class: 'act' }, el('button', { class: 'btn go', onclick: () => save(PPFX.restoreFromDump(S.old), 'powerplay.bin') }, T.bkb)) : S.dumpOk === true ? el('p', { class: 'act' }, el('button', { class: 'btn go', onclick: () => save(PPFX.restoreFromDump(S.dump), 'powerplay.bin') }, T.bkb)) : null),
+      el('section', { class: 'way2' }, el('h3', {}, T.mk), el('p', {}, T.mkp), el('p', { class: 'two' }, el('a', { class: 'btn', href: MAKER, target: '_blank', rel: 'noopener' }, T.link4), S.stockOk === true && !S.from ? el('button', { class: 'btn mine', onclick: () => save(S.stock, 'powerplay.bin') }, T.bkb) : null)),
+      el('h3', { class: 'then' }, T.fl), ticks('r', T.l7), actions(backBtn())]; }
 ];
 async function backup(b) {                                                 /* original firmware out of the backup of step 2 */
   S.from = true; S.stockOk = 'wait'; draw(); await new Promise(r => setTimeout(r, 60)); S.stock = await PPFX.stockFromBackup(b); S.stockOk = !!S.stock; S.made = null; draw();
@@ -185,11 +216,12 @@ function pickBtn(label) {
   const i = el('input', { type: 'file', hidden: '', onchange: async () => i.files[0] && backup(new Uint8Array(await i.files[0].arrayBuffer())) });
   return el('span', {}, el('button', { class: 'btn', onclick: () => S.dump ? backup(S.dump) : i.click() }, label), i);
 }
-async function titles() { try { await Promise.all(['a', '\u010d'].map(c => document.fonts.load('600 112px Saira', c))); } catch (e) { } return S.sets.map(l => PPFX.titleChunk(phr(l), FONTS[S.font], TX[l].name)); }
+const face = l => CJK[l] ? FONTS[S.font].replace(/"PingFang SC", "Microsoft YaHei"|"Songti SC", SimSun|"Kaiti SC", KaiTi/, CJK[l]) : FONTS[S.font];
+async function titles() { try { await Promise.all(['a', '\u010d'].map(c => document.fonts.load('600 112px Saira', c))); } catch (e) { } return S.sets.map((l, k) => PPFX.titleChunk(phr(l), face(isOwn(l) ? S.lang : l), setName(k), CJK[isOwn(l) ? S.lang : l])); }
 async function make() {
   if (S.made) return save(S.made, 'powerplay.bin');
   S.busy = true; S.err = false; draw(); await new Promise(r => setTimeout(r, 60));
-  try { const T = await titles(); while (S.vid && !S.vid.show) await sleep(200); const film = S.vid ? await encode(T) : null; S.made = await PPFX.patch(S.stock, T, S.pic && PPFX.startPicture(S.pic, 400, 300), film); save(S.made, 'powerplay.bin'); } catch (e) { S.err = true; console.error(e); }
+  try { const T = await titles(); while (S.vid && !S.vid.show) await sleep(200); const add = await packs(), film = S.vid ? await encode(T) : null, f = first(), ours = !S.pic && f !== 'en' ? await fetch('web/start-' + f + '.jpg', { cache: 'no-cache' }).then(async r => { if (!r.ok) throw new Error('picture'); return new Uint8Array(await r.arrayBuffer()); }) : null; S.made = await PPFX.patch(S.stock, { titles: T, packs: add, video: film, picture: S.pic && PPFX.startPicture(S.pic, 400, 300), ours, lang: Object.keys(TX).indexOf(f) }); save(S.made, 'powerplay.bin'); } catch (e) { S.err = true; console.error(e); }
   S.busy = false; draw();
 }
 
@@ -205,39 +237,43 @@ function screen() {
   else if (s === 1) c = [n('b') > 2 ? centre(el('i', {}, 'D'), 'Dump NOR to SD OK') : n('b') === 2 ? centre('Dump NOR to SD', bar(60)) : centre('SD', '32 GB, FAT32')];
   else if (s === 2) c = [S.dumpOk === true ? centre(sign(1), 'DumpNor2SD.bin') : S.dumpOk === false || S.dumpOk === 'size' ? centre(sign(0), 'DumpNor2SD.bin') : centre('DumpNor2SD.bin', S.dumpOk === 'wait' ? bar(50) : '')];
   else if (s === 3) c = [S.stockOk === true ? centre(sign(1), 'powerplay.bin 2.0032.01') : S.stockOk === false ? centre(sign(0), 'powerplay.bin') : centre('powerplay.bin', S.stockOk === 'wait' ? bar(50) : '')];
-  else if (s === 4) { const x = el('div', { class: 'ttl' }, line()); x.style.font = FONTS[S.font].replace('%', 27); c = [live(), x]; }
-  else if (s === 5) c = [S.vid && !S.vid.show || S.load ? centre(bar(S.vid ? 100 * (S.vid.at || 0) : 8)) : S.img || S.vid ? CV : el('img', { src: 'img/logo-start.webp', alt: '' })];
-  else if (s === 6) c = [live(), centre(S.busy ? bar(70) : S.made ? el('i', {}, 'OK') : '')];
-  else if (s === 7) c = [n('f') >= 3 ? el('img', { src: FX[0][1], alt: '' }) : centre('Write ARM Firmware', bar([4, 12, 35][n('f')]))];
+  else if (s === 4) { const l = [...BASE, ...S.langs], z = Math.max(0, Math.min(l.length - 6, l.indexOf(first()) - 3)); c = [live(), menu(l.slice(z, z + 6).map(x => [TX[x].name, x === first() ? '●' : '']), l.slice(z, z + 6).indexOf(first()))]; }
+  else if (s === 5) { const x = el('div', { class: 'ttl' }, line()); x.style.font = face(isOwn(S.sets[S.set]) ? S.lang : S.sets[S.set]).replace('%', 27); c = [live(), x]; }
+  else if (s === 6) c = [S.vid && !S.vid.show || S.load ? centre(bar(S.vid ? 100 * (S.vid.at || 0) : 8)) : S.img || S.vid ? CV : el('img', { src: 'img/logo-start.webp', alt: '' }), S.vid && S.vid.show ? el('div', { class: 'say film', lang: first() }, SAY[first()]) : !S.img && !S.vid && !S.load ? el('div', { class: 'say ours', lang: first() }, SAY[first()]) : ''];
+  else if (s === 7) c = [live(), centre(S.busy ? bar(70) : S.made ? el('i', {}, 'OK') : '')];
+  else if (s === 8 || s === BACK) c = [n(s === BACK ? 'r' : 'f') >= 3 ? el('img', { src: FX[0][1], alt: '' }) : centre('Write ARM Firmware', bar([4, 12, 35][n(s === BACK ? 'r' : 'f')]))];
   else c = [el('img', { src: FX[S.fx][1], alt: fxn() }), el('div', { class: 'name' }, fxn())];
   $('screen').replaceChildren(...c);
 }
 const fxn = () => t().fxn.split('|')[S.fx];
-function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.setProperty('--r', (parseInt($('wheel').style.getPropertyValue('--r') || 0) + 14 * d) + 'px'); if (S.step < 8) { $('screen').replaceChildren(el('img', { src: FX[S.fx][1], alt: '' }), el('div', { class: 'name' }, fxn())); } else screen(); }
+function turn(d) { S.fx = (S.fx + d + FX.length) % FX.length; $('wheel').style.setProperty('--r', (parseInt($('wheel').style.getPropertyValue('--r') || 0) + 14 * d) + 'px'); if (S.step !== 9) { $('screen').replaceChildren(el('img', { src: FX[S.fx][1], alt: '' }), el('div', { class: 'name' }, fxn())); } else screen(); }
 $('wheel').onclick = $('next').onclick = () => turn(1); $('prev').onclick = () => turn(-1);
 let wt = 0; $('side').addEventListener('wheel', e => { e.preventDefault(); if (Date.now() - wt > 160 && Math.abs(e.deltaY) > 2) { wt = Date.now(); turn(e.deltaY > 0 ? 1 : -1); } }, { passive: false });
 
-const news = T => { const e = (v, x) => el('p', {}, el('b', {}, v), ' ', x), [a, ...z] = T.chv, V = ['v0.11', 'v0.10', 'v0.9', 'v0.8', 'v0.7', 'v0.6', 'v0.5']; return [el('h3', { id: 'newsh' }, T.ch), e(V[0], a), el('details', {}, el('summary', {}, T.chOld), ...z.map((x, i) => e(V[i + 1], x)), el('p', {}, el('a', { href: REPO + '/blob/main/CHANGELOG.md' }, T.chAll)))]; };
+const news = T => { const e = (v, x) => el('p', {}, el('b', {}, v), ' ', x), [a, ...z] = T.chv, V = ['v1.0.0', 'v0.11', 'v0.10', 'v0.9', 'v0.8', 'v0.7', 'v0.6', 'v0.5']; return [el('h3', { id: 'newsh' }, T.ch), e(V[0], a), el('details', {}, el('summary', {}, T.chOld), ...z.map((x, i) => e(V[i + 1], x)), el('p', {}, el('a', { href: REPO + '/blob/main/CHANGELOG.md' }, T.chAll)))]; };
 const CHECK = '<svg class="tk" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.500 8.500l4 4 7-8.500"/></svg>';
-const ICONS = ['<rect x="2.500" y="5.500" width="19" height="13" rx="2"/><path d="M6 9h9v6H6zM18.500 9v3"/>', '<path d="M6 3h8l4 4v14H6zM12 9.500v7m-3-3 3 3 3-3"/>', '<circle cx="10.500" cy="10.500" r="7"/><path d="m7.500 10.500 2.200 2.200 3.800-4M15.700 15.700 21 21"/>', '<rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4m4-4v4m-4 10v4m4-4v4M3 10h4m-4 4h4m10-4h4m-4 4h4"/>', '<path d="M6 7V4.500h12V7M12 4.500v10M9.500 14.500h5M4 19.500h16"/>', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>', '<path d="M12 3v5m0 8v5M3 12h5m8 0h5M6 6l3 3m6 6 3 3M18 6l-3 3m-6 6-3 3"/>', '<path d="M13 2.500 5 14h6l-1 7.500L19 10h-6z"/>', '<circle cx="12" cy="12" r="9"/><path d="m8 12.300 3 3 5-6"/>'].map(x => '<svg viewBox="0 0 24 24" aria-hidden="true">' + x + '</svg>');
+const ICONS = ['<rect x="2.500" y="5.500" width="19" height="13" rx="2"/><path d="M6 9h9v6H6zM18.500 9v3"/>', '<path d="M6 3h8l4 4v14H6zM12 9.500v7m-3-3 3 3 3-3"/>', '<circle cx="10.500" cy="10.500" r="7"/><path d="m7.500 10.500 2.200 2.200 3.800-4M15.700 15.700 21 21"/>', '<rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4m4-4v4m-4 10v4m4-4v4M3 10h4m-4 4h4m10-4h4m-4 4h4"/>', '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.600 2.600 3.800 5.600 3.800 9s-1.200 6.400-3.800 9c-2.600-2.600-3.800-5.600-3.800-9S9.400 5.600 12 3z"/>', '<path d="M6 7V4.500h12V7M12 4.500v10M9.500 14.500h5M4 19.500h16"/>', '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/>', '<path d="M12 3v5m0 8v5M3 12h5m8 0h5M6 6l3 3m6 6 3 3M18 6l-3 3m-6 6-3 3"/>', '<path d="M13 2.500 5 14h6l-1 7.500L19 10h-6z"/>', '<circle cx="12" cy="12" r="9"/><path d="m8 12.300 3 3 5-6"/>'].map(x => '<svg viewBox="0 0 24 24" aria-hidden="true">' + x + '</svg>');
 let setLang;
 function draw(light) {
-  const T = t(); document.documentElement.lang = S.lang; setLang(S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi; $('kofih').textContent = T.kofih; $('kofip').textContent = T.kofip; $('coffee').hidden = S.step === 8; $('ldemo').textContent = T.demo; $('ldemo').href = $('tdemo').href = 'demo.html?lang=' + S.lang; $('tdemo').firstElementChild.textContent = T.demo;
+  const T = t(); document.documentElement.lang = S.lang; setLang(S.lang); $('head').textContent = T.head; $('lead').textContent = T.lead; $('risk').textContent = T.risk; $('news').replaceChildren(...news(T)); $('lsrc').textContent = T.source; $('lkofi').textContent = T.kofi; $('kofih').textContent = T.kofih; $('kofip').textContent = T.kofip; $('coffee').hidden = S.step === 9; $('ldemo').textContent = T.demo; $('ldemo').href = $('tdemo').href = 'demo.html?lang=' + S.lang; $('tdemo').firstElementChild.textContent = T.demo;
   $('steps').replaceChildren(...T.steps.map((x, i) => { const b = el('button', { 'data-n': i + 1, 'aria-label': (i + 1) + '. ' + x, disabled: open(i) ? null : '', onclick: () => go(i) }, el('span', {}, x)); b.insertAdjacentHTML('afterbegin', ICONS[i]); if (S.done[i] === 1) b.insertAdjacentHTML('beforeend', CHECK); if (S.done[i] === 2) b.append(el('small', {}, T.skipped)); return el('li', { 'aria-current': i === S.step ? 'step' : null }, b); }));
-  const k = S.step + 1, f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
+  $('return').replaceChildren(el('li', { 'aria-current': S.step === BACK ? 'step' : null }, (() => { const b = el('button', { onclick: () => go(BACK) }, el('span', {}, T.sB)); b.insertAdjacentHTML('afterbegin', '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 4 10l5 5M4.500 10H14a5.500 5.500 0 0 1 0 11h-4"/></svg>'); return b; })()));
+  const k = KEY[S.step], f = light && document.activeElement && document.activeElement.type === 'checkbox' ? [...document.querySelectorAll('#main input')].indexOf(document.activeElement) : -1;
   $('main').replaceChildren(el('h2', {}, T['s' + k]), el('p', {}, T['p' + k]), ...V[S.step]().filter(Boolean)); if (f >= 0) document.querySelectorAll('#main input')[f].focus();
   screen();
 }
-setLang = langMenu($('lang'), l => { S.lang = l; if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); });
+setLang = langMenu($('lang'), l => { S.lang = l; if (!S.langsSet) S.langs = EXTRA.includes(l) ? [l] : []; if (!S.langsSet && S.langs.length) packs().catch(() => { }); if (!S.chosen) { S.sets = pair(); S.made = null; } keep(); draw(); });
 /* ---- to the demo and back: everything that is filled in waits in this browser and is deleted as soon as it was read ---- */
 const DB = f => new Promise((ok, no) => { const r = indexedDB.open('mpfx', 1); r.onupgradeneeded = () => r.result.createObjectStore('s'); r.onerror = no; r.onsuccess = () => { try { const x = r.result.transaction('s', 'readwrite'), q = f(x.objectStore('s')); x.oncomplete = () => { r.result.close(); ok(q && q.result); }; x.onerror = x.onabort = no; } catch (e) { r.result.close(); no(e); } }; });
-const HOLD = ['step', 'done', 'ticks', 'dump', 'dumpOk', 'stock', 'stockOk', 'made', 'model', 'from', 'whole', 'sup', 'file', 'set'];
+const HOLD = ['step', 'done', 'ticks', 'dump', 'dumpOk', 'stock', 'stockOk', 'made', 'model', 'from', 'whole', 'file', 'set', 'langs', 'langsSet', 'first'];
 for (const i of ['ldemo', 'tdemo']) $(i).addEventListener('click', async e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey || (!S.step && S.model == null)) return; e.preventDefault(); const h = $(i).href, o = {}; for (const k of HOLD) o[k] = S[k]; if (o.dumpOk === 'wait') o.dump = o.dumpOk = null; if (o.stockOk === 'wait') o.stock = o.stockOk = null; if (S.vid) o.cut = [S.vid.from, S.vid.len];
   try { await Promise.race([DB(s => s.put(o, 'state')), sleep(3000)]); sessionStorage.setItem('mpfx-back', '1'); } catch (x) { console.warn(x); } location.href = h;
 });
+if (EXTRA.includes(S.lang)) { S.langs = [S.lang]; packs().catch(() => { }); }
+DB(s => s.get('original')).then(b => { if (b) { S.kept = true; if (S.step === 3) draw(); } }).catch(() => { });
 async function comeBack() {
-  let was = null; try { was = sessionStorage.getItem('mpfx-back'); sessionStorage.removeItem('mpfx-back'); const o = was ? await DB(s => s.get('state')) : null; DB(s => s.clear()).catch(() => { }); if (!o) return; if (!LINK && TX[mem.lang]) S.lang = mem.lang; const cut = o.cut; delete o.cut; Object.assign(S, o); draw(); if (S.file) { await choose(S.file); if (cut && S.vid) { [S.vid.from, S.vid.len] = cut; draw(); again(); } } } catch (e) { console.warn(e); }
+  let was = null; try { was = sessionStorage.getItem('mpfx-back'); sessionStorage.removeItem('mpfx-back'); const o = was ? await DB(s => s.get('state')) : null; DB(s => s.delete('state')).catch(() => { }); if (!o) return; if (!LINK && TX[mem.lang]) S.lang = mem.lang; const cut = o.cut; delete o.cut; Object.assign(S, o); draw(); if (S.file) { await choose(S.file); if (cut && S.vid) { [S.vid.from, S.vid.len] = cut; draw(); again(); } } } catch (e) { console.warn(e); }
 }
 draw(); comeBack();
 addEventListener('pageshow', e => { if (e.persisted) { try { sessionStorage.removeItem('mpfx-back'); const l = JSON.parse(localStorage.getItem('mpfx') || '{}').lang; if (TX[l] && l !== S.lang) { S.lang = l; draw(); } } catch (x) { } DB(s => s.clear()).catch(() => { }); } });

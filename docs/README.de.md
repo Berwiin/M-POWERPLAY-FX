@@ -5,7 +5,7 @@
 **Live-Effekte, Filmlooks, Rahmen und Titel für den ImmersionRC PowerPlay.**<br>
 Auf dem Bildschirm und in der Aufnahme, umgeschaltet mit dem Rad.
 
-<b>Wähle deine Sprache:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a>
+<b>Wähle deine Sprache:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a> &nbsp;|&nbsp; <a href="README.ja.md">日本語</a> &nbsp;|&nbsp; <a href="README.ko.md">한국어</a> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a> &nbsp;|&nbsp; <a href="README.pt.md">Português</a>
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Schritt für Schritt im Browser"></a>
 
@@ -22,11 +22,11 @@ Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschir
 </div>
 
 > [!TIP]
-> **Die Sprache kannst du überall ändern.** Diese Seite: die Links oben. Die Web-Anleitung: die Knöpfe oben. Das Menü im Gerät: *Allgemein* → *Sprache*.
+> **Die Sprache kannst du überall ändern.** Diese Seite: die Links oben. Die Web-Anleitung: der Knopf oben. Das Menü im Gerät: *Allgemein* → *Sprache*. Japanisch, Koreanisch, Italienisch und Portugiesisch fügst du in der Anleitung zum Menü hinzu.
 
 > [!NOTE]
-> **Es läuft.** Version 0.10 läuft auf einem echten weißen PowerPlay.
-> **Version 0.11 ist neu:** eine Startshow mit Laser, dein eigenes kurzes Video beim Start, rote Knöpfe, die einen ganzen Reiter ausschalten, ein, zwei oder drei Pieptöne und eine [Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de) zum Durchklicken ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus. Wer sichergehen will, nimmt [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **Es läuft.** Version 0.11 läuft auf einem echten weißen PowerPlay.
+> **Version 1.0.0 ist neu:** eine Seite mit fünf Plätzen für Effekte, ein Bild, das nicht mehr springt, Pegelbalken an der Seite, eine Erklärung aller Symbole, mehr Sprachen und eine [Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de) zum Durchklicken ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus. Wer sichergehen will, nimmt [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du benutzt sie auf eigenes Risiko und ohne Garantie. Mach das Backup aus Schritt 2 der Anleitung, es dauert drei Minuten. Keine Verbindung zu ImmersionRC.
@@ -105,7 +105,7 @@ Film läuft mit 16 oder 24 Bildern pro Sekunde, mit Korn, Staub, Kratzern, einer
 
 ![Eigene Titel](img/de/titles.webp)
 
-Schreib in der Web-Anleitung je 30 Zeilen in zwei Sprachen, mit einer Schrift deiner Wahl. Am Gerät wechselst du die Sprache oben in der Liste und wählst die Zeile, einen von 12 Stilen und den Platz. Du siehst den Titel beim Wählen im Bild.
+Schreib in der Web-Anleitung je 15 Zeilen in zwei Sprachen oder mach dir einen eigenen Satz, mit einer Schrift deiner Wahl. Am Gerät wechselst du die Sprache oben in der Liste und wählst die Zeile, einen von 12 Stilen und den Platz. Du siehst den Titel beim Wählen im Bild.
 
 ## Ein Start nach deinem Geschmack
 
@@ -119,7 +119,7 @@ Beim Einschalten trifft ein Laser den Buchstaben, und der zerlegt ihn in alle Fa
 
 **Deine Videos.** Der erste Reiter ist die Liste deiner Videos mit Vorschau. Abspielen, sperren, löschen und sehen, wie viel Platz noch frei ist. Die Leiste des Players sieht aus wie das Menü.
 
-Acht Reiter in der Reihenfolge, in der du sie brauchst. Stil und Stärke stehen direkt unter ihrem Effekt. Beim Blättern ändert sich das Bild sofort, zurück stellt es wieder her. Das Menü öffnet sich dort, wo du warst.
+Acht Reiter in der Reihenfolge, in der du sie brauchst. Effekte haben fünf Plätze nebeneinander: Drück einen, und darunter klappen Effekt, Stil und Stärke auf, der Platz zeigt danach das Symbol. Beim Blättern ändert sich das Bild sofort, zurück stellt es wieder her. Das Menü öffnet sich dort, wo du warst.
 
 **Schieberegler** für Stärke, Helligkeit, Kontrast, Sättigung, Farbton nach Grün oder Lila, schwarze oder weiße Vignette, Zoom, Mikrofon, Bitrate und die Transparenz des Menüs. Rad rechts ist immer mehr. Nur ein Streifen unten, so siehst du, was du tust.
 
@@ -127,16 +127,17 @@ Acht Reiter in der Reihenfolge, in der du sie brauchst. Stil und Stärke stehen 
 
 ![Ein Menü für das Rad](img/de/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文. Sieben Sprachen, 18 Farben für das Menü und für die gewählte Zeile.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Sieben Sprachen sind immer dabei, vier weitere fügst du in der Anleitung hinzu. 18 Farben für das Menü und für die gewählte Zeile.
 
 ## Und die nützlichen Dinge
 
 | | |
 |---|---|
 | **Bitrate** | 4, 8, 16, 24, 30 Mbps oder original |
-| **Bildrate** | 60P / 50P oder 30P / 25P |
+| **Bildrate** | NTSC 60P / PAL 50P oder NTSC 30P / PAL 25P |
+| **Gegen Springen** | die zwei Hälften jedes Fernsehbildes kommen auf dieselbe Höhe, so zittert nichts auf und ab |
 | **Mikrofon** | +18 bis −18 dB, stumm, automatisch |
-| **Tonpegel** | in dB mit Grün, Gelb und Rot wie beim Camcorder |
+| **Tonpegel** | in dB mit Grün, Gelb und Rot wie am Camcorder, unten, oben oder stehend links oder rechts |
 | **Histogramm** | Helligkeit oder RGB, rot sind ausgebranntes Weiß und verlorenes Schwarz |
 | **REC-Zeichen** | REC und die Aufnahmezeit, jedes dort, wo du es willst |
 | **Bild** | 12 Looks, Helligkeit, Kontrast, Sättigung, Farbton nach Grün oder Lila, schwarze oder weiße Vignette, Zoom bis 4× |
@@ -152,7 +153,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文. Sieben Sprache
 
 <p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Schritt für Schritt im Browser"></a></p>
 
-1. Öffne die **[Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** und geh Schritt für Schritt: Backup, Prüfung, Titel, eigener Start, Firmware, Aufspielen.
+1. Öffne die **[Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** und geh Schritt für Schritt: Backup, Prüfung, Sprachen, Titel, eigener Start, Firmware, Aufspielen. Auch der Weg zurück zum Original steht dort.
 2. Erst ausprobieren? Die **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** ist das echte Menü mit allen Effekten, direkt im Browser.
 
 Du brauchst die originale `powerplay.bin` **2.0032.01** von der [Downloadseite des Herstellers](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Sie ist nicht Teil dieses Projekts. Die Anleitung fügt die Effekte im Browser in deine Kopie ein, nichts wird hochgeladen. Der Download geht nicht? Die Anleitung kann sie auch aus der Sicherung von Schritt 2 nehmen.
@@ -177,7 +178,7 @@ Etwas funktioniert nicht, oder dir fehlt ein Effekt, ein Rahmen oder eine Sprach
 
 ## Dank und Lizenz
 
-**Die Nutzung ist kostenlos, aber es ist kein Open Source.** Du darfst es in deine eigenen Geräte laden und mit deinen Videos machen, was du willst. Du darfst es nicht verändern, verkaufen oder erneut veröffentlichen. Soll etwas anders sein oder willst du es woanders verwenden? Schreib mir. Der genaue Text steht in [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Schriften: Saira und Noto Sans SC, beide SIL Open Font License. Die Idee mit Rad und Stärke stammt aus Firmware im Camcorder-Stil wie INVIZ REPLAY, Code und Bilder hier sind alle eigene. Die PowerPlay-Firmware gehört ihren Eigentümern und ist nicht Teil dieses Repositorys.
+**Die Nutzung ist kostenlos, aber es ist kein Open Source.** Du darfst es in deine eigenen Geräte laden und mit deinen Videos machen, was du willst. Du darfst es nicht verändern, verkaufen oder erneut veröffentlichen. Soll etwas anders sein oder willst du es woanders verwenden? Schreib mir. Der genaue Text steht in [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Schriften: Saira und Noto Sans SC, JP, KR, alle SIL Open Font License. Die Idee mit Rad und Stärke stammt aus Firmware im Camcorder-Stil wie INVIZ REPLAY, Code und Bilder hier sind alle eigene. Die PowerPlay-Firmware gehört ihren Eigentümern und ist nicht Teil dieses Repositorys.
 
 ## Unterstütze das Projekt
 

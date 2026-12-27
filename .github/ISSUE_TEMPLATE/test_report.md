@@ -8,7 +8,7 @@ labels: test-report
 **Device:** white / black / other:
 **Firmware before (General > Firmware Version):**
 **Did the guide say your backup matches:**
-**Version flashed (0.9, 0.10 or 0.11):**
+**Version flashed (0.10, 0.11 or 1.0.0):**
 
 **If the menu shows "FX: ...", what exactly:**
 
@@ -22,6 +22,7 @@ labels: test-report
 - [ ] The sound level moves before and during a recording
 - [ ] One beep when a recording starts, two when it stops
 - [ ] The start show with the laser runs smoothly (or my own picture or video)
+- [ ] With 60P / 50P the picture does not tremble up and down
 - [ ] The red buttons switch off only their own tab
 
 **General > Speed Info, numbers on the screen (with an effect on):**
