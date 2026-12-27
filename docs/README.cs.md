@@ -11,7 +11,7 @@ Na displeji i v nahrávce, přepínají se kolečkem.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs"><img src="img/cs/demo.svg" width="760" alt="Vyzkoušej menu. Skutečné menu a všechny efekty přímo v prohlížeči"></a>
 
-**Uprav si ho podle sebe.** V průvodci si vložíš vlastní úvodní obrázek nebo krátké video a napíšeš vlastní titulky ve dvou jazycích.
+**Uprav si ho podle sebe.** V průvodci si vložíš vlastní úvodní obrázek nebo krátké video, napíšeš vlastní titulky a vybereš nálepky.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs"><img src="img/cs/device.webp" width="640" alt="ImmersionRC PowerPlay: Efekty se střídají jeden za druhým"></a>
 
@@ -25,8 +25,8 @@ Je to pro tuhle věc: **ImmersionRC PowerPlay**, malý rekordér s displejem pro
 > **Jazyk si můžeš změnit všude.** Tahle stránka: odkazy nahoře. Webový průvodce: tlačítko nahoře. Menu v PowerPlayi: *Obecné* → *Jazyk*. Japonštinu, korejštinu, italštinu a portugalštinu si do menu přidáš v průvodci.
 
 > [!NOTE]
-> **Funguje to.** Verze 0.11 běží na skutečném bílém PowerPlayi.
-> **Verze 1.0.0 je nová:** stránka s pěti místy pro efekty, obraz, který už neposkakuje, zvukové ukazatele na straně, vysvětlení všech ikon, další jazyky a [demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs), které si proklikáš ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká. Když chceš jistotu, vezmi [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **Funguje to.** Verze 1.0.0 běží na skutečném bílém PowerPlayi.
+> **Verze 1.1.0 je nová:** tři titulky a dvě nálepky najednou, 70 nálepek na výběr, snímky za sekundu s NTSC a PAL i vlastní hodnota od 1 do 60, krátká vysvětlení vedle menu ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Používáš ho na vlastní riziko a bez záruky. Udělej si zálohu podle kroku 2 v průvodci, zabere tři minuty. Projekt nemá nic společného s firmou ImmersionRC.
@@ -105,7 +105,9 @@ Film běží rychlostí 16 nebo 24 snímků za sekundu, se zrnem, prachem, škr�
 
 ![Vlastní titulky](img/cs/titles.webp)
 
-Ve webovém průvodci si napíšeš 15 nápisů v každém ze dvou jazyků, nebo si uděláš vlastní sadu, a to písmem podle sebe. Na zařízení nahoře v seznamu přepneš jazyk a vybereš nápis, jeden z 12 stylů a místo. Titulek při výběru rovnou vidíš v obraze.
+Pět míst a ve videu můžou být všechna najednou. Tři jsou na text, v každém 15 nápisů: v jazyce menu, anglicky a vlastní, písmem podle sebe, ve 12 stylech a na šesti místech. Dvě jsou na nálepky: k dispozici je 70 fotorealistických, ve webovém průvodci se každá zapne nebo vypne kliknutím a na PowerPlayi se nastaví velikost a roh. Všechno při výběru rovnou vidíš v obraze.
+
+<p align="center"><img src="img/stickers.webp" width="760" alt="Nálepka"></p>
 
 ## Začíná po tvém
 
@@ -119,7 +121,7 @@ Po zapnutí najde laser písmeno a to ho rozloží na všechny barvy světla. Ne
 
 **Tvoje videa.** První záložka je seznam videí s náhledem. Přehraješ je, zamkneš, smažeš a vidíš, kolik zbývá místa. Lišta přehrávače vypadá stejně jako menu.
 
-Osm záložek v pořadí, v jakém je potřebuješ. Efekty mají pět míst vedle sebe: stiskni jedno a rozbalí se pod ním efekt, styl a síla, místo pak ukazuje ikonu. Při listování se obraz hned mění, zpět ho vrátí. Menu se otevře tam, kde jsi skončil.
+Devět záložek v pořadí, v jakém je potřebuješ. Efekty mají pět míst vedle sebe: stiskni jedno a rozbalí se pod ním efekt, styl a síla, místo pak ukazuje ikonu. Při listování se obraz hned mění, zpět ho vrátí. Menu se otevře tam, kde jsi skončil. Vedle stojí krátké vysvětlení toho, co právě vybíráš, dá se vypnout.
 
 **Posuvníky** na sílu, jas, kontrast, sytost, vinětaci, zoom, mikrofon, datový tok a průhlednost menu. Kolečko doprava je vždycky víc. Jen proužek dole, takže vidíš, co děláš.
 
@@ -134,7 +136,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | | |
 |---|---|
 | **Datový tok** | 4, 8, 16, 24, 30 Mbps nebo původní |
-| **Snímky/s** | NTSC 60P / PAL 50P nebo NTSC 30P / PAL 25P |
+| **Snímky/s** | 60 nebo 30 fps (NTSC), 50 nebo 25 fps (PAL), 24 fps jako v kině, nebo vlastní číslo od 1 do 60 |
 | **Proti poskakování** | obě půlky každého televizního snímku se srovnají do stejné výšky, takže se nic netřese nahoru a dolů |
 | **Mikrofon** | +18 až −18 dB, ztlumit, automaticky |
 | **Úroveň zvuku** | v dB se zelenou, žlutou a červenou jako na videokameře, dole, nahoře nebo nastojato vlevo či vpravo |
@@ -144,7 +146,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Na obraze** | REC, čas, PLAY, přetáčení, hledáček, kino pruhy, třetiny |
 | **Pípnutí start** | jednou = nahrává, dvakrát = konec, nebo jak chceš: jednou, dvakrát, třikrát nebo vůbec. Ty je slyšíš, ve videu nejsou |
 | **Kolečko** | v živém obraze: otočit = efekt, podržet = síla |
-| **Automat. vypnutí** | po 1 až 60 minutách bez obrazu a bez tlačítek |
+| **Automat. vypnutí** | po 1 až 60 minutách bez signálu, bez zvuku a bez tlačítek |
 | **Vypnout vše** | červené tlačítko na konci záložky: naráz vypne všechny efekty nebo všechny překryvy, obraz vrátí na výchozí hodnoty |
 
 **Co si pamatuje.** Jazyk, barvy, ikony, pípání, datový tok, mikrofon a ostatní nastavení zůstanou vždycky. U efektů, rámečků a titulků si vybereš: *Obecné* → *Pamatovat efekty*. Výchozí je vypnuto, pak je každý start čistý. Kdyby zapamatovaný efekt zlobil, podrž kolečko hned po zapnutí a nastartuje bez něj.

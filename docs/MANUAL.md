@@ -3,7 +3,7 @@
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 0.11 runs on a real white PowerPlay.** Version 1.0.0 passed all tests in the emulator, the device test is still to come.
+> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 1.0.0 runs on a real white PowerPlay.** Version 1.1.0 passed all tests in the emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -101,7 +101,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 | **It matches** | Go on. |
 | **It does not match** | **Stop. Do not flash anything.** Your PowerPlay has different firmware or hardware. |
 
-3. Right now click **Save my way back**. You get `powerplay-original.bin`, which puts your PowerPlay back **exactly as it is today**, settings included. Keep it with the backup.
+3. Right now click **Save the restore file**. You get `powerplay-original.bin`, which puts your PowerPlay back **exactly as it is today**, settings included. Keep it with the backup.
 
 ---
 
@@ -109,9 +109,9 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 ## 4. Make the modified firmware
 
-1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one. If the download does not work, click **Use my backup**: your backup from chapter 2 contains the same firmware and the guide takes it from there.
+1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one. If the download does not work, click **Use the backup**: your backup from chapter 2 contains the same firmware and the guide takes it from there.
 2. Step **Menu language**: seven languages are always inside. Tick Japanese, Korean, Italian or Portuguese when you want one of them too, and choose the language the PowerPlay speaks after switching on. The line at the bottom of the start screen uses it as well.
-2. Step **Titles**: two columns, one for each language, with 15 lines from top to bottom. Choose the languages and change the lines, or choose **Custom** and write all 15 yourself. Then the lettering, or leave everything. On the device you change the language at the top of the title list.
+2. Step **Titles**: five places, the same as on the PowerPlay. *Titles 1* are in the language of the menu, *Titles 2* in English, *Titles 3* are empty for your own 15 lines. Every line and every language can be changed, and you choose the lettering. The last two places are for stickers: a click switches each of the 70 on or off. Space for the start video is always reserved.
 3. Step **Start screen**: what you see when you switch the camera on. Keep our show with the laser, or drop your own picture or video there. A video may have 3 seconds: move the frame to the part you want and set the length. The guide makes it fit into the memory by itself, short and calm parts look best.
 4. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
 
@@ -128,8 +128,8 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 1. **Did you do chapters 2 and 3?** Backup in two places and the check said it matches? If not, go back.
 2. **Fully charge** the PowerPlay and keep the charger connected.
-3. Format the card as FAT32.
-4. Copy **only** the modified `powerplay.bin` to the card:
+3. The card must be FAT32. A card that already works in the PowerPlay does not have to be formatted.
+4. Copy the modified `powerplay.bin` to the card. `DCIM` and `IndexData.txt` may stay there, nothing has to be deleted:
    * directly on the card, not in a folder,
    * named exactly `powerplay.bin`,
    * **no** `mcu.bin` and no `DumpNor2SD.bin` on the card.
@@ -147,7 +147,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 1. Does the PowerPlay start and show the live picture?
 2. Settings return to defaults after an update. Check **date, time and video quality**.
-3. First comes the start show (any button skips it), then the live picture. In the menu there are eight icons on the left and rows beside them. If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send me that text.
+3. First comes the start show (any button skips it), then the live picture. In the menu there are nine icons on the left and rows beside them. If the original blue menu opens with a line **FX: ...**, the effects did not load and the camera works like the original. Please send me that text.
 4. **Your language:** the one you chose in the guide is already set. You can change it any time in the last tab (the gear), row **Language**.
 5. Start with something light: *Effect 1* → *B&W*. Record a short clip and play it back. Then try the others.
 
@@ -193,11 +193,12 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 | **Files** | your videos with a preview: play, lock, delete. The original player, delete all, format, free space |
 | **Effects** | five places side by side for five effects on top of each other. Press a place and its effect, style and strength unfold below it, back closes it and the place shows the icon. Below them automatic changes, and a big red button that switches all effects off |
 | **Picture** | colours, brightness, contrast, saturation, tint from green to purple, vignette in black or white, zoom. The red button at the end brings back the default values |
-| **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture, random disturbance, start and end of a clip, title with its style and place. The red button at the end switches all of them off |
-| **Recording** | mode, quality, bitrate, NTSC 60P / PAL 50P or NTSC 30P / PAL 25P, bounce fix, clip time, time lapse. Bitrate and frame rate count from the next recording |
+| **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture, random disturbance, start and end of a clip. The red button at the end switches all of them off |
+| **Titles** | five places side by side: three titles with style and place, two stickers with size and place. All of them can be in the video at once. The red button switches them off |
+| **Recording** | mode, quality, bitrate, frame rate (60, 30 NTSC, 50, 25 PAL, 24 cinema or your own from 1 to 60), bounce fix, clip time, time lapse. Bitrate and frame rate count from the next recording |
 | **Sound** | sound recording, microphone in dB, start beep and stop beep, a beep every few minutes that reminds you that it is still recording, button beep |
 | **Display** | icons, histogram (also in RGB), sound level in dB, place of REC and of the recording time, speed info |
-| **General** | a guide to all icons, language, colours and transparency of the menu, wheel, remember effects, start show, automatic power off, clock, version with a QR code, support me, reset |
+| **General** | a guide to all icons, language, colours and transparency of the menu, hints beside the menu, wheel, remember effects, start show, automatic power off, clock, version with a QR code, support me, reset |
 
 **Files.** The newest video is on top. Press the wheel on a video and choose *Play*, *Lock* or *Delete*. A locked video survives *Delete All*. When you leave the player you are back in the list.
 
@@ -209,12 +210,14 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 
 **What an icon means.** *General* → *Icon Guide* lists all icons with their names in the order of the alphabet. The crossed out eye beside the heading *Display* says that everything in that tab is only on the screen and never in the video.
 
-**Bounce fix.** An analog camera sends every picture in two halves, and one of them belongs one row lower. The original firmware shows both at the same height, so everything trembles up and down. *Recording* → *Bounce Fix* finds out which half is which and moves it to its place. It is on by default and only matters for 60P / 50P.
+**Frame rate.** The camera decides how many pictures there are: NTSC (America, Japan) sends 60 a second, PAL (Europe) sends 50. The PowerPlay can record all of them or fewer, but never more. Smoothest are the numbers of your own standard: 60 or 30 with NTSC, 50 or 25 with PAL. *Custom* opens a slider from 1 to 60: below 24 the file keeps a usual frame rate, so every player opens it, and only the picture changes as rarely as you want. Flickering lamps cannot be cured here, they depend on the shutter of the camera: in Europe use a PAL camera, in America an NTSC one.
 
-**Automatic power off.** *General* → *Auto Power Off*. After the chosen time without a camera picture and without a button the PowerPlay switches itself off. Ten seconds before that it warns you, and it never does so while recording.
+**Bounce fix.** An analog camera sends every picture in two halves, and one of them belongs one row lower. The original firmware shows both at the same height, so everything trembles up and down. *Recording* → *Bounce Fix* finds out which half is which and moves it to its place. It is on by default and only matters for 60 / 50 fps.
+
+**Automatic power off.** *General* → *Auto Power Off*. After the chosen time without a camera signal, without sound and without a button the PowerPlay switches itself off. The noise you see without a camera does not count as a picture. Ten seconds before that it warns you, and it never does so while recording.
 
 > [!TIP]
-> Five effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30P / 25P** gives it twice the time. *Display* → *Speed Info* shows what it costs, please send me these numbers.
+> Five effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30 / 25 fps** gives it twice the time. *Display* → *Speed Info* shows what it costs, please send me these numbers.
 
 ### 5.6 What to try
 

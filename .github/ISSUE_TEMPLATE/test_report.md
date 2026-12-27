@@ -8,7 +8,7 @@ labels: test-report
 **Device:** white / black / other:
 **Firmware before (General > Firmware Version):**
 **Did the guide say your backup matches:**
-**Version flashed (0.10, 0.11 or 1.0.0):**
+**Version flashed (0.11, 1.0.0 or 1.1.0):**
 
 **If the menu shows "FX: ...", what exactly:**
 

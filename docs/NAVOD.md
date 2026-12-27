@@ -3,7 +3,7 @@
 <b>Vyber si jazyk:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** tě provede všemi kroky a v **[demu](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** si vyzkoušíš celé menu. Tady jsou podrobnosti. **Verze 0.11 běží na skutečném bílém PowerPlayi.** Verze 1.0.0 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
+> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** tě provede všemi kroky a v **[demu](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** si vyzkoušíš celé menu. Tady jsou podrobnosti. **Verze 1.0.0 běží na skutečném bílém PowerPlayi.** Verze 1.1.0 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Děláš to na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -101,7 +101,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 | **Sedí** | Můžeš pokračovat. |
 | **Nesedí** | **Konec. Nic nenahrávej.** Tvůj PowerPlay má jiný firmware nebo jiný hardware. |
 
-3. Hned teď klikni na **Uložit cestu zpátky**. Stáhne se `powerplay-original.bin`, který vrací tvůj PowerPlay **přesně do dnešního stavu**, včetně nastavení. Ulož ho k záloze.
+3. Hned teď klikni na **Uložit soubor pro obnovu**. Stáhne se `powerplay-original.bin`, který vrací tvůj PowerPlay **přesně do dnešního stavu**, včetně nastavení. Ulož ho k záloze.
 
 ---
 
@@ -109,9 +109,9 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 ## 4. Výroba upraveného firmwaru
 
-1. Krok **Originální firmware**: přetáhni originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený. Kdyby nešel stáhnout, klikni na **Použít moji zálohu**: záloha z kapitoly 2 obsahuje stejný firmware a průvodce si ho vezme z ní.
+1. Krok **Originální firmware**: přetáhni originální `powerplay.bin` v2.0032.01. Když stránka napíše, že je to jiný soubor, máš jinou verzi nebo už upravený. Kdyby nešel stáhnout, klikni na **Použít zálohu**: záloha z kapitoly 2 obsahuje stejný firmware a průvodce si ho vezme z ní.
 2. Krok **Jazyk menu**: sedm jazyků je uvnitř vždycky. Když chceš i japonštinu, korejštinu, italštinu nebo portugalštinu, zaškrtni je, a vyber jazyk, kterým PowerPlay mluví po zapnutí. Používá ho i nápis dole na úvodní obrazovce.
-2. Krok **Titulky**: dva sloupce, každý pro jeden jazyk, a v něm 15 nápisů shora dolů. Vyber jazyky a přepiš nápisy, nebo zvol **Vlastní** a napiš si všech 15 podle sebe. Pak písmo, nebo všechno nech. Na zařízení jazyk přepneš nahoře v seznamu titulků.
+2. Krok **Titulky**: pět míst, stejných jako na PowerPlayi. *Titulky 1* jsou v jazyce menu, *Titulky 2* anglicky a *Titulky 3* jsou prázdné pro tvých 15 nápisů. Každý nápis i jazyk můžeš změnit a vybereš si písmo. Poslední dvě místa jsou na nálepky: každá ze 70 se zapne nebo vypne kliknutím. Místo pro úvodní video je vždy rezervováno.
 3. Krok **Úvod**: co uvidíš po zapnutí. Nech naši show s laserem, nebo tam přetáhni vlastní obrázek či video. Video může mít 3 vteřiny: posuň rámeček na kousek, který chceš, a nastav délku. Průvodce ho sám upraví, aby se vešel do paměti. Nejlíp vypadají krátké a klidné záběry.
 4. Krok **Výroba firmwaru**: jedno kliknutí a uloží se nový `powerplay.bin`.
 
@@ -128,8 +128,8 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 1. **Udělal jsi kapitoly 2 a 3?** Máš zálohu na dvou místech a kontrola napsala Sedí? Jestli ne, vrať se.
 2. PowerPlay **plně nabij** a nech připojenou nabíječku.
-3. Naformátuj kartu na FAT32.
-4. Na kartu nakopíruj **jen** upravený `powerplay.bin`:
+3. Karta musí být na FAT32. Kartu, která v PowerPlayi už funguje, není potřeba formátovat.
+4. Na kartu nakopíruj upravený `powerplay.bin`. `DCIM` a `IndexData.txt` na ní můžou zůstat, nic se nemusí mazat:
    * přímo na kartu, ne do složky,
    * název přesně `powerplay.bin`,
    * na kartě **nesmí být** `mcu.bin` ani `DumpNor2SD.bin`.
@@ -147,7 +147,7 @@ Tenhle soubor ti umí uložit webový průvodce. Ručně: musí ležet přímo n
 
 1. Naběhne PowerPlay a vidíš živý obraz?
 2. Nastavení se po aktualizaci vrací na výchozí hodnoty. Zkontroluj **datum, čas a kvalitu videa**.
-3. Nejdřív se ukáže úvodní show (kterékoli tlačítko ji přeskočí), pak živý obraz. V menu je vlevo osm ikon a vedle nich řádky. Když se místo toho otevře původní modré menu s řádkem **FX: ...**, efekty se nenačetly a zařízení funguje jako originál. Pošli mi prosím ten text.
+3. Nejdřív se ukáže úvodní show (kterékoli tlačítko ji přeskočí), pak živý obraz. V menu je vlevo devět ikon a vedle nich řádky. Když se místo toho otevře původní modré menu s řádkem **FX: ...**, efekty se nenačetly a zařízení funguje jako originál. Pošli mi prosím ten text.
 4. **Tvůj jazyk:** je nastavený ten, který sis vybral v průvodci. Změnit ho můžeš kdykoli v poslední záložce (ozubené kolečko), řádek **Language → Čeština**.
 5. Nejdřív zkus něco lehkého: *Efekt 1* → *Černobílá*. Nahraj krátké video a pusť si ho. Potom zkoušej další.
 
@@ -193,11 +193,12 @@ V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka z
 | **Soubory** | tvoje videa s náhledem: přehrát, zamknout, smazat. Původní přehrávač, smazat vše, formát, volné místo |
 | **Efekty** | pět míst vedle sebe pro pět efektů na sobě. Stiskni místo a rozbalí se pod ním efekt, styl a síla, tlačítko zpět ho zavře a místo ukazuje ikonu. Pod nimi automatické střídání a velké červené tlačítko, které vypne všechny efekty |
 | **Obraz** | barvy, jas, kontrast, sytost, odstín od zelené po fialovou, vinětace černá nebo bílá, zoom. Červené tlačítko na konci vrátí výchozí hodnoty |
-| **Překryvy** | rámeček a jeho přiblížení, obrazovka televize přes všechno, nápisy v obraze, náhodné rušení, začátek a konec klipu, titulek, jeho styl a místo. Červené tlačítko na konci je všechny vypne |
-| **Nahrávání** | režim, kvalita, datový tok, NTSC 60P / PAL 50P nebo NTSC 30P / PAL 25P, proti poskakování, délka klipu, časosběr. Datový tok a snímky platí od další nahrávky |
+| **Překryvy** | rámeček a jeho přiblížení, obrazovka televize přes všechno, nápisy v obraze, náhodné rušení, začátek a konec klipu. Červené tlačítko na konci je všechny vypne |
+| **Titulky** | pět míst vedle sebe: tři titulky se stylem a místem, dvě nálepky s velikostí a místem. Ve videu můžou být všechny najednou. Červené tlačítko je vypne |
+| **Nahrávání** | režim, kvalita, datový tok, snímky za sekundu (60, 30 NTSC, 50, 25 PAL, 24 kino nebo vlastní od 1 do 60), proti poskakování, délka klipu, časosběr. Datový tok a snímky platí od další nahrávky |
 | **Zvuk** | nahrávání zvuku, mikrofon v dB, pípnutí na začátku a na konci, pípnutí jednou za pár minut, které připomene, že se pořád nahrává, pípání tlačítek |
 | **Displej** | ikony, histogram (i v RGB), úroveň zvuku v dB, místo pro REC a časomíru, info o rychlosti |
-| **Obecné** | vysvětlení ikon, jazyk, barvy a průhlednost menu, kolečko, pamatovat efekty, úvodní show, automatické vypnutí, hodiny, verze s QR kódem, podpoř mě, reset |
+| **Obecné** | vysvětlení ikon, jazyk, barvy a průhlednost menu, vysvětlivky vedle menu, kolečko, pamatovat efekty, úvodní show, automatické vypnutí, hodiny, verze s QR kódem, podpoř mě, reset |
 
 **Soubory.** Nejnovější video je nahoře. Stiskni na něm kolečko a vyber *Přehrát*, *Zamknout* nebo *Smazat*. Zamčené video přežije i *Smazat vše*. Když odejdeš z přehrávače, jsi zpátky v seznamu.
 
@@ -209,12 +210,14 @@ V seznamu **vidíš změnu hned v obraze**, ještě než ji potvrdíš. Tečka z
 
 **Co znamená která ikona.** *Obecné* → *Co znamenají ikony* ukáže všechny ikony s názvy podle abecedy. Přeškrtnuté oko vedle nadpisu *Displej* říká, že všechno v téhle záložce je jen na displeji a na videu nebude.
 
-**Proti poskakování.** Analogová kamera posílá každý snímek ve dvou půlkách a jedna z nich patří o řádek níž. Původní firmware ukazuje obě ve stejné výšce, a tak se všechno chvěje nahoru a dolů. *Nahrávání* → *Proti poskakování* pozná, která půlka je která, a posune ji na místo. Je to zapnuté hned od začátku a týká se to jen 60P / 50P.
+**Snímky za sekundu.** Kolik jich je, určuje kamera: NTSC (Amerika, Japonsko) jich posílá 60 za sekundu, PAL (Evropa) 50. PowerPlay může nahrát všechny nebo míň, nikdy víc. Nejplynulejší jsou čísla tvojí normy: u NTSC 60 nebo 30, u PAL 50 nebo 25. *Vlastní* otevře posuvník od 1 do 60: pod 24 má soubor pořád běžnou frekvenci, takže ho otevře každý přehrávač, a jen obraz se mění tak zřídka, jak chceš. Blikání světel se tady vyřešit nedá, záleží na závěrce kamery: v Evropě používej kameru PAL, v Americe NTSC.
 
-**Automatické vypnutí.** *Obecné* → *Automat. vypnutí*. Po zvolené době bez obrazu z kamery a bez tlačítek se PowerPlay sám vypne. Deset vteřin předtím tě upozorní a při nahrávání to nikdy neudělá.
+**Proti poskakování.** Analogová kamera posílá každý snímek ve dvou půlkách a jedna z nich patří o řádek níž. Původní firmware ukazuje obě ve stejné výšce, a tak se všechno chvěje nahoru a dolů. *Nahrávání* → *Proti poskakování* pozná, která půlka je která, a posune ji na místo. Je to zapnuté hned od začátku a týká se to jen 60 / 50 fps.
+
+**Automatické vypnutí.** *Obecné* → *Automat. vypnutí*. Po zvolené době bez signálu z kamery, bez zvuku a bez tlačítek se PowerPlay sám vypne. Zrnění bez kamery se za obraz nepočítá. Deset vteřin předtím tě upozorní a při nahrávání to nikdy neudělá.
 
 > [!TIP]
-> Pět efektů najednou je pro čip hodně práce. Když nestíhá, počítá míň řádků nebo jen každý druhý snímek. **30P / 25P** mu dá dvakrát víc času. *Displej* → *Info o rychlosti* ukáže, kolik to stojí, pošli mi prosím ta čísla.
+> Pět efektů najednou je pro čip hodně práce. Když nestíhá, počítá míň řádků nebo jen každý druhý snímek. **30 / 25 fps** mu dá dvakrát víc času. *Displej* → *Info o rychlosti* ukáže, kolik to stojí, pošli mi prosím ta čísla.
 
 ### 5.6 Co zkusit
 

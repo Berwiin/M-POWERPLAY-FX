@@ -3,7 +3,7 @@
 <b>Wybierz język:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <b>Polski</b> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki, a w **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl)** wypróbujesz całe menu. Tu są szczegóły. **Wersja 0.11 działa na prawdziwym białym PowerPlayu.** Wersja 1.0.0 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
+> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki, a w **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl)** wypróbujesz całe menu. Tu są szczegóły. **Wersja 1.0.0 działa na prawdziwym białym PowerPlayu.** Wersja 1.1.0 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Robisz to na własne ryzyko. Projekt nie jest związany z firmą ImmersionRC.
@@ -109,9 +109,9 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 ## 4. Tworzenie zmienionego firmware
 
-1. Krok z oryginalnym firmware: przeciągnij oryginalny `powerplay.bin` v2.0032.01. Jeśli strona powie, że to inny plik, masz inną wersję albo już zmieniony. Jeśli pobieranie nie działa, kliknij **Użyj mojej kopii**: kopia z rozdziału 2 zawiera ten sam firmware i przewodnik weźmie go stamtąd.
+1. Krok z oryginalnym firmware: przeciągnij oryginalny `powerplay.bin` v2.0032.01. Jeśli strona powie, że to inny plik, masz inną wersję albo już zmieniony. Jeśli pobieranie nie działa, kliknij **Użyj kopii**: kopia z rozdziału 2 zawiera ten sam firmware i przewodnik weźmie go stamtąd.
 2. Krok **Język menu**: siedem języków jest zawsze w środku. Zaznacz japoński, koreański, włoski lub portugalski, jeśli też je chcesz, i wybierz język po włączeniu. Używa go też napis na dole ekranu startowego.
-2. Krok **Tytuły**: dwie kolumny, po jednej na język, w każdej 15 linijek z góry na dół. Wybierz języki i zmień linijki albo wybierz **Własne** i napisz wszystkie 15 po swojemu. Potem czcionka, albo zostaw wszystko. Na urządzeniu język zmienisz na górze listy tytułów.
+2. Krok **Tytuły**: pięć miejsc, tych samych co w PowerPlayu. *Tytuły 1* są w języku menu, *Tytuły 2* po angielsku, a *Tytuły 3* są puste na twoje 15 linijek. Każdą linijkę i język możesz zmienić i wybierasz czcionkę. Ostatnie dwa miejsca są na naklejki: kliknięcie włącza lub wyłącza każdą z 70. Miejsce na film startowy jest zawsze zarezerwowane.
 3. Krok **Start**: co zobaczysz po włączeniu. Zostaw nasz pokaz z laserem albo upuść tam własny obraz lub wideo. Wideo może mieć 3 sekundy: przesuń ramkę na wybrany fragment i ustaw długość. Przewodnik sam dopasuje je do pamięci, najlepiej wyglądają krótkie i spokojne ujęcia.
 4. Ostatni krok: jedno kliknięcie i zapisuje się nowy `powerplay.bin`.
 
@@ -128,8 +128,8 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 1. **Masz za sobą rozdziały 2 i 3?** Kopia w dwóch miejscach i sprawdzenie mówi, że pasuje? Jeśli nie, wróć.
 2. **Naładuj do pełna** PowerPlaya i zostaw podłączoną ładowarkę.
-3. Sformatuj kartę w FAT32.
-4. Skopiuj na kartę **tylko** zmieniony `powerplay.bin`:
+3. Karta musi mieć FAT32. Karty, która już działa w PowerPlayu, nie trzeba formatować.
+4. Skopiuj na kartę zmieniony `powerplay.bin`. `DCIM` i `IndexData.txt` mogą zostać, nic nie trzeba kasować:
    * bezpośrednio na kartę, nie do folderu,
    * z dokładną nazwą `powerplay.bin`,
    * **bez** `mcu.bin` i bez `DumpNor2SD.bin` na karcie.
@@ -147,7 +147,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 1. Czy PowerPlay się uruchamia i pokazuje obraz na żywo?
 2. Po aktualizacji ustawienia wracają do domyślnych. Sprawdź **datę, godzinę i jakość wideo**.
-3. Najpierw pojawia się pokaz startowy (każdy przycisk go pomija), potem obraz na żywo. W menu jest osiem ikon po lewej i wiersze obok. Jeśli otworzy się oryginalne niebieskie menu z wierszem **FX: ...**, efekty się nie wczytały i kamera działa jak oryginał. Wyślij mi proszę ten tekst.
+3. Najpierw pojawia się pokaz startowy (każdy przycisk go pomija), potem obraz na żywo. W menu jest dziewięć ikon po lewej i wiersze obok. Jeśli otworzy się oryginalne niebieskie menu z wierszem **FX: ...**, efekty się nie wczytały i kamera działa jak oryginał. Wyślij mi proszę ten tekst.
 4. **Twój język:** ustawiony jest ten z przewodnika. Możesz go zmienić w każdej chwili w ostatniej zakładce (koło zębate), wiersz **Language → Polski**.
 5. Zacznij od czegoś lekkiego: *Efekt 1* → *Czarno-białe*. Nagraj krótki klip i odtwórz go. Potem próbuj innych.
 
@@ -193,11 +193,12 @@ Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka
 | **Pliki** | twoje filmy z podglądem: odtwórz, zablokuj, usuń. Oryginalny odtwarzacz, usuń wszystko, format, wolne miejsce |
 | **Efekty** | pięć miejsc obok siebie na pięć efektów jeden na drugim. Naciśnij miejsce, a pod nim rozwiną się efekt, styl i siła, wstecz je zamyka, a miejsce pokazuje ikonę. Pod nimi automatyczna zmiana i duży czerwony przycisk, który wyłącza wszystkie efekty |
 | **Obraz** | kolory, jasność, kontrast, nasycenie, odcień od zielonego do fioletowego, winieta czarna lub biała, zoom. Czerwony przycisk na końcu przywraca wartości domyślne |
-| **Nakładki** | ramka i jej zoom, ekran telewizora na wszystkim, znaki na obrazie, losowe zakłócenia, początek i koniec klipu, tytuł, jego styl i miejsce. Czerwony przycisk na końcu wyłącza wszystkie |
-| **Nagrywanie** | tryb, jakość, bitrate, NTSC 60P / PAL 50P lub NTSC 30P / PAL 25P, bez skakania, długość klipu, timelapse. Bitrate i klatki liczą się od następnego nagrania |
+| **Nakładki** | ramka i jej zoom, ekran telewizora na wszystkim, znaki na obrazie, losowe zakłócenia, początek i koniec klipu. Czerwony przycisk na końcu wyłącza wszystkie |
+| **Tytuły** | pięć miejsc obok siebie: trzy tytuły ze stylem i miejscem, dwie naklejki z rozmiarem i miejscem. Wszystkie mogą być w filmie naraz. Czerwony przycisk je wyłącza |
+| **Nagrywanie** | tryb, jakość, bitrate, klatki na sekundę (60, 30 NTSC, 50, 25 PAL, 24 kino lub własne od 1 do 60), bez skakania, długość klipu, timelapse. Bitrate i klatki liczą się od następnego nagrania |
 | **Dźwięk** | nagrywanie dźwięku, mikrofon w dB, sygnał startu i końca, sygnał co kilka minut, który przypomina, że nadal trwa nagranie, dźwięk klawiszy |
 | **Wyświetlacz** | ikony, histogram (także w RGB), poziom dźwięku w dB, miejsce na REC i czas nagrania, informacja o szybkości |
-| **Ogólne** | znaczenie ikon, język, kolory i przezroczystość menu, kółko, pamiętaj efekty, pokaz startowy, automatyczne wyłączanie, zegar, wersja z kodem QR, wesprzyj mnie, reset |
+| **Ogólne** | znaczenie ikon, język, kolory i przezroczystość menu, podpowiedzi obok menu, kółko, pamiętaj efekty, pokaz startowy, automatyczne wyłączanie, zegar, wersja z kodem QR, wesprzyj mnie, reset |
 
 **Pliki.** Najnowszy film jest na górze. Naciśnij na nim kółko i wybierz *Odtwórz*, *Zablokuj* albo *Usuń*. Zablokowany film przetrwa *Usuń wszystko*. Po wyjściu z odtwarzacza wracasz do listy.
 
@@ -209,12 +210,14 @@ Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka
 
 **Co znaczy ikona.** *Ogólne* → *Znaczenie ikon* pokazuje wszystkie ikony z nazwami w kolejności alfabetycznej. Przekreślone oko obok nagłówka *Wyświetlacz* mówi, że wszystko w tej zakładce jest tylko na ekranie, a nigdy w filmie.
 
-**Bez skakania.** Kamera analogowa wysyła każdy obraz w dwóch połówkach, a jedna z nich powinna być o wiersz niżej. Oryginalny firmware pokazuje obie na tej samej wysokości i wszystko drży w górę i w dół. *Nagrywanie* → *Bez skakania* rozpoznaje połówki i przesuwa jedną na miejsce. Jest włączone od początku i dotyczy tylko 60P / 50P.
+**Klatki na sekundę.** O ich liczbie decyduje kamera: NTSC (Ameryka, Japonia) wysyła 60 na sekundę, PAL (Europa) 50. PowerPlay może nagrać wszystkie albo mniej, nigdy więcej. Najpłynniejsze są liczby twojej normy: 60 lub 30 w NTSC, 50 lub 25 w PAL. *Własna* otwiera suwak od 1 do 60: poniżej 24 plik zachowuje zwykłą liczbę klatek, więc otworzy go każdy odtwarzacz, a tylko obraz zmienia się tak rzadko, jak chcesz. Migania lamp nie da się tu usunąć, zależy ono od migawki kamery: w Europie używaj kamery PAL, w Ameryce NTSC.
 
-**Automatyczne wyłączanie.** *Ogólne* → *Auto wyłącz.*. Po wybranym czasie bez obrazu z kamery i bez przycisków PowerPlay sam się wyłącza. Ostrzega dziesięć sekund wcześniej i nigdy nie robi tego podczas nagrywania.
+**Bez skakania.** Kamera analogowa wysyła każdy obraz w dwóch połówkach, a jedna z nich powinna być o wiersz niżej. Oryginalny firmware pokazuje obie na tej samej wysokości i wszystko drży w górę i w dół. *Nagrywanie* → *Bez skakania* rozpoznaje połówki i przesuwa jedną na miejsce. Jest włączone od początku i dotyczy tylko 60 / 50 fps.
+
+**Automatyczne wyłączanie.** *Ogólne* → *Auto wyłącz.*. Po wybranym czasie bez sygnału z kamery, bez dźwięku i bez przycisków PowerPlay sam się wyłącza. Szum bez kamery nie liczy się jako obraz. Ostrzega dziesięć sekund wcześniej i nigdy nie robi tego podczas nagrywania.
 
 > [!TIP]
-> Pięć efektów naraz to dużo pracy dla układu. Gdy nie nadąża, liczy mniej linii albo tylko co drugi obraz. **30P / 25P** daje mu dwa razy więcej czasu. *Wyświetlacz* → *Info szybkości* pokazuje, ile to kosztuje, wyślij mi proszę te liczby.
+> Pięć efektów naraz to dużo pracy dla układu. Gdy nie nadąża, liczy mniej linii albo tylko co drugi obraz. **30 / 25 fps** daje mu dwa razy więcej czasu. *Wyświetlacz* → *Info szybkości* pokazuje, ile to kosztuje, wyślij mi proszę te liczby.
 
 ### 5.6 Co wypróbować
 

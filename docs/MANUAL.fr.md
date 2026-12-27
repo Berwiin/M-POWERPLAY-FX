@@ -3,7 +3,7 @@
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 0.11 tourne sur un vrai PowerPlay blanc.** La 1.0.0 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 1.0.0 tourne sur un vrai PowerPlay blanc.** La 1.1.0 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -109,9 +109,9 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 ## 4. Crée le firmware modifié
 
-1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié. Si le téléchargement ne marche pas, clique sur **Utiliser ma sauvegarde** : ta sauvegarde du chapitre 2 contient le même firmware et le guide le prend là.
+1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié. Si le téléchargement ne marche pas, clique sur **Utiliser la sauvegarde** : ta sauvegarde du chapitre 2 contient le même firmware et le guide le prend là.
 2. Étape **Langue du menu** : sept langues sont toujours là. Coche le japonais, le coréen, l’italien ou le portugais si tu en veux aussi, et choisis la langue du PowerPlay à l’allumage. La ligne en bas de l’écran de démarrage l’utilise aussi.
-2. Étape **Titres** : deux colonnes, une par langue, avec 15 lignes de haut en bas. Choisis les langues et change les lignes, ou prends **Personnel** et écris les 15 toi-même. Puis la police, ou laisse tout. Sur l’appareil tu changes de langue en haut de la liste des titres.
+2. Étape **Titres** : cinq places, les mêmes que sur le PowerPlay. *Titres 1* sont dans la langue du menu, *Titres 2* en anglais, *Titres 3* sont vides pour tes 15 lignes. Chaque ligne et chaque langue peut être changée, et tu choisis la police. Les deux dernières places sont pour les stickers : un clic active ou désactive chacun des 70. L’espace pour la vidéo de démarrage est toujours réservé.
 3. Étape **Démarrage** : ce que tu vois à l’allumage. Garde notre animation avec le laser, ou dépose ta propre image ou vidéo. Une vidéo peut durer 3 secondes : déplace le cadre sur le passage voulu et règle la durée. Le guide la fait tenir dans la mémoire tout seul, les passages courts et calmes sont les plus beaux.
 4. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
 
@@ -128,8 +128,8 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 1. **As tu fait les chapitres 2 et 3 ?** Sauvegarde à deux endroits et vérification réussie ? Sinon, retourne en arrière.
 2. **Charge complètement** le PowerPlay et laisse le chargeur branché.
-3. Formate la carte en FAT32.
-4. Copie sur la carte **seulement** le `powerplay.bin` modifié :
+3. La carte doit être en FAT32. Une carte qui marche déjà dans le PowerPlay n’a pas besoin d’être formatée.
+4. Copie sur la carte le `powerplay.bin` modifié. `DCIM` et `IndexData.txt` peuvent rester, rien à effacer :
    * directement sur la carte, pas dans un dossier,
    * avec le nom exact `powerplay.bin`,
    * **sans** `mcu.bin` ni `DumpNor2SD.bin` sur la carte.
@@ -147,7 +147,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 1. Le PowerPlay démarre et montre l’image en direct ?
 2. Après une mise à jour, les réglages reviennent aux valeurs par défaut. Vérifie **la date, l’heure et la qualité vidéo**.
-3. D’abord vient l’animation de départ (n’importe quel bouton la passe), puis l’image en direct. Dans le menu il y a huit icônes à gauche et les lignes à côté. Si le menu bleu d’origine s’ouvre avec une ligne **FX: ...**, les effets ne se sont pas chargés et la caméra fonctionne comme l’originale. Envoie-moi ce texte, s’il te plaît.
+3. D’abord vient l’animation de départ (n’importe quel bouton la passe), puis l’image en direct. Dans le menu il y a neuf icônes à gauche et les lignes à côté. Si le menu bleu d’origine s’ouvre avec une ligne **FX: ...**, les effets ne se sont pas chargés et la caméra fonctionne comme l’originale. Envoie-moi ce texte, s’il te plaît.
 4. **Ta langue :** celle que tu as choisie dans le guide est déjà réglée. Tu peux la changer à tout moment dans le dernier onglet (l’engrenage), ligne **Language → Français**.
 5. Commence par quelque chose de léger : *Effet 1* → *Noir et blanc*. Enregistre un petit clip et regarde le. Essaie ensuite les autres.
 
@@ -193,11 +193,12 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 | **Fichiers** | tes vidéos avec aperçu : lire, verrouiller, supprimer. Le lecteur d’origine, tout supprimer, formater, espace libre |
 | **Effets** | cinq places côte à côte pour cinq effets superposés. Appuie sur une place et son effet, son style et sa force s’ouvrent dessous, retour la ferme et la place montre l’icône. En dessous, le changement automatique et un grand bouton rouge qui éteint tous les effets |
 | **Image** | couleurs, luminosité, contraste, saturation, teinte du vert au violet, vignettage noir ou blanc, zoom. Le bouton rouge à la fin remet les valeurs par défaut |
-| **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip, titre avec style et position. Le bouton rouge à la fin les éteint tous |
-| **Enregistrer** | mode, qualité, débit, NTSC 60P / PAL 50P ou NTSC 30P / PAL 25P, anti-sautillement, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
+| **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip. Le bouton rouge à la fin les éteint tous |
+| **Titres** | cinq places côte à côte : trois titres avec style et position, deux stickers avec taille et position. Tous peuvent être dans la vidéo en même temps. Le bouton rouge les éteint |
+| **Enregistrer** | mode, qualité, débit, images par seconde (60, 30 NTSC, 50, 25 PAL, 24 cinéma ou au choix de 1 à 60), anti-sautillement, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
 | **Son** | enregistrement du son, micro en dB, bip de début et de fin, un bip toutes les quelques minutes pour rappeler que ça enregistre toujours, bip des touches |
 | **Affichage** | icônes, histogramme (aussi en RGB), niveau du son en dB, place de REC et de la durée, info vitesse |
-| **Général** | sens des icônes, langue, couleurs et transparence du menu, molette, garder les effets, intro, arrêt automatique, horloge, version avec code QR, soutiens-moi, réinitialiser |
+| **Général** | sens des icônes, langue, couleurs et transparence du menu, aide à côté du menu, molette, garder les effets, intro, arrêt automatique, horloge, version avec code QR, soutiens-moi, réinitialiser |
 
 **Fichiers.** La vidéo la plus récente est en haut. Appuie sur la molette et choisis *Lire*, *Verrouiller* ou *Supprimer*. Une vidéo verrouillée survit à *Tout supprimer*. En quittant le lecteur tu reviens à la liste.
 
@@ -209,12 +210,14 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 
 **Ce que veut dire une icône.** *Général* → *Sens des icônes* montre toutes les icônes avec leur nom par ordre alphabétique. L’œil barré à côté du titre *Affichage* dit que tout ce qui est dans cet onglet n’est que sur l’écran et jamais dans la vidéo.
 
-**Anti-sautillement.** Une caméra analogique envoie chaque image en deux moitiés, et l’une d’elles va une ligne plus bas. Le firmware d’origine montre les deux à la même hauteur, alors tout tremble de haut en bas. *Enregistrer* → *Anti-sautillement* trouve quelle moitié est laquelle et la remet à sa place. C’est activé d’office et ne concerne que 60P / 50P.
+**Images par seconde.** C’est la caméra qui décide : NTSC (Amérique, Japon) en envoie 60 par seconde, PAL (Europe) 50. Le PowerPlay peut toutes les enregistrer ou moins, jamais plus. Le plus fluide, ce sont les nombres de ta norme : 60 ou 30 en NTSC, 50 ou 25 en PAL. *Au choix* ouvre un curseur de 1 à 60 : sous 24, le fichier garde une cadence habituelle pour que tout lecteur l’ouvre, et seule l’image change aussi rarement que tu veux. Le scintillement des lampes ne se règle pas ici, il dépend de l’obturateur de la caméra : en Europe prends une caméra PAL, en Amérique une NTSC.
 
-**Arrêt automatique.** *Général* → *Arrêt auto*. Après le temps choisi sans image de caméra et sans bouton, le PowerPlay s’éteint tout seul. Il prévient dix secondes avant et ne le fait jamais pendant un enregistrement.
+**Anti-sautillement.** Une caméra analogique envoie chaque image en deux moitiés, et l’une d’elles va une ligne plus bas. Le firmware d’origine montre les deux à la même hauteur, alors tout tremble de haut en bas. *Enregistrer* → *Anti-sautillement* trouve quelle moitié est laquelle et la remet à sa place. C’est activé d’office et ne concerne que 60 / 50 fps.
+
+**Arrêt automatique.** *Général* → *Arrêt auto*. Après le temps choisi sans signal de caméra, sans son et sans bouton, le PowerPlay s’éteint tout seul. La neige que l’on voit sans caméra ne compte pas comme une image. Il prévient dix secondes avant et ne le fait jamais pendant un enregistrement.
 
 > [!TIP]
-> Cinq effets à la fois, c’est beaucoup de travail pour la puce. Quand elle ne suit plus, elle calcule moins de lignes ou seulement une image sur deux. **30P / 25P** lui donne deux fois plus de temps. *Affichage* → *Info vitesse* montre ce que ça coûte, envoie-moi ces chiffres, s’il te plaît.
+> Cinq effets à la fois, c’est beaucoup de travail pour la puce. Quand elle ne suit plus, elle calcule moins de lignes ou seulement une image sur deux. **30 / 25 fps** lui donne deux fois plus de temps. *Affichage* → *Info vitesse* montre ce que ça coûte, envoie-moi ces chiffres, s’il te plaît.
 
 ### 5.6 À essayer
 

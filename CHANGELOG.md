@@ -2,6 +2,27 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v1.1.0 (28 December 2026)
+
+**New**
+* **Titles, five places:** three for text and two for stickers, side by side like the effects. All of them can be in the video at the same time, titles in the same place stand above each other.
+* **70 stickers that look like photos:** cassettes, cameras, games, and a whole beach with palms, a flamingo ring and a cocktail. In the web guide a click switches each of them on or off, space for a start video is always kept. Four sizes, nine places.
+* **Classic Tape**, the picture of a video recorder everybody knows from films: PLAY, a red REC that blinks, the battery, the counter, time and date. In *On Picture*. *Date in Picture* below it takes the date and time from the clock, or your own year, month, day, hour and minute. It is also used by *Video 8* and *Camcorder 90s*.
+* **Frame Rate:** 60 fps NTSC, 50 fps PAL, 30 fps NTSC, 25 fps PAL, 24 fps like in the cinema, and *Custom* with a slider from 1 to 60. What is left out is spread evenly.
+* **Hints:** a short explanation of every effect and setting beside the menu. Can be switched off in General.
+* **Icon Guide** in folders: effects, frames, signs on the picture, menu, other signs. Every icon with an explanation.
+* The tabs on the left stay visible on every page of the menu.
+* **Web guide:** from the choice of the language on, the small screen runs the real new menu with your titles, stickers and languages. A checked backup can be used as the original firmware with one click. The case turns black when you choose the black one. A small mark explains why the black one is not tested yet. All texts are shorter and neutral.
+
+**Better**
+* **Mosaic** starts with much smaller pieces. *Stars* stand upright and have round corners.
+* **Auto Power Off** asks the video chip whether there is a signal and listens to the microphone. The noise without a camera no longer counts as a picture.
+* *Speed Info* shows PAL, NTSC or no signal.
+* *Wheel in Live View* says what it is about: turning the wheel outside the menu changes the effect, or does nothing.
+* *3 x* beeps really beep three times, before only two of them were heard.
+* Settings of v1.0.0 are kept after the update.
+* The web guide fits on one screen and does not move between the steps. The steps for flashing are shorter.
+
 ## v1.0.0 (27 December 2026)
 
 **New**

@@ -11,7 +11,7 @@ Sullo schermo e nella registrazione, si cambiano con la rotella.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=it"><img src="img/it/demo.svg" width="760" alt="Prova il menu. Il vero menu e tutti gli effetti, nel browser"></a>
 
-**Fallo tuo.** Nella guida metti la tua immagine di avvio o un breve video e scrivi i tuoi titoli in due lingue.
+**Fallo tuo.** Nella guida metti la tua immagine di avvio o un breve video, scrivi i tuoi titoli e scegli gli adesivi.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=it"><img src="img/it/device.webp" width="640" alt="ImmersionRC PowerPlay: Effetti che cambiano uno dopo l’altro"></a>
 
@@ -25,8 +25,8 @@ Sullo schermo e nella registrazione, si cambiano con la rotella.
 > **Puoi cambiare la lingua ovunque.** Questa pagina: i link in alto. La guida web: il pulsante in alto. Il menu dell’apparecchio: *Generale* → *Lingua*. L’italiano si aggiunge al menu nella guida.
 
 > [!NOTE]
-> **Funziona.** La versione 0.11 gira su un vero PowerPlay bianco.
-> **La versione 1.0.0 è nuova:** una pagina con cinque posti per gli effetti, un’immagine che non saltella più, barre audio di lato, una guida a tutte le icone, altre lingue e una [demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=it) da provare ([novità](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio. Per andare sul sicuro usa la [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **Funziona.** La versione 1.0.0 gira su un vero PowerPlay bianco.
+> **La versione 1.1.0 è nuova:** tre titoli e due adesivi insieme, 70 adesivi, fotogrammi con NTSC e PAL e un valore a scelta da 1 a 60, breve aiuto accanto al menu ([novità](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio.
 
 > [!WARNING]
 > Un firmware modificato può danneggiare l’apparecchio. Lo usi a tuo rischio, senza alcuna garanzia. Fai il backup del passo 2 della guida, bastano tre minuti. Nessun legame con ImmersionRC.
@@ -105,7 +105,9 @@ La pellicola scorre a 16 o 24 immagini al secondo, con grana, polvere, graffi, u
 
 ![I tuoi titoli](img/it/titles.webp)
 
-Scrivi nella guida web 15 righe in ciascuna di due lingue, o crea una serie tutta tua, con il carattere che vuoi. Sull’apparecchio cambi lingua in cima alla lista e scegli la riga, uno dei 12 stili e la posizione. Vedi il titolo nell’immagine mentre lo scegli.
+Cinque posti, e possono stare tutti insieme nel video. Tre sono per il testo, 15 righe ciascuno: nella lingua del menu, in inglese e uno tuo, con il carattere che vuoi, 12 stili e sei posizioni. Due sono per gli adesivi: sono disponibili 70 adesivi fotografici, nella guida web un clic attiva o disattiva ciascuno, dimensione e angolo si impostano sul PowerPlay. Mentre scegli vedi tutto nell’immagine.
+
+<p align="center"><img src="img/stickers.webp" width="760" alt="Adesivo"></p>
 
 ## Un avvio tutto tuo
 
@@ -119,7 +121,7 @@ Accendi e un laser trova la lettera, che lo divide in tutti i colori della luce.
 
 **I tuoi video.** La prima scheda è la lista dei tuoi video con anteprima. Riproducili, bloccali, eliminali e guarda quanto spazio resta. La barra del lettore ha lo stesso aspetto del menu.
 
-Otto schede nell’ordine in cui ti servono. Gli effetti hanno cinque posti affiancati: premine uno e sotto si aprono effetto, stile e intensità, poi il posto mostra l’icona. Mentre scorri l’immagine cambia subito, indietro la ripristina. Il menu si apre dove l’avevi lasciato.
+Nove schede nell’ordine in cui ti servono. Gli effetti hanno cinque posti affiancati: premine uno e sotto si aprono effetto, stile e intensità, poi il posto mostra l’icona. Mentre scorri l’immagine cambia subito, indietro la ripristina. Il menu si apre dove l’avevi lasciato. Accanto c’è una breve spiegazione di ciò che scegli, si può spegnere.
 
 **Cursori** per intensità, luminosità, contrasto, saturazione, vignettatura, zoom, microfono, bitrate e trasparenza del menu. Rotella a destra è sempre di più. Solo una striscia in basso, così vedi quello che fai.
 
@@ -134,7 +136,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | | |
 |---|---|
 | **Bitrate** | 4, 8, 16, 24, 30 Mbps o originale |
-| **Fotogrammi/s** | NTSC 60P / PAL 50P o NTSC 30P / PAL 25P |
+| **Immagini/s** | 60 o 30 fps (NTSC), 50 o 25 fps (PAL), 24 fps come al cinema, o un tuo numero da 1 a 60 |
 | **Anti-tremolio** | le due metà di ogni immagine TV vengono messe alla stessa altezza, così nulla trema su e giù |
 | **Microfono** | da +18 a −18 dB, muto, automatico |
 | **Livello audio** | in dB con verde, giallo e rosso, come su una videocamera, in basso, in alto o in verticale a sinistra o a destra |
@@ -144,7 +146,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Sull'immagine** | REC, ora, PLAY, riavvolgimento, mirino, bande cinema, terzi |
 | **Bip inizio** | uno = registra, due = fermo, o come preferisci: uno, due, tre o nessuno. Tu li senti, il video no |
 | **Rotella** | nell’immagine dal vivo: girare = effetto, tenere = intensità |
-| **Spegnim. auto** | dopo 1 fino a 60 minuti senza immagine e senza tasti |
+| **Spegnim. auto** | dopo 1 fino a 60 minuti senza segnale, senza suono e senza tasti |
 | **Spegni tutto** | un pulsante rosso in fondo alla scheda: spegne insieme tutti gli effetti o tutte le sovrimpressioni, o riporta l’immagine ai valori predefiniti |
 
 **Cosa ricorda.** Lingua, colori, icone, bip, bitrate, microfono e le altre impostazioni restano sempre. Per effetti, cornici e titoli decidi tu: *Generale* → *Ricorda effetti*. Di norma è spento e ogni avvio è pulito. Se un effetto ricordato dà problemi, tieni la rotella subito dopo l’accensione e parte senza.

@@ -11,7 +11,7 @@
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr"><img src="img/fr/demo.svg" width="760" alt="Essaie le menu. Le vrai menu et tous les effets dans ton navigateur"></a>
 
-**Fais-le à ton goût.** Dans le guide tu mets ta propre image de départ ou une courte vidéo et tu écris tes titres en deux langues.
+**Fais-le à ton goût.** Dans le guide tu mets ta propre image de départ ou une courte vidéo, tu écris tes titres et tu choisis tes stickers.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr"><img src="img/fr/device.webp" width="640" alt="ImmersionRC PowerPlay: Les effets changent l’un après l’autre"></a>
 
@@ -25,8 +25,8 @@ C’est pour cet appareil : le **ImmersionRC PowerPlay**, un petit enregistreur 
 > **Tu peux changer la langue partout.** Cette page : les liens en haut. Le guide web : le bouton en haut. Le menu de l’appareil : *Général* → *Langue*. Le japonais, le coréen, l’italien et le portugais s’ajoutent au menu dans le guide.
 
 > [!NOTE]
-> **Ça marche.** La version 0.11 tourne sur un vrai PowerPlay blanc.
-> **La version 1.0.0 est nouvelle :** une page avec cinq places pour les effets, une image qui ne sautille plus, des barres de son sur le côté, un guide de toutes les icônes, plus de langues et une [démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr) à parcourir ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire. Pour jouer la sécurité, prends la [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **Ça marche.** La version 1.0.0 tourne sur un vrai PowerPlay blanc.
+> **La version 1.1.0 est nouvelle :** trois titres et deux stickers en même temps, 70 stickers, images par seconde avec NTSC et PAL et une valeur au choix de 1 à 60, aide courte à côté du menu ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu l’utilises à tes risques, sans garantie. Fais la sauvegarde de l’étape 2 du guide, elle prend trois minutes. Aucun lien avec ImmersionRC.
@@ -105,7 +105,9 @@ Le film tourne à 16 ou 24 images par seconde, avec du grain, de la poussière, 
 
 ![Tes propres titres](img/fr/titles.webp)
 
-Écris 15 lignes dans chacune de deux langues dans le guide web, ou crée ta propre série, avec la police de ton choix. Sur l’appareil tu changes de langue en haut de la liste, puis tu choisis la ligne, l’un des 12 styles et la place. Tu vois le titre dans l’image pendant le choix.
+Cinq places, et toutes peuvent être dans la vidéo en même temps. Trois sont pour le texte, 15 lignes chacune : dans la langue du menu, en anglais et une à toi, avec la police de ton choix, 12 styles et six positions. Deux sont pour les stickers : 70 stickers photographiques sont disponibles, dans le guide web un clic active ou désactive chacun, la taille et le coin se règlent sur le PowerPlay. Tu vois tout dans l’image pendant le choix.
+
+<p align="center"><img src="img/stickers.webp" width="760" alt="Sticker"></p>
 
 ## Un démarrage à toi
 
@@ -119,7 +121,7 @@ Le film tourne à 16 ou 24 images par seconde, avec du grain, de la poussière, 
 
 **Tes vidéos.** Le premier onglet est la liste de tes vidéos avec un aperçu. Lis, verrouille, supprime et vois la place qui reste. La barre du lecteur a le même style que le menu.
 
-Huit onglets dans l’ordre où tu en as besoin. Les effets ont cinq places côte à côte : appuie sur l’une et son effet, son style et sa force s’ouvrent dessous, la place montre ensuite l’icône. En défilant, l’image change tout de suite, retour la rend. Le menu s’ouvre là où tu l’as laissé.
+Neuf onglets dans l’ordre où tu en as besoin. Les effets ont cinq places côte à côte : appuie sur l’une et son effet, son style et sa force s’ouvrent dessous, la place montre ensuite l’icône. En défilant, l’image change tout de suite, retour la rend. Le menu s’ouvre là où tu l’as laissé. À côté, une courte explication de ce que tu choisis, tu peux la couper.
 
 **Curseurs** pour la force, la luminosité, le contraste, la saturation, le vignettage, le zoom, le micro, le débit et la transparence du menu. Molette à droite, c’est toujours plus. Juste une bande en bas, tu vois donc ce que tu fais.
 
@@ -134,7 +136,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | | |
 |---|---|
 | **Débit** | 4, 8, 16, 24, 30 Mbps ou d’origine |
-| **Images/s** | NTSC 60P / PAL 50P ou NTSC 30P / PAL 25P |
+| **Images/s** | 60 ou 30 fps (NTSC), 50 ou 25 fps (PAL), 24 fps comme au cinéma, ou ton propre nombre de 1 à 60 |
 | **Anti-sautillement** | les deux moitiés de chaque image TV sont mises à la même hauteur, rien ne tremble plus de haut en bas |
 | **Micro** | de +18 à −18 dB, muet, automatique |
 | **Niveau du son** | en dB avec vert, jaune et rouge, comme sur un caméscope, en bas, en haut ou debout à gauche ou à droite |
@@ -144,7 +146,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **À l'image** | REC, heure, PLAY, rembobinage, viseur, bandes cinéma, tiers |
 | **Bip début** | une fois = enregistre, deux = fin, ou comme tu veux : un, deux, trois ou aucun. Toi tu les entends, la vidéo non |
 | **Molette** | dans l’image en direct : tourner = effet, maintenir = force |
-| **Arrêt auto** | après 1 à 60 minutes sans image et sans bouton |
+| **Arrêt auto** | après 1 à 60 minutes sans signal, sans son et sans bouton |
 | **Tout couper** | un bouton rouge à la fin de l’onglet : tous les effets ou toutes les surimpressions éteints d’un coup, l’image revient à ses valeurs par défaut |
 
 **Ce qu’il retient.** Langue, couleurs, icônes, bips, débit, micro et autres réglages restent toujours. Pour les effets, les cadres et les titres, c’est toi qui décides : *Général* → *Garder les effets*. Par défaut c’est coupé, chaque démarrage est propre. Si un effet retenu pose problème, maintiens la molette juste après l’allumage et il démarre sans lui.

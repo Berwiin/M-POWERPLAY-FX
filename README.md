@@ -11,7 +11,7 @@ On the screen and in the recording, switched with the wheel.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en"><img src="docs/img/en/demo.svg" width="760" alt="Try the menu. The real menu and all effects, right in your browser"></a>
 
-**Make it yours.** In the guide you put in your own start picture or a short video and write your own titles in two languages.
+**Make it yours.** In the guide you put in your own start picture or a short video, write your own titles and pick your stickers.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en"><img src="docs/img/en/device.webp" width="640" alt="ImmersionRC PowerPlay: Effects changing one after another"></a>
 
@@ -25,8 +25,8 @@ This is what it is for: the **ImmersionRC PowerPlay**, a small recorder with a s
 > **You can change the language everywhere.** This page: the links at the top. The web guide: the button at the top. The menu in the camera: *General* → *Language*. Japanese, Korean, Italian and Portuguese are added to the menu in the guide.
 
 > [!NOTE]
-> **It works.** Version 0.11 runs on a real white PowerPlay.
-> **Version 1.0.0 is new:** a page with five places for effects, a picture that no longer bounces, level bars on the side, a guide to all icons, more languages, and a [demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en) you can click through ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come. If you want to play safe, take [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **It works.** Version 1.0.0 runs on a real white PowerPlay.
+> **Version 1.1.0 is new:** three titles and two stickers at the same time, 70 stickers, frame rates with NTSC and PAL and an own one from 1 to 60, short help beside the menu ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You use it at your own risk, without any warranty. Make the backup from step 2 of the guide, it takes three minutes. Not affiliated with ImmersionRC.
@@ -105,7 +105,9 @@ Film runs at 16 or 24 pictures a second, with grain, dust, scratches, a lamp tha
 
 ![Your own titles](docs/img/en/titles.webp)
 
-Write 15 lines in each of two languages in the web guide, or make a set of your own, with a font of your choice. On the device you change the language at the top of the list, pick the line, one of 12 styles and the place. You see the title in the picture while you choose it.
+Five places, all of them can be in the video at once. Three are for text, 15 lines each: one in the language of the menu, one in English and one for your own, with a font of your choice, 12 styles and six places. Two are for stickers: 70 that look like photos are available, the web guide switches each of them on or off, size and corner are set on the PowerPlay. You see everything in the picture while you choose it.
+
+<p align="center"><img src="docs/img/stickers.webp" width="760" alt="Sticker"></p>
 
 ## A start of your own
 
@@ -119,7 +121,7 @@ Switch it on and a laser finds the letter, which splits it into all colours of l
 
 **Your videos.** The first tab is the list of your videos with a preview. Play them, lock them, delete them and see how much space is left. The bar of the player has the same look as the menu.
 
-Eight tabs in the order you need them. Effects have five places side by side: press one and its effect, style and strength unfold below it, and the place then shows the icon. While you scroll the picture changes at once, back takes it back. The menu opens where you left it.
+Nine tabs in the order you need them. Effects have five places side by side: press one and its effect, style and strength unfold below it, and the place then shows the icon. While you scroll the picture changes at once, back takes it back. The menu opens where you left it. Beside it stands a short explanation of what you are choosing, you can switch it off.
 
 **Sliders** for strength, brightness, contrast, saturation, vignette, zoom, microphone, bitrate and the transparency of the menu. Wheel right is always more. Only a strip at the bottom, so you see what you are doing.
 
@@ -134,7 +136,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | | |
 |---|---|
 | **Bitrate** | 4, 8, 16, 24, 30 Mbps or stock |
-| **Frame Rate** | NTSC 60P / PAL 50P or NTSC 30P / PAL 25P |
+| **Frame Rate** | 60 or 30 fps (NTSC), 50 or 25 fps (PAL), 24 fps like in the cinema, or your own number from 1 to 60 |
 | **Bounce Fix** | the two halves of every TV picture are put on the same height, so nothing trembles up and down |
 | **Mic Volume** | +18 to −18 dB, mute, automatic |
 | **Sound Level** | in dB with green, yellow and red, like on a camcorder, at the bottom, at the top or standing on the left or right |
@@ -144,7 +146,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **On Picture** | REC, time, PLAY, rewind, viewfinder, cinema bars, thirds |
 | **Start Beep** | once = recording, twice = stopped, or as you like it: one, two, three times or off. You hear them, the video does not |
 | **Wheel** | in the live picture: turn = effect, hold = strength |
-| **Auto Power Off** | after 1 to 60 minutes without a picture and without a button |
+| **Auto Power Off** | after 1 to 60 minutes without a signal, without sound and without a button |
 | **Turn All Off** | a red button at the end of the tab: all effects or all overlays off at once, picture back to its default values |
 
 **What it remembers.** Language, colours, icons, beeps, bitrate, microphone and the other settings always stay. For effects, frames and titles you decide: *General* → *Remember Effects*. Off is the default, then every start is clean. If a remembered effect ever misbehaves, hold the wheel right after switching on and it starts without it.
@@ -176,9 +178,9 @@ Something does not work, or you miss an effect, a frame or a language? Do not he
 
 ## What is changed in the firmware
 
-The guide changes your own copy of the original file, and only from the exact original (SHA256). A small resident part replaces the self test functions of the maker, which can only be reached from a serial console. Twenty calls in the firmware go through it. 29 unused entries of the settings table hold our settings. Languages that were added in the guide and your own start video lie behind the titles in the same area. The effect engine with its data lies in an area of the flash that is empty (`0x450000` to `0x570000`), and the start picture is replaced. The engine is copied to RAM after switching on and checked by CRC. If anything is wrong it is not used and the camera works like the original. The boot loader and the function that updates from the card are not touched.
+The guide changes your own copy of the original file, and only from the exact original (SHA256). A small resident part replaces the self test functions of the maker, which can only be reached from a serial console. Twenty calls in the firmware go through it. 29 unused entries of the settings table hold our settings. Titles, stickers, languages that were added in the guide and your own start video lie behind it in the same area. The effect engine with its data lies in an area of the flash that is empty (`0x450000` to `0x570000`), and the start picture is replaced. The engine is copied to RAM after switching on and checked by CRC. If anything is wrong it is not used and the camera works like the original. The boot loader and the function that updates from the card are not touched.
 
-**Tested before every release:** more than 1200 combinations of effects, frames, titles and picture sizes with memory checks, own start videos of every kind, also damaged ones, 230 settings compared byte for byte on an emulated CPU, every value of every row of the menu, all words in eleven languages, damaged language packs, switching off and on with the settings files the firmware writes, damaged flash data, full memory.
+**Tested before every release:** more than 1200 combinations of effects, frames, titles and picture sizes with memory checks, own start videos of every kind, also damaged ones, 250 settings compared byte for byte on an emulated CPU, every value of every row of the menu, every frame rate with counted pictures, all words in eleven languages, damaged language packs and stickers, switching off and on with the settings files the firmware writes, damaged flash data, full memory.
 
 ## Thanks and licence
 

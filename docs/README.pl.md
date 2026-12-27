@@ -11,7 +11,7 @@ Na ekranie i w nagraniu, przełączane kółkiem.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl"><img src="img/pl/demo.svg" width="760" alt="Wypróbuj menu. Prawdziwe menu i wszystkie efekty w przeglądarce"></a>
 
-**Zrób go po swojemu.** W przewodniku wstawisz własny obraz startowy albo krótkie wideo i napiszesz własne tytuły w dwóch językach.
+**Zrób go po swojemu.** W przewodniku wstawisz własny obraz startowy albo krótkie wideo, napiszesz własne tytuły i wybierzesz naklejki.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl"><img src="img/pl/device.webp" width="640" alt="ImmersionRC PowerPlay: Efekty zmieniają się jeden po drugim"></a>
 
@@ -25,8 +25,8 @@ To jest do tego urządzenia: **ImmersionRC PowerPlay**, mały rejestrator z ekra
 > **Język możesz zmienić wszędzie.** Ta strona: linki u góry. Przewodnik w przeglądarce: przycisk u góry. Menu w urządzeniu: *Ogólne* → *Język*. Japoński, koreański, włoski i portugalski dodasz do menu w przewodniku.
 
 > [!NOTE]
-> **To działa.** Wersja 0.11 działa na prawdziwym białym PowerPlayu.
-> **Wersja 1.0.0 jest nowa:** strona z pięcioma miejscami na efekty, obraz, który już nie skacze, paski dźwięku z boku, objaśnienie wszystkich ikon, więcej języków i [demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl) do klikania ([lista zmian](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią. Jeśli wolisz pewność, weź [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **To działa.** Wersja 1.0.0 działa na prawdziwym białym PowerPlayu.
+> **Wersja 1.1.0 jest nowa:** trzy tytuły i dwie naklejki naraz, 70 naklejek do wyboru, klatki na sekundę z NTSC i PAL oraz własna wartość od 1 do 60, krótka pomoc obok menu ([lista zmian](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Używasz go na własne ryzyko i bez gwarancji. Zrób kopię z kroku 2 przewodnika, to trzy minuty. Projekt nie jest związany z firmą ImmersionRC.
@@ -105,7 +105,9 @@ Film biegnie z prędkością 16 lub 24 klatek na sekundę, z ziarnem, kurzem, ry
 
 ![Własne tytuły](img/pl/titles.webp)
 
-W przewodniku napiszesz po 15 linijek w dwóch językach albo zrobisz własny zestaw, wybraną czcionką. Na urządzeniu na górze listy zmienisz język i wybierzesz linijkę, jeden z 12 stylów i miejsce. Podczas wyboru widzisz tytuł w obrazie.
+Pięć miejsc i wszystkie mogą być w filmie naraz. Trzy są na tekst, po 15 linijek: w języku menu, po angielsku i własny, wybraną czcionką, w 12 stylach i sześciu miejscach. Dwa są na naklejki: dostępnych jest 70 fotorealistycznych, w przewodniku kliknięcie włącza lub wyłącza każdą z nich, a rozmiar i róg ustawia się na PowerPlayu. Podczas wyboru wszystko widzisz w obrazie.
+
+<p align="center"><img src="img/stickers.webp" width="760" alt="Naklejka"></p>
 
 ## Start po twojemu
 
@@ -119,7 +121,7 @@ Po włączeniu laser trafia w literę, a ona rozszczepia go na wszystkie barwy �
 
 **Twoje filmy.** Pierwsza zakładka to lista filmów z podglądem. Odtwarzasz je, blokujesz, usuwasz i widzisz, ile zostało miejsca. Pasek odtwarzacza wygląda tak samo jak menu.
 
-Osiem zakładek w kolejności, w jakiej ich potrzebujesz. Efekty mają pięć miejsc obok siebie: naciśnij jedno, a pod nim rozwiną się efekt, styl i siła, miejsce pokazuje potem ikonę. Przy przewijaniu obraz zmienia się od razu, wstecz go przywraca. Menu otwiera się tam, gdzie skończyłeś.
+Dziewięć zakładek w kolejności, w jakiej ich potrzebujesz. Efekty mają pięć miejsc obok siebie: naciśnij jedno, a pod nim rozwiną się efekt, styl i siła, miejsce pokazuje potem ikonę. Przy przewijaniu obraz zmienia się od razu, wstecz go przywraca. Menu otwiera się tam, gdzie skończyłeś. Obok stoi krótkie wyjaśnienie tego, co wybierasz, można je wyłączyć.
 
 **Suwaki** do siły, jasności, kontrastu, nasycenia, winiety, zoomu, mikrofonu, bitrate i przezroczystości menu. Kółko w prawo to zawsze więcej. Tylko pasek na dole, więc widzisz, co robisz.
 
@@ -134,7 +136,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | | |
 |---|---|
 | **Bitrate** | 4, 8, 16, 24, 30 Mbps lub oryginalny |
-| **Klatki/s** | NTSC 60P / PAL 50P lub NTSC 30P / PAL 25P |
+| **Klatki/s** | 60 lub 30 fps (NTSC), 50 lub 25 fps (PAL), 24 fps jak w kinie albo własna liczba od 1 do 60 |
 | **Bez skakania** | obie połówki każdego obrazu telewizyjnego trafiają na tę samą wysokość, więc nic nie drży w górę i w dół |
 | **Mikrofon** | od +18 do −18 dB, wycisz, automatycznie |
 | **Poziom dźwięku** | w dB z zielonym, żółtym i czerwonym jak w kamerze, na dole, na górze albo pionowo po lewej lub prawej |
@@ -144,7 +146,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Na obrazie** | REC, czas, PLAY, przewijanie, wizjer, pasy kinowe, trójpodział |
 | **Dźwięk start** | raz = nagrywa, dwa razy = koniec, albo jak wolisz: raz, dwa, trzy razy lub wcale. Ty je słyszysz, film nie |
 | **Kółko** | w obrazie na żywo: obrót = efekt, przytrzymanie = siła |
-| **Auto wyłącz.** | po 1 do 60 minut bez obrazu i bez przycisków |
+| **Auto wyłącz.** | po 1 do 60 minut bez sygnału, bez dźwięku i bez przycisków |
 | **Wyłącz wszystko** | czerwony przycisk na końcu zakładki: naraz wyłącza wszystkie efekty lub wszystkie nakładki, obraz wraca do wartości domyślnych |
 
 **Co pamięta.** Język, kolory, ikony, dźwięki, bitrate, mikrofon i inne ustawienia zostają zawsze. Przy efektach, ramkach i tytułach decydujesz sam: *Ogólne* → *Pamiętaj efekty*. Domyślnie wyłączone, wtedy każdy start jest czysty. Gdyby zapamiętany efekt sprawiał kłopoty, przytrzymaj kółko zaraz po włączeniu, a uruchomi się bez niego.

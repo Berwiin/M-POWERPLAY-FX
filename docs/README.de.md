@@ -11,7 +11,7 @@ Auf dem Bildschirm und in der Aufnahme, umgeschaltet mit dem Rad.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de"><img src="img/de/demo.svg" width="760" alt="Menü ausprobieren. Das echte Menü und alle Effekte direkt im Browser"></a>
 
-**Mach es zu deinem.** In der Anleitung setzt du dein eigenes Startbild oder ein kurzes Video ein und schreibst eigene Titel in zwei Sprachen.
+**Mach es zu deinem.** In der Anleitung setzt du dein eigenes Startbild oder ein kurzes Video ein, schreibst eigene Titel und wählst deine Sticker.
 
 <a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de"><img src="img/de/device.webp" width="640" alt="ImmersionRC PowerPlay: Effekte wechseln nacheinander"></a>
 
@@ -25,8 +25,8 @@ Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschir
 > **Die Sprache kannst du überall ändern.** Diese Seite: die Links oben. Die Web-Anleitung: der Knopf oben. Das Menü im Gerät: *Allgemein* → *Sprache*. Japanisch, Koreanisch, Italienisch und Portugiesisch fügst du in der Anleitung zum Menü hinzu.
 
 > [!NOTE]
-> **Es läuft.** Version 0.11 läuft auf einem echten weißen PowerPlay.
-> **Version 1.0.0 ist neu:** eine Seite mit fünf Plätzen für Effekte, ein Bild, das nicht mehr springt, Pegelbalken an der Seite, eine Erklärung aller Symbole, mehr Sprachen und eine [Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de) zum Durchklicken ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus. Wer sichergehen will, nimmt [v0.10](https://berwiin.github.io/M-POWERPLAY-FX/v0.10.html).
+> **Es läuft.** Version 1.0.0 läuft auf einem echten weißen PowerPlay.
+> **Version 1.1.0 ist neu:** drei Titel und zwei Sticker gleichzeitig, 70 Sticker zur Auswahl, Bildraten mit NTSC und PAL und eine eigene von 1 bis 60, kurze Hilfe neben dem Menü ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du benutzt sie auf eigenes Risiko und ohne Garantie. Mach das Backup aus Schritt 2 der Anleitung, es dauert drei Minuten. Keine Verbindung zu ImmersionRC.
@@ -105,7 +105,9 @@ Film läuft mit 16 oder 24 Bildern pro Sekunde, mit Korn, Staub, Kratzern, einer
 
 ![Eigene Titel](img/de/titles.webp)
 
-Schreib in der Web-Anleitung je 15 Zeilen in zwei Sprachen oder mach dir einen eigenen Satz, mit einer Schrift deiner Wahl. Am Gerät wechselst du die Sprache oben in der Liste und wählst die Zeile, einen von 12 Stilen und den Platz. Du siehst den Titel beim Wählen im Bild.
+Fünf Plätze, und alle können gleichzeitig im Video sein. Drei sind für Text mit je 15 Zeilen: in der Sprache des Menüs, auf Englisch und ein eigener, mit einer Schrift deiner Wahl, 12 Stilen und sechs Positionen. Zwei sind für Sticker: 70 fotorealistische stehen bereit, in der Web-Anleitung schaltet ein Klick jeden ein oder aus, Größe und Ecke werden am PowerPlay eingestellt. Beim Wählen siehst du alles gleich im Bild.
+
+<p align="center"><img src="img/stickers.webp" width="760" alt="Sticker"></p>
 
 ## Ein Start nach deinem Geschmack
 
@@ -119,7 +121,7 @@ Beim Einschalten trifft ein Laser den Buchstaben, und der zerlegt ihn in alle Fa
 
 **Deine Videos.** Der erste Reiter ist die Liste deiner Videos mit Vorschau. Abspielen, sperren, löschen und sehen, wie viel Platz noch frei ist. Die Leiste des Players sieht aus wie das Menü.
 
-Acht Reiter in der Reihenfolge, in der du sie brauchst. Effekte haben fünf Plätze nebeneinander: Drück einen, und darunter klappen Effekt, Stil und Stärke auf, der Platz zeigt danach das Symbol. Beim Blättern ändert sich das Bild sofort, zurück stellt es wieder her. Das Menü öffnet sich dort, wo du warst.
+Neun Reiter in der Reihenfolge, in der du sie brauchst. Effekte haben fünf Plätze nebeneinander: Drück einen, und darunter klappen Effekt, Stil und Stärke auf, der Platz zeigt danach das Symbol. Beim Blättern ändert sich das Bild sofort, zurück stellt es wieder her. Das Menü öffnet sich dort, wo du warst. Daneben steht kurz, was du gerade wählst, das lässt sich ausschalten.
 
 **Schieberegler** für Stärke, Helligkeit, Kontrast, Sättigung, Farbton nach Grün oder Lila, schwarze oder weiße Vignette, Zoom, Mikrofon, Bitrate und die Transparenz des Menüs. Rad rechts ist immer mehr. Nur ein Streifen unten, so siehst du, was du tust.
 
@@ -134,7 +136,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | | |
 |---|---|
 | **Bitrate** | 4, 8, 16, 24, 30 Mbps oder original |
-| **Bildrate** | NTSC 60P / PAL 50P oder NTSC 30P / PAL 25P |
+| **Bildrate** | 60 oder 30 fps (NTSC), 50 oder 25 fps (PAL), 24 fps wie im Kino oder eine eigene Zahl von 1 bis 60 |
 | **Gegen Springen** | die zwei Hälften jedes Fernsehbildes kommen auf dieselbe Höhe, so zittert nichts auf und ab |
 | **Mikrofon** | +18 bis −18 dB, stumm, automatisch |
 | **Tonpegel** | in dB mit Grün, Gelb und Rot wie am Camcorder, unten, oben oder stehend links oder rechts |
@@ -144,7 +146,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Im Bild** | REC, Zeit, PLAY, Rückspulen, Sucher, Kinobalken, Drittel |
 | **Ton Start** | einmal = Aufnahme, zweimal = Stopp, oder wie du willst: ein-, zwei-, dreimal oder aus. Du hörst sie, das Video nicht |
 | **Rad** | im Livebild: drehen = Effekt, halten = Stärke |
-| **Abschaltung** | nach 1 bis 60 Minuten ohne Bild und ohne Taste |
+| **Abschaltung** | nach 1 bis 60 Minuten ohne Signal, ohne Ton und ohne Taste |
 | **Alles aus** | ein roter Knopf am Ende des Reiters: alle Effekte oder alle Überlagerungen auf einmal aus, das Bild zurück auf Standard |
 
 **Was es sich merkt.** Sprache, Farben, Symbole, Töne, Bitrate, Mikrofon und die anderen Einstellungen bleiben immer. Bei Effekten, Rahmen und Titeln entscheidest du: *Allgemein* → *Effekte merken*. Standard ist aus, dann ist jeder Start sauber. Falls ein gemerkter Effekt Ärger macht, halte das Rad direkt nach dem Einschalten, dann startet es ohne ihn.

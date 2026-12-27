@@ -3,7 +3,7 @@
 <b>Elige tu idioma:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <b>Español</b> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 0.11 funciona en un PowerPlay blanco real.** La 1.0.0 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
+> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 1.0.0 funciona en un PowerPlay blanco real.** La 1.1.0 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo haces bajo tu responsabilidad. Sin relación con ImmersionRC.
@@ -109,9 +109,9 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 ## 4. Crea el firmware modificado
 
-1. Paso del firmware original: arrastra el `powerplay.bin` original v2.0032.01. Si la página dice que es otro archivo, tienes otra versión o uno modificado. Si la descarga no funciona, pulsa **Usar mi copia**: tu copia del capítulo 2 contiene el mismo firmware y la guía lo saca de ahí.
+1. Paso del firmware original: arrastra el `powerplay.bin` original v2.0032.01. Si la página dice que es otro archivo, tienes otra versión o uno modificado. Si la descarga no funciona, pulsa **Usar la copia**: tu copia del capítulo 2 contiene el mismo firmware y la guía lo saca de ahí.
 2. Paso **Idioma del menú**: siete idiomas están siempre dentro. Marca japonés, coreano, italiano o portugués si también quieres alguno, y elige el idioma que habla el PowerPlay al encender. También lo usa la línea de abajo en la pantalla de inicio.
-2. Paso **Títulos**: dos columnas, una por idioma, con 15 líneas de arriba abajo. Elige los idiomas y cambia las líneas, o elige **Propio** y escribe las 15 tú mismo. Después la letra, o déjalo todo. En el aparato cambias el idioma arriba en la lista de títulos.
+2. Paso **Títulos**: cinco lugares, los mismos que en el PowerPlay. *Títulos 1* están en el idioma del menú, *Títulos 2* en inglés y *Títulos 3* vacíos para tus 15 líneas. Puedes cambiar cada línea y cada idioma, y eliges la letra. Los dos últimos lugares son para pegatinas: un clic activa o desactiva cada una de las 70. El espacio para el vídeo de inicio está siempre reservado.
 3. Paso **Inicio**: lo que ves al encender. Deja nuestro espectáculo con el láser o suelta tu propia imagen o vídeo. Un vídeo puede durar 3 segundos: mueve el marco a la parte que quieras y ajusta la duración. La guía hace que quepa en la memoria, los trozos cortos y tranquilos se ven mejor.
 4. Último paso: un clic y se guarda el nuevo `powerplay.bin`.
 
@@ -128,8 +128,8 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 1. **¿Has hecho los capítulos 2 y 3?** ¿Copia en dos sitios y la comprobación dice que coincide? Si no, vuelve atrás.
 2. **Carga del todo** el PowerPlay y deja el cargador conectado.
-3. Formatea la tarjeta en FAT32.
-4. Copia a la tarjeta **solo** el `powerplay.bin` modificado:
+3. La tarjeta debe ser FAT32. Una tarjeta que ya funciona en el PowerPlay no hace falta formatearla.
+4. Copia a la tarjeta el `powerplay.bin` modificado. `DCIM` e `IndexData.txt` pueden quedarse, no hay que borrar nada:
    * directamente en la tarjeta, no en una carpeta,
    * con el nombre exacto `powerplay.bin`,
    * **sin** `mcu.bin` ni `DumpNor2SD.bin` en la tarjeta.
@@ -147,7 +147,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 1. ¿Arranca el PowerPlay y se ve la imagen en vivo?
 2. Tras una actualización los ajustes vuelven a los de fábrica. Revisa **fecha, hora y calidad de vídeo**.
-3. Primero sale el espectáculo de inicio (cualquier botón lo salta) y luego la imagen en vivo. En el menú hay ocho iconos a la izquierda y las filas al lado. Si se abre el menú azul original con una línea **FX: ...**, los efectos no se cargaron y la cámara funciona como la original. Envíame ese texto, por favor.
+3. Primero sale el espectáculo de inicio (cualquier botón lo salta) y luego la imagen en vivo. En el menú hay nueve iconos a la izquierda y las filas al lado. Si se abre el menú azul original con una línea **FX: ...**, los efectos no se cargaron y la cámara funciona como la original. Envíame ese texto, por favor.
 4. **Tu idioma:** ya está puesto el que elegiste en la guía. Puedes cambiarlo cuando quieras en la última pestaña (el engranaje), fila **Language → Español**.
 5. Empieza con algo ligero: *Efecto 1* → *B y N*. Graba un clip corto y reprodúcelo. Luego prueba los demás.
 
@@ -193,11 +193,12 @@ En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El
 | **Archivos** | tus vídeos con vista previa: reproducir, bloquear, borrar. El reproductor original, borrar todo, formatear, espacio libre |
 | **Efectos** | cinco puestos en fila para cinco efectos superpuestos. Pulsa un puesto y debajo se abren su efecto, estilo y fuerza, atrás lo cierra y el puesto muestra el icono. Debajo, el cambio automático y un gran botón rojo que apaga todos los efectos |
 | **Imagen** | colores, brillo, contraste, saturación, matiz de verde a púrpura, viñeta negra o blanca, zoom. El botón rojo del final devuelve los valores iniciales |
-| **Superposición** | marco y su zoom, pantalla de tele sobre todo, señales en la imagen, interferencias al azar, inicio y fin del clip, título con su estilo y lugar. El botón rojo del final los apaga todos |
-| **Grabación** | modo, calidad, bitrate, NTSC 60P / PAL 50P o NTSC 30P / PAL 25P, sin saltos, duración del clip, time lapse. Bitrate e imágenes por segundo cuentan desde la siguiente grabación |
+| **Superposición** | marco y su zoom, pantalla de tele sobre todo, señales en la imagen, interferencias al azar, inicio y fin del clip. El botón rojo del final los apaga todos |
+| **Títulos** | cinco lugares uno al lado del otro: tres títulos con estilo y lugar, dos pegatinas con tamaño y lugar. Pueden estar todos a la vez en el vídeo. El botón rojo los apaga |
+| **Grabación** | modo, calidad, bitrate, fotogramas (60, 30 NTSC, 50, 25 PAL, 24 cine o propio de 1 a 60), sin saltos, duración del clip, time lapse. Bitrate e imágenes por segundo cuentan desde la siguiente grabación |
 | **Sonido** | grabación de sonido, micrófono en dB, pitido de inicio y de fin, un pitido cada pocos minutos que recuerda que sigue grabando, pitido de botones |
 | **Pantalla LCD** | iconos, histograma (también en RGB), nivel de audio en dB, lugar de REC y del tiempo, información de velocidad |
-| **General** | guía de iconos, idioma, colores y transparencia del menú, rueda, recordar efectos, intro, apagado automático, reloj, versión con código QR, apóyame, restablecer |
+| **General** | guía de iconos, idioma, colores y transparencia del menú, ayuda junto al menú, rueda, recordar efectos, intro, apagado automático, reloj, versión con código QR, apóyame, restablecer |
 
 **Archivos.** El vídeo más nuevo está arriba. Pulsa la rueda sobre un vídeo y elige *Reproducir*, *Bloquear* o *Borrar*. Un vídeo bloqueado sobrevive a *Borrar todo*. Al salir del reproductor vuelves a la lista.
 
@@ -209,12 +210,14 @@ En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El
 
 **Qué significa cada icono.** *General* → *Guía de iconos* muestra todos los iconos con su nombre por orden alfabético. El ojo tachado junto al título *Pantalla LCD* dice que todo lo de esa pestaña solo está en la pantalla y nunca en el vídeo.
 
-**Sin saltos.** Una cámara analógica envía cada imagen en dos mitades, y una de ellas va una línea más abajo. El firmware original muestra las dos a la misma altura y todo tiembla arriba y abajo. *Grabación* → *Sin saltos* averigua cuál es cuál y la coloca en su sitio. Está activado de serie y solo importa en 60P / 50P.
+**Fotogramas por segundo.** La cámara decide cuántos hay: NTSC (América, Japón) envía 60 por segundo, PAL (Europa) envía 50. El PowerPlay puede grabar todos o menos, nunca más. Lo más fluido son los números de tu norma: 60 o 30 con NTSC, 50 o 25 con PAL. *Propia* abre un deslizador de 1 a 60: por debajo de 24 el archivo conserva una frecuencia normal, así lo abre cualquier reproductor, y solo la imagen cambia tan poco como quieras. El parpadeo de las lámparas no se cura aquí, depende del obturador de la cámara: en Europa usa una cámara PAL, en América una NTSC.
 
-**Apagado automático.** *General* → *Autoapagado*. Tras el tiempo elegido sin imagen de cámara y sin botones, el PowerPlay se apaga solo. Avisa diez segundos antes y nunca lo hace mientras graba.
+**Sin saltos.** Una cámara analógica envía cada imagen en dos mitades, y una de ellas va una línea más abajo. El firmware original muestra las dos a la misma altura y todo tiembla arriba y abajo. *Grabación* → *Sin saltos* averigua cuál es cuál y la coloca en su sitio. Está activado de serie y solo importa en 60 / 50 fps.
+
+**Apagado automático.** *General* → *Autoapagado*. Tras el tiempo elegido sin señal de cámara, sin sonido y sin botones, el PowerPlay se apaga solo. La nieve que se ve sin cámara no cuenta como imagen. Avisa diez segundos antes y nunca lo hace mientras graba.
 
 > [!TIP]
-> Cinco efectos a la vez son mucho trabajo para el chip. Cuando no llega, calcula menos líneas o solo una de cada dos imágenes. **30P / 25P** le da el doble de tiempo. *Pantalla LCD* → *Info velocidad* muestra lo que cuesta, envíame esos números, por favor.
+> Cinco efectos a la vez son mucho trabajo para el chip. Cuando no llega, calcula menos líneas o solo una de cada dos imágenes. **30 / 25 fps** le da el doble de tiempo. *Pantalla LCD* → *Info velocidad* muestra lo que cuesta, envíame esos números, por favor.
 
 ### 5.6 Qué probar
 
