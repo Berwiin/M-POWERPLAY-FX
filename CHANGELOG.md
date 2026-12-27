@@ -18,7 +18,7 @@ Only what was added or fixed. The newest version is on top.
 * *Frame Rate* also says NTSC and PAL.
 * *Beep During REC* says what it does: a beep after 1, 5 or 10 minutes, so you know it is still recording.
 * The QR codes are easier to scan, with our M in the middle.
-* The start show ends with a line about support in your language, also over your own picture or video.
+* On the PowerPlay the start show ends with a line about support in your language, also over your own picture or video.
 * **Demo:** the drifting car is first, all clips run in a loop without a jump, the small lever on the case can be dragged to the side and pressed, a round green button on the case goes one step back.
 
 **Fixed**
