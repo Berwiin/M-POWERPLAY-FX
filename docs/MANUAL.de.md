@@ -3,7 +3,7 @@
 <b>Wähle deine Sprache:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 1.1.1 läuft auf einem echten weißen PowerPlay.** Version 1.2.0 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
+> Die **[Web-Anleitung](https://theberwin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 1.1.1 läuft auf einem echten weißen PowerPlay.** Version 1.2.0 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du machst das auf eigenes Risiko. Keine Verbindung zu ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD-Karte, 32 GB oder kleiner** | Muss **FAT32** sein. Formatieren löscht sie, also nichts Wichtiges darauf lassen. |
 | **SD-Kartenleser** | Zum Kopieren der Dateien. |
 | **Ladegerät oder geladener Akku** | Während des Updates darf der Strom nicht ausfallen. |
-| **Die Anleitung** | Im [Web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de), in jedem Browser, auch am Handy. |
+| **Die Anleitung** | Im [Web](https://theberwin.github.io/M-POWERPLAY-FX/?lang=de), in jedem Browser, auch am Handy. |
 
 > [!TIP]
 > Schalte unter Windows die Dateiendungen ein: im Explorer **Anzeigen → Einblenden → Dateinamenerweiterungen**. Sonst heißt eine Datei schnell `DumpNor2SD.bin.txt`, ohne dass du es merkst.
@@ -287,7 +287,7 @@ Beide Wege werden genauso aufgespielt wie in Kapitel 5. Die Anleitung hat dafür
 
 **Etwas anderes oder ein Wunsch? Schreib mir auf GitHub, ein paar Worte genügen:**
 
-<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Problem melden</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Effekt wünschen</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Erzählen, wie es lief</a></b>
+<b><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">Problem melden</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Effekt wünschen</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">Erzählen, wie es lief</a></b>
 
 ---
 
@@ -315,4 +315,4 @@ Beide Wege werden genauso aufgespielt wie in Kapitel 5. Die Anleitung hat dafür
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/de/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/de/star.svg" width="760" alt="Ein Stern auf GitHub hilft auch."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/de/star.svg" width="760" alt="Ein Stern auf GitHub hilft auch."></a></p>

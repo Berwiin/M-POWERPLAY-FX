@@ -7,17 +7,17 @@
 
 <b>选择语言:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <b>中文</b> &nbsp;|&nbsp; <a href="README.ja.md">日本語</a> &nbsp;|&nbsp; <a href="README.ko.md">한국어</a> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a> &nbsp;|&nbsp; <a href="README.pt.md">Português</a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中一步一步完成"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中一步一步完成"></a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh"><img src="img/zh/demo.svg" width="760" alt="试用菜单. 真实菜单与全部特效，直接在浏览器中运行"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=zh"><img src="img/zh/demo.svg" width="760" alt="试用菜单. 真实菜单与全部特效，直接在浏览器中运行"></a>
 
 <b>做成你自己的样子。</b>在指南里可以放入自己的开机图片或短视频，写自己的字幕，挑选贴纸。
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh"><img src="img/zh/device.webp" width="640" alt="ImmersionRC PowerPlay: 特效依次切换"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=zh"><img src="img/zh/device.webp" width="640" alt="ImmersionRC PowerPlay: 特效依次切换"></a>
 
 适用的机器：<b>ImmersionRC PowerPlay</b>，一台给模拟摄像机用的带屏小录像机。适用版本[见下文](#models)。非官方项目，与 ImmersionRC 无关。
 
-[手册](MANUAL.zh.md) &nbsp;|&nbsp; [试用菜单](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
+[手册](MANUAL.zh.md) &nbsp;|&nbsp; [试用菜单](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=zh) &nbsp;|&nbsp; [支持](https://ko-fi.com/martinfilip)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 > [!NOTE]
 > <b>可以用。</b>1.1.1 版已在真实的白色 PowerPlay 上运行。
-> <b>1.2.1 版是新的：</b>滚轮宏，Auto FX 以固定或随机时间在所选的五个特效之间切换，开机动画不再显示支持信息（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还需要在真机上验证。
+> <b>1.2.2 版是新的：</b>滚轮宏，Auto FX 以固定或随机时间在所选的五个特效之间切换，开机动画不再显示支持信息（[更新记录](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还需要在真机上验证。
 
 > [!WARNING]
 > 修改过的固件可能损坏设备。使用风险自负，不提供任何担保。请先完成指南第 2 步的备份，只需三分钟。本项目与 ImmersionRC 公司无关。
@@ -35,15 +35,15 @@
 
 三段短片，十二种搭配。每一种只需转几下滚轮。
 
-<b>滑板公园</b> ([视频](https://berwiin.github.io/M-POWERPLAY-FX/video/skate.mp4))
+<b>滑板公园</b> ([视频](https://theberwin.github.io/M-POWERPLAY-FX/video/skate.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-skate-1.webp" width="100%" alt="90 年代滑板录像带"><br><b>90 年代滑板录像带</b><br><sub>特效 1: <i>鱼眼</i><br>特效 2: <i>VHS</i>, 强度 3<br>色彩: <i>复古90</i><br>边框: <i>九十年代摄像机</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-2.webp" width="100%" alt="霓虹线条"><br><b>霓虹线条</b><br><sub>特效 1: <i>霓虹</i>, 强度 8</sub></td><td width="25%" valign="top"><img src="img/tip-skate-3.webp" width="100%" alt="漫画"><br><b>漫画</b><br><sub>特效 1: <i>素描</i><br>样式: <i>漫画</i><br>色彩: <i>鲜艳</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-4.webp" width="100%" alt="8 毫米的夏天"><br><b>8 毫米的夏天</b><br><sub>特效 1: <i>胶片</i><br>边框: <i>8毫米胶片</i><br>暗角: <i>3</i></sub></td></tr></table>
 
-<b>夜间飞行</b> ([视频](https://berwiin.github.io/M-POWERPLAY-FX/video/city.mp4))
+<b>夜间飞行</b> ([视频](https://theberwin.github.io/M-POWERPLAY-FX/video/city.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-city-1.webp" width="100%" alt="霓虹之梦"><br><b>霓虹之梦</b><br><sub>特效 1: <i>泛光</i><br>色彩: <i>鲜艳</i><br>画面标记: <i>电影黑边</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-2.webp" width="100%" alt="热成像相机"><br><b>热成像相机</b><br><sub>特效 1: <i>热成像</i><br>样式: <i>彩虹</i><br>画面标记: <i>取景器</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-3.webp" width="100%" alt="万花筒"><br><b>万花筒</b><br><sub>特效 1: <i>万花筒</i><br>样式: <i>六折</i><br>色彩: <i>鲜艳</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-4.webp" width="100%" alt="老式显像管"><br><b>老式显像管</b><br><sub>特效 1: <i>故障</i>, 强度 3<br>特效 2: <i>显像管电视</i></sub></td></tr></table>
 
-<b>火车进站</b> ([视频](https://berwiin.github.io/M-POWERPLAY-FX/video/train.mp4))
+<b>火车进站</b> ([视频](https://theberwin.github.io/M-POWERPLAY-FX/video/train.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-train-1.webp" width="100%" alt="8 毫米暖色"><br><b>8 毫米暖色</b><br><sub>特效 1: <i>胶片</i><br>样式: <i>暖色</i><br>边框: <i>8毫米胶片</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-2.webp" width="100%" alt="黑白电视"><br><b>黑白电视</b><br><sub>边框: <i>老电视</i><br>边框缩放: <i>4</i><br>屏幕效果: <i>黑白电视</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-3.webp" width="100%" alt="默片"><br><b>默片</b><br><sub>特效 1: <i>老电影</i><br>样式: <i>默片</i><br>边框: <i>五十年代电影</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-4.webp" width="100%" alt="燃烧的胶片，稍等片刻"><br><b>燃烧的胶片，稍等片刻</b><br><sub>边框: <i>燃烧胶片</i></sub></td></tr></table>
 
@@ -153,10 +153,10 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 
 ## 如何获取
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中一步一步完成"></a></p>
+<p align="center"><a href="https://theberwin.github.io/M-POWERPLAY-FX/?lang=zh"><img src="img/zh/install.svg" width="760" alt="安装 M-POWERPLAY-FX. 在浏览器中一步一步完成"></a></p>
 
-1. 打开<b>[指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)</b>，一步一步来：备份、检查、语言、字幕、开机画面、固件、刷入。恢复原厂固件的方法也在那里。
-2. 想先试一试？<b>[演示](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh)</b>就是真实的菜单和全部特效，直接在浏览器中运行。
+1. 打开<b>[指南](https://theberwin.github.io/M-POWERPLAY-FX/?lang=zh)</b>，一步一步来：备份、检查、语言、字幕、开机画面、固件、刷入。恢复原厂固件的方法也在那里。
+2. 想先试一试？<b>[演示](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=zh)</b>就是真实的菜单和全部特效，直接在浏览器中运行。
 
 你需要从[厂商下载页面](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)获取原厂 `powerplay.bin` <b>2.0032.01</b>。它不属于本项目。指南在浏览器中把特效加入你的文件，不会上传任何内容。下载不了？指南也可以从第 2 步的备份中取出。
 
@@ -165,7 +165,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | 型号 | |
 |---|---|
 | 白色，菜单显示 `0002.0032.0001` | <b>已在真机上运行</b> |
-| 黑色，菜单显示 `0002.0032.0001` | 应该可以用，但<b>没有测试过</b>，因为我没有黑色的机器。指南会先检查你的备份。请[告诉我](https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md)结果 |
+| 黑色，菜单显示 `0002.0032.0001` | 应该可以用，但<b>没有测试过</b>，因为我没有黑色的机器。指南会先检查你的备份。请[告诉我](https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md)结果 |
 | 黑色 SE（`RS_M860`）、黑色或透明带 HDMI（`RS_M860_HDMI`） | <b>暂不支持。</b>芯片和系统都不同，切勿刷入白色机器的文件 |
 
 <b>恢复原状：</b>用同样的方法刷入原厂 `powerplay.bin`，或指南根据你的备份生成的文件。
@@ -174,13 +174,13 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 
 有什么不能用，或者想要新的特效、边框或语言？欢迎在 GitHub 上直接给我留言。点击下面的链接，写几句话，发送即可。英语或你自己的语言都可以。
 
-<h3 align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">报告问题</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">请求新特效</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">告诉我结果如何</a></h3>
+<h3 align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">报告问题</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">请求新特效</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">告诉我结果如何</a></h3>
 
 [固件里改了什么（英文）](../README.md#what-is-changed-in-the-firmware)
 
 ## 致谢与许可
 
-<b>可以免费使用，但不是开源软件。</b>你可以把它装进自己的机器，视频随你怎么用。不可以修改、出售或再次发布。想改点什么，或想用在别的地方？请写信给我。准确的条款见 [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE)。字体：Saira 和 Noto Sans SC, JP, KR，均为 SIL Open Font License。滚轮和强度的想法来自 INVIZ REPLAY 这类摄像机风格的固件，这里的代码和图片全部是自己做的。PowerPlay 固件属于其所有者，不包含在本仓库中。
+<b>可以免费使用，但不是开源软件。</b>你可以把它装进自己的机器，视频随你怎么用。不可以修改、出售或再次发布。想改点什么，或想用在别的地方？请写信给我。准确的条款见 [LICENSE](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/LICENSE)。字体：Saira 和 Noto Sans SC, JP, KR，均为 SIL Open Font License。滚轮和强度的想法来自 INVIZ REPLAY 这类摄像机风格的固件，这里的代码和图片全部是自己做的。PowerPlay 固件属于其所有者，不包含在本仓库中。
 
 ## 支持这个项目
 
@@ -188,4 +188,4 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 
 <p align="center">点击图片，或用手机扫描二维码。设备里也有同样的二维码：<i>通用</i> → <i>支持作者</i>。</p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/zh/star.svg" width="760" alt="在 GitHub 上点个星也是支持。"></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/zh/star.svg" width="760" alt="在 GitHub 上点个星也是支持。"></a></p>

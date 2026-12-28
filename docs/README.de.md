@@ -7,17 +7,17 @@ Auf dem Bildschirm und in der Aufnahme, umgeschaltet mit dem Rad.
 
 <b>Wähle deine Sprache:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a> &nbsp;|&nbsp; <a href="README.ja.md">日本語</a> &nbsp;|&nbsp; <a href="README.ko.md">한국어</a> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a> &nbsp;|&nbsp; <a href="README.pt.md">Português</a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Schritt für Schritt im Browser"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Schritt für Schritt im Browser"></a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de"><img src="img/de/demo.svg" width="760" alt="Menü ausprobieren. Das echte Menü und alle Effekte direkt im Browser"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=de"><img src="img/de/demo.svg" width="760" alt="Menü ausprobieren. Das echte Menü und alle Effekte direkt im Browser"></a>
 
 **Mach es zu deinem.** In der Anleitung setzt du dein eigenes Startbild oder ein kurzes Video ein, schreibst eigene Titel und wählst deine Sticker.
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de"><img src="img/de/device.webp" width="640" alt="ImmersionRC PowerPlay: Effekte wechseln nacheinander"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=de"><img src="img/de/device.webp" width="640" alt="ImmersionRC PowerPlay: Effekte wechseln nacheinander"></a>
 
 Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschirm für analoge Kameras. Welche Versionen passen: [siehe unten](#models). Inoffiziell, nicht von ImmersionRC.
 
-[Handbuch](MANUAL.de.md) &nbsp;|&nbsp; [Menü ausprobieren](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de) &nbsp;|&nbsp; [Unterstützen](https://ko-fi.com/martinfilip)
+[Handbuch](MANUAL.de.md) &nbsp;|&nbsp; [Menü ausprobieren](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=de) &nbsp;|&nbsp; [Unterstützen](https://ko-fi.com/martinfilip)
 
 </div>
 
@@ -26,7 +26,7 @@ Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschir
 
 > [!NOTE]
 > **Es läuft.** Version 1.1.1 läuft auf einem echten weißen PowerPlay.
-> **Version 1.2.1 ist neu:** Makros für das Rad, Auto FX geht durch die fünf gewählten Effekte mit fester oder zufälliger Zeit, Startshow ohne die Zeile zur Unterstützung ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
+> **Version 1.2.2 ist neu:** Makros für das Rad, Auto FX geht durch die fünf gewählten Effekte mit fester oder zufälliger Zeit, Startshow ohne die Zeile zur Unterstützung ([Änderungen](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du benutzt sie auf eigenes Risiko und ohne Garantie. Mach das Backup aus Schritt 2 der Anleitung, es dauert drei Minuten. Keine Verbindung zu ImmersionRC.
@@ -35,15 +35,15 @@ Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschir
 
 Drei Clips, zwölf Rezepte. Jedes braucht nur ein paar Drehungen am Rad.
 
-**Im Skatepark** ([Video](https://berwiin.github.io/M-POWERPLAY-FX/video/skate.mp4))
+**Im Skatepark** ([Video](https://theberwin.github.io/M-POWERPLAY-FX/video/skate.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-skate-1.webp" width="100%" alt="Skate-Kassette der 90er"><br><b>Skate-Kassette der 90er</b><br><sub>Effekt 1: <i>Fischauge</i><br>Effekt 2: <i>VHS</i>, Stärke 3<br>Farben: <i>Retro 90</i><br>Rahmen: <i>90er-Kamera</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-2.webp" width="100%" alt="Neonlinien"><br><b>Neonlinien</b><br><sub>Effekt 1: <i>Neon</i>, Stärke 8</sub></td><td width="25%" valign="top"><img src="img/tip-skate-3.webp" width="100%" alt="Comic"><br><b>Comic</b><br><sub>Effekt 1: <i>Zeichnung</i><br>Stil: <i>Comic</i><br>Farben: <i>Lebendig</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-4.webp" width="100%" alt="Sommer auf 8 mm"><br><b>Sommer auf 8 mm</b><br><sub>Effekt 1: <i>Film</i><br>Rahmen: <i>8-mm-Film</i><br>Vignette: <i>3</i></sub></td></tr></table>
 
-**Nachtflug** ([Video](https://berwiin.github.io/M-POWERPLAY-FX/video/city.mp4))
+**Nachtflug** ([Video](https://theberwin.github.io/M-POWERPLAY-FX/video/city.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-city-1.webp" width="100%" alt="Neontraum"><br><b>Neontraum</b><br><sub>Effekt 1: <i>Leuchten</i><br>Farben: <i>Lebendig</i><br>Im Bild: <i>Kinobalken</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-2.webp" width="100%" alt="Wärmebildkamera"><br><b>Wärmebildkamera</b><br><sub>Effekt 1: <i>Wärmebild</i><br>Stil: <i>Regenbogen</i><br>Im Bild: <i>Sucher</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-3.webp" width="100%" alt="Kaleidoskop"><br><b>Kaleidoskop</b><br><sub>Effekt 1: <i>Kaleidoskop</i><br>Stil: <i>6-fach</i><br>Farben: <i>Lebendig</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-4.webp" width="100%" alt="Alte Röhre"><br><b>Alte Röhre</b><br><sub>Effekt 1: <i>Glitch</i>, Stärke 3<br>Effekt 2: <i>Röhren-TV</i></sub></td></tr></table>
 
-**Der Zug kommt an** ([Video](https://berwiin.github.io/M-POWERPLAY-FX/video/train.mp4))
+**Der Zug kommt an** ([Video](https://theberwin.github.io/M-POWERPLAY-FX/video/train.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-train-1.webp" width="100%" alt="8 mm, warm"><br><b>8 mm, warm</b><br><sub>Effekt 1: <i>Film</i><br>Stil: <i>Warm</i><br>Rahmen: <i>8-mm-Film</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-2.webp" width="100%" alt="Schwarzweißfernseher"><br><b>Schwarzweißfernseher</b><br><sub>Rahmen: <i>Alter Fernseher</i><br>Rahmen-Zoom: <i>4</i><br>Bildschirm: <i>SW-Fernseher</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-3.webp" width="100%" alt="Stummfilm"><br><b>Stummfilm</b><br><sub>Effekt 1: <i>Alter Film</i><br>Stil: <i>Stummfilm</i><br>Rahmen: <i>50er-Film</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-4.webp" width="100%" alt="Brennender Film, kurz warten"><br><b>Brennender Film, kurz warten</b><br><sub>Rahmen: <i>Brennender Film</i></sub></td></tr></table>
 
@@ -153,10 +153,10 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 
 ## So bekommst du es
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Schritt für Schritt im Browser"></a></p>
+<p align="center"><a href="https://theberwin.github.io/M-POWERPLAY-FX/?lang=de"><img src="img/de/install.svg" width="760" alt="M-POWERPLAY-FX installieren. Schritt für Schritt im Browser"></a></p>
 
-1. Öffne die **[Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** und geh Schritt für Schritt: Backup, Prüfung, Sprachen, Titel, eigener Start, Firmware, Aufspielen. Auch der Weg zurück zum Original steht dort.
-2. Erst ausprobieren? Die **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** ist das echte Menü mit allen Effekten, direkt im Browser.
+1. Öffne die **[Anleitung](https://theberwin.github.io/M-POWERPLAY-FX/?lang=de)** und geh Schritt für Schritt: Backup, Prüfung, Sprachen, Titel, eigener Start, Firmware, Aufspielen. Auch der Weg zurück zum Original steht dort.
+2. Erst ausprobieren? Die **[Demo](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** ist das echte Menü mit allen Effekten, direkt im Browser.
 
 Du brauchst die originale `powerplay.bin` **2.0032.01** von der [Downloadseite des Herstellers](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). Sie ist nicht Teil dieses Projekts. Die Anleitung fügt die Effekte im Browser in deine Kopie ein, nichts wird hochgeladen. Der Download geht nicht? Die Anleitung kann sie auch aus der Sicherung von Schritt 2 nehmen.
 
@@ -165,7 +165,7 @@ Du brauchst die originale `powerplay.bin` **2.0032.01** von der [Downloadseite d
 | Modell | |
 |---|---|
 | Weiß, im Menü steht `0002.0032.0001` | **läuft** auf einem echten |
-| Schwarz, im Menü steht `0002.0032.0001` | sollte gehen, ist aber **nicht getestet**, weil ich keinen schwarzen besitze. Die Anleitung prüft zuerst dein Backup. Bitte [schreib mir](https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md), wie es lief |
+| Schwarz, im Menü steht `0002.0032.0001` | sollte gehen, ist aber **nicht getestet**, weil ich keinen schwarzen besitze. Die Anleitung prüft zuerst dein Backup. Bitte [schreib mir](https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md), wie es lief |
 | Schwarz SE (`RS_M860`), schwarz oder klar mit HDMI (`RS_M860_HDMI`) | **noch nicht.** Anderer Chip, anderes System. Spiel nie die Datei für den weißen auf |
 
 **Zurück:** Spiel genauso die originale `powerplay.bin` auf oder die Datei, die die Anleitung aus deinem Backup macht.
@@ -174,13 +174,13 @@ Du brauchst die originale `powerplay.bin` **2.0032.01** von der [Downloadseite d
 
 Etwas funktioniert nicht, oder dir fehlt ein Effekt, ein Rahmen oder eine Sprache? Schreib mir gern hier auf GitHub. Klick, schreib ein paar Worte und schick es ab. Englisch oder deine eigene Sprache, beides ist gut.
 
-<h3 align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Problem melden</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Effekt wünschen</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Erzählen, wie es lief</a></h3>
+<h3 align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">Problem melden</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Effekt wünschen</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">Erzählen, wie es lief</a></h3>
 
 [Was in der Firmware geändert wird (englisch)](../README.md#what-is-changed-in-the-firmware)
 
 ## Dank und Lizenz
 
-**Die Nutzung ist kostenlos, aber es ist kein Open Source.** Du darfst es in deine eigenen Geräte laden und mit deinen Videos machen, was du willst. Du darfst es nicht verändern, verkaufen oder erneut veröffentlichen. Soll etwas anders sein oder willst du es woanders verwenden? Schreib mir. Der genaue Text steht in [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE). Schriften: Saira und Noto Sans SC, JP, KR, alle SIL Open Font License. Die Idee mit Rad und Stärke stammt aus Firmware im Camcorder-Stil wie INVIZ REPLAY, Code und Bilder hier sind alle eigene. Die PowerPlay-Firmware gehört ihren Eigentümern und ist nicht Teil dieses Repositorys.
+**Die Nutzung ist kostenlos, aber es ist kein Open Source.** Du darfst es in deine eigenen Geräte laden und mit deinen Videos machen, was du willst. Du darfst es nicht verändern, verkaufen oder erneut veröffentlichen. Soll etwas anders sein oder willst du es woanders verwenden? Schreib mir. Der genaue Text steht in [LICENSE](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/LICENSE). Schriften: Saira und Noto Sans SC, JP, KR, alle SIL Open Font License. Die Idee mit Rad und Stärke stammt aus Firmware im Camcorder-Stil wie INVIZ REPLAY, Code und Bilder hier sind alle eigene. Die PowerPlay-Firmware gehört ihren Eigentümern und ist nicht Teil dieses Repositorys.
 
 ## Unterstütze das Projekt
 
@@ -188,4 +188,4 @@ Etwas funktioniert nicht, oder dir fehlt ein Effekt, ein Rahmen oder eine Sprach
 
 <p align="center">Klick auf das Bild oder richte dein Handy auf den Code. Derselbe Code ist im Gerät: <i>Allgemein</i> → <i>Unterstütze mich</i>.</p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/de/star.svg" width="760" alt="Ein Stern auf GitHub hilft auch."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/de/star.svg" width="760" alt="Ein Stern auf GitHub hilft auch."></a></p>

@@ -3,7 +3,7 @@
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 1.1.1 tourne sur un vrai PowerPlay blanc.** La 1.2.0 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> Le **[guide web](https://theberwin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 1.1.1 tourne sur un vrai PowerPlay blanc.** La 1.2.0 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -34,7 +34,7 @@
 | **Carte microSD de 32 Go ou moins** | Elle doit être en **FAT32**. Le formatage l’efface, donc rien d’important dessus. |
 | **Lecteur de cartes SD** | Pour copier les fichiers. |
 | **Chargeur ou batterie chargée** | Le courant ne doit pas être coupé pendant la mise à jour. |
-| **Le guide** | Sur le [web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr), dans n’importe quel navigateur, téléphone compris. |
+| **Le guide** | Sur le [web](https://theberwin.github.io/M-POWERPLAY-FX/?lang=fr), dans n’importe quel navigateur, téléphone compris. |
 
 > [!TIP]
 > Sous Windows, affiche les extensions : dans l’Explorateur, **Affichage → Afficher → Extensions de noms de fichiers**. Sinon un fichier peut s’appeler `DumpNor2SD.bin.txt` sans que tu le voies.
@@ -287,7 +287,7 @@ Les deux solutions s’installent exactement comme au chapitre 5. Le guide a une
 
 **Autre chose, ou une envie ? Écris moi sur GitHub, quelques mots suffisent :**
 
-<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Signaler un problème</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Demander un effet</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Raconter comment ça s’est passé</a></b>
+<b><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">Signaler un problème</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Demander un effet</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">Raconter comment ça s’est passé</a></b>
 
 ---
 
@@ -315,4 +315,4 @@ Les deux solutions s’installent exactement comme au chapitre 5. Le guide a une
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/fr/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/fr/star.svg" width="760" alt="Une étoile sur GitHub aide aussi."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/fr/star.svg" width="760" alt="Une étoile sur GitHub aide aussi."></a></p>

@@ -3,7 +3,7 @@
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 1.1.1 runs on a real white PowerPlay.** Version 1.2.0 passed all tests in the emulator, the device test is still to come.
+> The **[web guide](https://theberwin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 1.1.1 runs on a real white PowerPlay.** Version 1.2.0 passed all tests in the emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD card, 32 GB or smaller** | Must be **FAT32**. Formatting erases it, so nothing important on it. |
 | **SD card reader** | To copy files. |
 | **Charger or a charged battery** | Power must not drop during an update. |
-| **The guide** | On the [web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en), in any browser, also on a phone. |
+| **The guide** | On the [web](https://theberwin.github.io/M-POWERPLAY-FX/?lang=en), in any browser, also on a phone. |
 
 > [!TIP]
 > On Windows turn on file name extensions: File Explorer, **View → Show → File name extensions**. Otherwise a file can end up as `DumpNor2SD.bin.txt` without you noticing.
@@ -287,7 +287,7 @@ Both options are flashed exactly like the install in chapter 5. The guide has a 
 
 **Something else, or a wish? Write to me on GitHub, a few words are enough:**
 
-<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Report a problem</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Ask for an effect</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Tell me how it went</a></b>
+<b><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">Report a problem</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Ask for an effect</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">Tell me how it went</a></b>
 
 ---
 
@@ -315,4 +315,4 @@ Both options are flashed exactly like the install in chapter 5. The guide has a 
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/en/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/en/star.svg" width="760" alt="A star on GitHub helps too."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/en/star.svg" width="760" alt="A star on GitHub helps too."></a></p>

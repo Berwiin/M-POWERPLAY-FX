@@ -3,7 +3,7 @@
 <b>选择语言:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <b>中文</b>
 
 > [!NOTE]
-> <b>[网页指南](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)</b>会带你完成所有步骤，在<b>[演示](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=zh)</b>里可以试用整个菜单，这里是详细说明。<b>1.1.1 版已在真实的白色 PowerPlay 上运行。</b>1.2.0 版通过了模拟器里的全部测试，还需要在真机上验证。
+> <b>[网页指南](https://theberwin.github.io/M-POWERPLAY-FX/?lang=zh)</b>会带你完成所有步骤，在<b>[演示](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=zh)</b>里可以试用整个菜单，这里是详细说明。<b>1.1.1 版已在真实的白色 PowerPlay 上运行。</b>1.2.0 版通过了模拟器里的全部测试，还需要在真机上验证。
 
 > [!WARNING]
 > 修改过的固件可能损坏设备，风险自负。本项目与 ImmersionRC 公司无关。
@@ -34,7 +34,7 @@
 | <b>32 GB 或更小的 microSD 卡</b> | 必须是 <b>FAT32</b>。格式化会清空它，不要存放重要内容。 |
 | <b>SD 读卡器</b> | 用来复制文件。 |
 | <b>充电器或充满电的电池</b> | 更新过程中不能断电。 |
-| <b>指南</b> | [网页版](https://berwiin.github.io/M-POWERPLAY-FX/?lang=zh)，任何浏览器都可以，包括手机。 |
+| <b>指南</b> | [网页版](https://theberwin.github.io/M-POWERPLAY-FX/?lang=zh)，任何浏览器都可以，包括手机。 |
 
 > [!TIP]
 > 在 Windows 中打开文件扩展名显示：文件资源管理器，<b>查看 → 显示 → 文件扩展名</b>。否则文件可能变成 `DumpNor2SD.bin.txt` 而你没有察觉。
@@ -287,7 +287,7 @@ PowerPlay 有一个隐藏功能，可以把<b>全部存储内容</b>复制到 SD
 
 <b>其他问题，或者有想法？在 GitHub 上给我留言，几句话就够：</b>
 
-<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">报告问题</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">请求新特效</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">告诉我结果如何</a></b>
+<b><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">报告问题</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">请求新特效</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">告诉我结果如何</a></b>
 
 ---
 
@@ -315,4 +315,4 @@ PowerPlay 有一个隐藏功能，可以把<b>全部存储内容</b>复制到 SD
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/zh/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/zh/star.svg" width="760" alt="在 GitHub 上点个星也是支持。"></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/zh/star.svg" width="760" alt="在 GitHub 上点个星也是支持。"></a></p>

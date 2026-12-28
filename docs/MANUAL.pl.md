@@ -3,7 +3,7 @@
 <b>Wybierz język:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <b>Polski</b> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki, a w **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl)** wypróbujesz całe menu. Tu są szczegóły. **Wersja 1.1.1 działa na prawdziwym białym PowerPlayu.** Wersja 1.2.0 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
+> **[Przewodnik w przeglądarce](https://theberwin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki, a w **[demo](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=pl)** wypróbujesz całe menu. Tu są szczegóły. **Wersja 1.1.1 działa na prawdziwym białym PowerPlayu.** Wersja 1.2.0 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Robisz to na własne ryzyko. Projekt nie jest związany z firmą ImmersionRC.
@@ -34,7 +34,7 @@
 | **Karta microSD 32 GB lub mniejsza** | Musi być w **FAT32**. Formatowanie ją kasuje, więc nie trzymaj na niej nic ważnego. |
 | **Czytnik kart SD** | Do kopiowania plików. |
 | **Ładowarka lub naładowana bateria** | Podczas aktualizacji nie może zabraknąć zasilania. |
-| **Przewodnik** | W [przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl), każdej, także w telefonie. |
+| **Przewodnik** | W [przeglądarce](https://theberwin.github.io/M-POWERPLAY-FX/?lang=pl), każdej, także w telefonie. |
 
 > [!TIP]
 > W Windows włącz rozszerzenia plików: w Eksploratorze **Wyświetl → Pokaż → Rozszerzenia nazw plików**. Inaczej plik może nazywać się `DumpNor2SD.bin.txt`, a ty tego nie zauważysz.
@@ -287,7 +287,7 @@ Obie możliwości wgrywa się dokładnie tak jak w rozdziale 5. Przewodnik ma na
 
 **Coś innego albo życzenie? Napisz do mnie na GitHubie, wystarczy kilka słów:**
 
-<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Zgłoś problem</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Poproś o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Napisz, jak poszło</a></b>
+<b><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">Zgłoś problem</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Poproś o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">Napisz, jak poszło</a></b>
 
 ---
 
@@ -315,4 +315,4 @@ Obie możliwości wgrywa się dokładnie tak jak w rozdziale 5. Przewodnik ma na
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/pl/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/pl/star.svg" width="760" alt="Gwiazdka na GitHubie też pomaga."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/pl/star.svg" width="760" alt="Gwiazdka na GitHubie też pomaga."></a></p>

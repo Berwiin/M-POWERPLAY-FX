@@ -3,7 +3,7 @@
 <b>Jazyk:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** vede všemi kroky a v **[demu](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** lze vyzkoušet celé menu. Zde jsou podrobnosti. **Verze 1.1.1 běží na skutečném bílém PowerPlayi.** Verze 1.2.0 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
+> **[Webový průvodce](https://theberwin.github.io/M-POWERPLAY-FX/?lang=cs)** vede všemi kroky a v **[demu](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** lze vyzkoušet celé menu. Zde jsou podrobnosti. **Verze 1.1.1 běží na skutečném bílém PowerPlayi.** Verze 1.2.0 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Použití je na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -34,7 +34,7 @@
 | **microSD karta, 32 GB nebo menší** | Musí být na **FAT32**. Formátování ji smaže, takže na ní nesmí být nic důležitého. |
 | **Čtečka SD karet** | Na kopírování souborů. |
 | **Nabíječka nebo nabitá baterie** | Během aktualizace se nesmí vypnout napájení. |
-| **Průvodce** | Na [webu](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs), v každém prohlížeči včetně telefonu. |
+| **Průvodce** | Na [webu](https://theberwin.github.io/M-POWERPLAY-FX/?lang=cs), v každém prohlížeči včetně telefonu. |
 
 > [!TIP]
 > Ve Windows je vhodné zapnout přípony souborů: v Průzkumníkovi **Zobrazit → Zobrazit → Přípony názvů souborů**. Jinak se snadno stane, že soubor bude ve skutečnosti `DumpNor2SD.bin.txt` a záloha se nespustí.
@@ -287,7 +287,7 @@ Obě možnosti se nahrávají úplně stejně jako instalace v kapitole 5. Prův
 
 **Jiný problém nebo přání? Stačí krátká zpráva na GitHubu:**
 
-<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Nahlásit problém</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Požádat o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Nahlásit výsledek</a></b>
+<b><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">Nahlásit problém</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Požádat o efekt</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">Nahlásit výsledek</a></b>
 
 ---
 
@@ -315,4 +315,4 @@ Obě možnosti se nahrávají úplně stejně jako instalace v kapitole 5. Prův
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/cs/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/cs/star.svg" width="760" alt="Pomůže i hvězdička na GitHubu."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/cs/star.svg" width="760" alt="Pomůže i hvězdička na GitHubu."></a></p>

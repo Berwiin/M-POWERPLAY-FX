@@ -3,7 +3,7 @@
 <b>Elige tu idioma:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <b>Español</b> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 1.1.1 funciona en un PowerPlay blanco real.** La 1.2.0 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
+> La **[guía web](https://theberwin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 1.1.1 funciona en un PowerPlay blanco real.** La 1.2.0 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo haces bajo tu responsabilidad. Sin relación con ImmersionRC.
@@ -34,7 +34,7 @@
 | **Tarjeta microSD de 32 GB o menos** | Tiene que ser **FAT32**. Al formatearla se borra, así que nada importante dentro. |
 | **Lector de tarjetas SD** | Para copiar los archivos. |
 | **Cargador o batería cargada** | Durante la actualización no puede faltar la corriente. |
-| **La guía** | En la [web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es), en cualquier navegador, también en el teléfono. |
+| **La guía** | En la [web](https://theberwin.github.io/M-POWERPLAY-FX/?lang=es), en cualquier navegador, también en el teléfono. |
 
 > [!TIP]
 > En Windows activa las extensiones: en el Explorador, **Ver → Mostrar → Extensiones de nombre de archivo**. Si no, un archivo puede acabar llamándose `DumpNor2SD.bin.txt` sin que te des cuenta.
@@ -287,7 +287,7 @@ Las dos opciones se instalan igual que en el capítulo 5. La guía tiene una pá
 
 **¿Otra cosa, o un deseo? Escríbeme en GitHub, bastan unas palabras:**
 
-<b><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">Informar de un problema</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Pedir un efecto</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">Contar cómo ha ido</a></b>
+<b><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">Informar de un problema</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">Pedir un efecto</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">Contar cómo ha ido</a></b>
 
 ---
 
@@ -315,4 +315,4 @@ Las dos opciones se instalan igual que en el capítulo 5. La guía tiene una pá
 
 <p align="center"><a href="https://ko-fi.com/martinfilip"><img src="img/es/kofi.svg" width="760" alt="ko-fi.com/martinfilip"></a></p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/es/star.svg" width="760" alt="Una estrella en GitHub también ayuda."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/es/star.svg" width="760" alt="Una estrella en GitHub también ayuda."></a></p>

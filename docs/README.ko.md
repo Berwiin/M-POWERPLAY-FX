@@ -7,17 +7,17 @@
 
 <b>언어 선택:</b> &nbsp;<a href="../README.md">English</a> &nbsp;|&nbsp; <a href="README.cs.md">Čeština</a> &nbsp;|&nbsp; <a href="README.es.md">Español</a> &nbsp;|&nbsp; <a href="README.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="README.fr.md">Français</a> &nbsp;|&nbsp; <a href="README.pl.md">Polski</a> &nbsp;|&nbsp; <a href="README.zh.md">中文</a> &nbsp;|&nbsp; <a href="README.ja.md">日本語</a> &nbsp;|&nbsp; <b>한국어</b> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a> &nbsp;|&nbsp; <a href="README.pt.md">Português</a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=ko"><img src="img/ko/install.svg" width="760" alt="M-POWERPLAY-FX 설치. 브라우저에서 한 단계씩"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/?lang=ko"><img src="img/ko/install.svg" width="760" alt="M-POWERPLAY-FX 설치. 브라우저에서 한 단계씩"></a>
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=ko"><img src="img/ko/demo.svg" width="760" alt="메뉴 써 보기. 진짜 메뉴와 모든 효과를 브라우저에서"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=ko"><img src="img/ko/demo.svg" width="760" alt="메뉴 써 보기. 진짜 메뉴와 모든 효과를 브라우저에서"></a>
 
 <b>나만의 것으로.</b> 안내에서 직접 만든 시작 그림이나 짧은 영상을 넣고, 나만의 자막을 쓰고, 스티커를 고르세요.
 
-<a href="https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=ko"><img src="img/ko/device.webp" width="640" alt="ImmersionRC PowerPlay: 차례로 바뀌는 효과"></a>
+<a href="https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=ko"><img src="img/ko/device.webp" width="640" alt="ImmersionRC PowerPlay: 차례로 바뀌는 효과"></a>
 
 바로 이 기기를 위한 것입니다: <b>ImmersionRC PowerPlay</b>, 아날로그 카메라용 화면 달린 소형 녹화기. 맞는 버전은 [아래를 보세요](#models). 비공식이며 ImmersionRC 제품이 아닙니다.
 
-[설명서(영어)](MANUAL.md) &nbsp;|&nbsp; [메뉴 써 보기](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=ko) &nbsp;|&nbsp; [후원](https://ko-fi.com/martinfilip)
+[설명서(영어)](MANUAL.md) &nbsp;|&nbsp; [메뉴 써 보기](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=ko) &nbsp;|&nbsp; [후원](https://ko-fi.com/martinfilip)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 > [!NOTE]
 > <b>잘 작동합니다.</b> 1.1.1 버전은 실제 흰색 PowerPlay에서 돌아갑니다.
-> <b>1.2.1 버전이 새로 나왔습니다:</b> 휠 매크로, 고른 다섯 효과를 고정 또는 무작위 시간으로 돌리는 Auto FX, 후원 문구 없는 시작 애니메이션 ([변경 내역](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). CPU 에뮬레이터의 모든 시험을 통과했으며 실제 기기 시험은 아직 남아 있습니다.
+> <b>1.2.2 버전이 새로 나왔습니다:</b> 휠 매크로, 고른 다섯 효과를 고정 또는 무작위 시간으로 돌리는 Auto FX, 후원 문구 없는 시작 애니메이션 ([변경 내역](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). CPU 에뮬레이터의 모든 시험을 통과했으며 실제 기기 시험은 아직 남아 있습니다.
 
 > [!WARNING]
 > 수정한 펌웨어는 기기를 망가뜨릴 수 있습니다. 아무런 보증 없이 본인 책임으로 사용합니다. 안내의 2단계에서 백업하세요. 3분이면 됩니다. ImmersionRC와는 관계가 없습니다.
@@ -35,15 +35,15 @@
 
 영상 세 편과 조합 열두 가지. 휠을 몇 번만 돌리면 됩니다.
 
-<b>스케이트 파크에서</b> ([영상](https://berwiin.github.io/M-POWERPLAY-FX/video/skate.mp4))
+<b>스케이트 파크에서</b> ([영상](https://theberwin.github.io/M-POWERPLAY-FX/video/skate.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-skate-1.webp" width="100%" alt="90년대 스케이트 테이프"><br><b>90년대 스케이트 테이프</b><br><sub>효과 1: <i>어안</i><br>효과 2: <i>VHS</i>, 강도 3<br>색감: <i>레트로 90</i><br>프레임: <i>90년대 캠코더</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-2.webp" width="100%" alt="네온 선"><br><b>네온 선</b><br><sub>효과 1: <i>네온</i>, 강도 8</sub></td><td width="25%" valign="top"><img src="img/tip-skate-3.webp" width="100%" alt="만화"><br><b>만화</b><br><sub>효과 1: <i>스케치</i><br>스타일: <i>만화</i><br>색감: <i>선명하게</i></sub></td><td width="25%" valign="top"><img src="img/tip-skate-4.webp" width="100%" alt="8mm 여름"><br><b>8mm 여름</b><br><sub>효과 1: <i>필름</i><br>프레임: <i>8mm 필름</i><br>비네팅: <i>3</i></sub></td></tr></table>
 
-<b>야간 비행</b> ([영상](https://berwiin.github.io/M-POWERPLAY-FX/video/city.mp4))
+<b>야간 비행</b> ([영상](https://theberwin.github.io/M-POWERPLAY-FX/video/city.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-city-1.webp" width="100%" alt="네온 꿈"><br><b>네온 꿈</b><br><sub>효과 1: <i>블룸</i><br>색감: <i>선명하게</i><br>화면 표시: <i>시네마 띠</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-2.webp" width="100%" alt="열화상 카메라"><br><b>열화상 카메라</b><br><sub>효과 1: <i>열화상</i><br>스타일: <i>무지개</i><br>화면 표시: <i>뷰파인더</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-3.webp" width="100%" alt="만화경"><br><b>만화경</b><br><sub>효과 1: <i>만화경</i><br>스타일: <i>6분할</i><br>색감: <i>선명하게</i></sub></td><td width="25%" valign="top"><img src="img/tip-city-4.webp" width="100%" alt="옛날 CRT"><br><b>옛날 CRT</b><br><sub>효과 1: <i>글리치</i>, 강도 3<br>효과 2: <i>CRT TV</i></sub></td></tr></table>
 
-<b>기차가 들어온다</b> ([영상](https://berwiin.github.io/M-POWERPLAY-FX/video/train.mp4))
+<b>기차가 들어온다</b> ([영상](https://theberwin.github.io/M-POWERPLAY-FX/video/train.mp4))
 
 <table><tr><td width="25%" valign="top"><img src="img/tip-train-1.webp" width="100%" alt="8mm, 따뜻하게"><br><b>8mm, 따뜻하게</b><br><sub>효과 1: <i>필름</i><br>스타일: <i>따뜻하게</i><br>프레임: <i>8mm 필름</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-2.webp" width="100%" alt="흑백 TV"><br><b>흑백 TV</b><br><sub>프레임: <i>옛날 TV</i><br>프레임 확대: <i>4</i><br>TV 화면: <i>흑백 TV</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-3.webp" width="100%" alt="무성 영화"><br><b>무성 영화</b><br><sub>효과 1: <i>옛날 영화</i><br>스타일: <i>무성 영화</i><br>프레임: <i>50년대 영화</i></sub></td><td width="25%" valign="top"><img src="img/tip-train-4.webp" width="100%" alt="타는 필름, 잠시 기다리세요"><br><b>타는 필름, 잠시 기다리세요</b><br><sub>프레임: <i>타는 필름</i></sub></td></tr></table>
 
@@ -153,10 +153,10 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 
 ## 받는 방법
 
-<p align="center"><a href="https://berwiin.github.io/M-POWERPLAY-FX/?lang=ko"><img src="img/ko/install.svg" width="760" alt="M-POWERPLAY-FX 설치. 브라우저에서 한 단계씩"></a></p>
+<p align="center"><a href="https://theberwin.github.io/M-POWERPLAY-FX/?lang=ko"><img src="img/ko/install.svg" width="760" alt="M-POWERPLAY-FX 설치. 브라우저에서 한 단계씩"></a></p>
 
-1. <b>[안내](https://berwiin.github.io/M-POWERPLAY-FX/?lang=ko)</b>를 열고 차례로 따라 하세요: 백업, 확인, 언어, 자막, 시작 화면, 펌웨어, 설치. 원래대로 되돌리는 방법도 있습니다.
-2. 먼저 써 보고 싶다면 <b>[데모](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=ko)</b>가 있습니다. 모든 효과가 든 진짜 메뉴가 브라우저에서 돌아갑니다.
+1. <b>[안내](https://theberwin.github.io/M-POWERPLAY-FX/?lang=ko)</b>를 열고 차례로 따라 하세요: 백업, 확인, 언어, 자막, 시작 화면, 펌웨어, 설치. 원래대로 되돌리는 방법도 있습니다.
+2. 먼저 써 보고 싶다면 <b>[데모](https://theberwin.github.io/M-POWERPLAY-FX/demo.html?lang=ko)</b>가 있습니다. 모든 효과가 든 진짜 메뉴가 브라우저에서 돌아갑니다.
 
 [제조사 다운로드 페이지](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)의 원래 `powerplay.bin` <b>2.0032.01</b>이 필요합니다. 이 프로젝트에는 들어 있지 않습니다. 안내는 브라우저 안에서 여러분의 사본에 효과를 더하며 아무것도 전송하지 않습니다. 내려받기가 안 되면 2단계에서 만든 백업에서 꺼낼 수도 있습니다.
 
@@ -165,7 +165,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | 모델 | |
 |---|---|
 | 흰색, 메뉴에 `0002.0032.0001` | 실제 기기에서 <b>작동합니다</b> |
-| 검은색, 메뉴에 `0002.0032.0001` | 작동할 것 같지만 검은색 기기가 없어서 <b>시험하지 못했습니다</b>. 안내가 먼저 백업을 확인합니다. 결과를 [알려 주세요](https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md) |
+| 검은색, 메뉴에 `0002.0032.0001` | 작동할 것 같지만 검은색 기기가 없어서 <b>시험하지 못했습니다</b>. 안내가 먼저 백업을 확인합니다. 결과를 [알려 주세요](https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md) |
 | 검은색 SE(`RS_M860`), HDMI가 있는 검은색 또는 투명(`RS_M860_HDMI`) | <b>아직 안 됩니다.</b> 칩도 시스템도 다릅니다. 흰색용 파일을 절대 설치하지 마세요 |
 
 <b>되돌리기:</b> 원래 `powerplay.bin`이나 안내가 백업에서 만든 파일을 같은 방법으로 설치하세요.
@@ -174,13 +174,13 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 
 무언가 작동하지 않거나 효과, 프레임, 언어가 아쉽다면 주저하지 말고 여기 GitHub에 남겨 주세요. 눌러서 몇 마디 쓰고 보내면 됩니다. 영어든 한국어든 좋습니다.
 
-<h3 align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=problem.md">문제 알리기</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=effect_request.md">효과 요청하기</a> &nbsp;|&nbsp; <a href="https://github.com/Berwiin/M-POWERPLAY-FX/issues/new?template=test_report.md">결과 알려 주기</a></h3>
+<h3 align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=problem.md">문제 알리기</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=effect_request.md">효과 요청하기</a> &nbsp;|&nbsp; <a href="https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=test_report.md">결과 알려 주기</a></h3>
 
 [펌웨어에서 바뀌는 것(영어)](../README.md#what-is-changed-in-the-firmware)
 
 ## 감사와 라이선스
 
-<b>무료로 쓸 수 있지만 오픈 소스는 아닙니다.</b> 자신의 기기에 설치하고 영상은 마음대로 쓰세요. 수정, 판매, 재배포는 할 수 없습니다. 바꾸고 싶은 점이 있거나 다른 곳에 쓰고 싶다면 연락해 주세요. 정확한 내용은 [LICENSE](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/LICENSE)에 있습니다. 글꼴: Saira와 Noto Sans SC, JP, KR, 모두 SIL Open Font License. 휠과 세기 조절이라는 발상은 INVIZ REPLAY 같은 캠코더풍 펌웨어에서 왔으며, 코드와 그림은 모두 직접 만들었습니다. PowerPlay 펌웨어는 해당 권리자의 것이며 이 저장소에 들어 있지 않습니다.
+<b>무료로 쓸 수 있지만 오픈 소스는 아닙니다.</b> 자신의 기기에 설치하고 영상은 마음대로 쓰세요. 수정, 판매, 재배포는 할 수 없습니다. 바꾸고 싶은 점이 있거나 다른 곳에 쓰고 싶다면 연락해 주세요. 정확한 내용은 [LICENSE](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/LICENSE)에 있습니다. 글꼴: Saira와 Noto Sans SC, JP, KR, 모두 SIL Open Font License. 휠과 세기 조절이라는 발상은 INVIZ REPLAY 같은 캠코더풍 펌웨어에서 왔으며, 코드와 그림은 모두 직접 만들었습니다. PowerPlay 펌웨어는 해당 권리자의 것이며 이 저장소에 들어 있지 않습니다.
 
 ## 프로젝트 후원
 
@@ -188,4 +188,4 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 
 <p align="center">그림을 누르거나 휴대폰으로 코드를 비추세요. 같은 코드가 기기에도 있습니다: <i>일반</i> → <i>후원하기</i>.</p>
 
-<p align="center"><a href="https://github.com/Berwiin/M-POWERPLAY-FX"><img src="img/ko/star.svg" width="760" alt="GitHub 별도 도움이 됩니다."></a></p>
+<p align="center"><a href="https://github.com/TheBerwin/M-POWERPLAY-FX"><img src="img/ko/star.svg" width="760" alt="GitHub 별도 도움이 됩니다."></a></p>
