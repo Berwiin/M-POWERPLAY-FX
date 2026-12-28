@@ -25,6 +25,7 @@ main p { margin: 0 0 18px; max-width: 60ch; color: var(--value); }
 .tick .next label { position: relative; z-index: 1; background: #21405c; margin: 3px -6px; padding: 14px 20px; border-radius: 9px; box-shadow: inset 4px 0 0 var(--sel), 0 8px 20px #0009; animation: next .28s ease-out; } .tick .next label:hover { background: #28496a; } .tick .next input { background: #4b6480; box-shadow: 0 0 0 2px #7cc8ff80; } @keyframes next { from { transform: scale(.975); background: var(--row); box-shadow: none; } } @media (prefers-reduced-motion: reduce) { .tick .next label { animation: none; } }
 .tick input { appearance: none; -webkit-appearance: none; grid-column: 2; grid-row: 1; width: 26px; height: 26px; margin: 0; border-radius: 6px; background: #3a4350; cursor: pointer; } .tick input:checked { background: var(--sel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='m7 13.500 4.200 4.200L19 9' fill='none' stroke='%23fff' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); } .tick label span { grid-column: 1; grid-row: 1; } .tick input:checked + span { color: var(--value); }
 .tick .btn { margin: 6px 0 6px 14px; padding: 8px 16px; } .tick .btn, .alt .btn { background: #2f3a4b; } .tick .btn:hover, .alt .btn:hover { background: #3c4a5f; }
+.no { display: block; width: fit-content; margin: 6px 0 2px; padding: 3px 10px; border-radius: 5px; background: #4a1117; color: #ff8f8f; font-weight: 700; }
 .warn { display: grid; grid-template-columns: 28px 1fr; gap: 12px; margin: 4px 0 6px; padding: 12px 14px; background: #3a2c0c; color: #ffe2a3; border-radius: 6px; font-weight: 600; } .warn svg { width: 28px; height: 28px; }
 .plainlist { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .plainlist li { background: var(--row); border-radius: 6px; padding: 11px 14px; }
 .drop { width: 100%; border: 2px dashed #46566d; background: var(--row); border-radius: 8px; padding: 32px 20px; text-align: center; color: var(--value); font-weight: 600; } .drop.over, .drop:hover { border-color: var(--sel); color: #fff; }
@@ -121,9 +122,10 @@ const actions = (...b) => el('div', { class: 'act' }, ...b);
 const nextBtn = (on, label) => el('button', { class: 'btn go', disabled: on ? null : '', onclick: () => finish() }, label || t().next);
 const skipBtn = label => el('button', { class: 'btn plain', onclick: () => finish(2) }, label || t().skip);
 const backBtn = () => S.step ? el('button', { class: 'btn plain', onclick: () => go(S.step === BACK ? S.was || 0 : S.step - 1) }, t().back) : null;
+const parts = x => x.split('|').map(y => y[0] === '!' ? el('strong', { class: 'no' }, y.slice(1)) : y);          /* a part that starts with ! is a red line */
 function ticks(id, list, extra) {
   const v = S.ticks[id] = S.ticks[id] || list.map(() => false);
-  return el('ul', { class: 'tick' + (Array.isArray(list[0]) ? ' points' : '') }, ...list.map((x, i) => { const c = el('input', { type: 'checkbox', onchange: () => { v[i] = c.checked; draw(true); } }); c.checked = v[i]; return el('li', i === v.indexOf(false) ? { class: 'next' } : {}, el('label', {}, c, Array.isArray(x) ? el('span', {}, el('b', {}, x[0]), el('ul', {}, ...x.slice(1).map(y => el('li', {}, y)))) : el('span', {}, x)), i in (extra || {}) ? extra[i] : null); }));
+  return el('ul', { class: 'tick' + (Array.isArray(list[0]) ? ' points' : '') }, ...list.map((x, i) => { const c = el('input', { type: 'checkbox', onchange: () => { v[i] = c.checked; draw(true); } }); c.checked = v[i]; return el('li', i === v.indexOf(false) ? { class: 'next' } : {}, el('label', {}, c, Array.isArray(x) ? el('span', {}, el('b', {}, x[0]), el('ul', {}, ...x.slice(1).map(y => el('li', {}, ...parts(y))))) : el('span', {}, ...parts(x))), i in (extra || {}) ? extra[i] : null); }));
 }
 const all = id => (S.ticks[id] || [false]).every(Boolean);
 function drop(onFile, label, accept) {
