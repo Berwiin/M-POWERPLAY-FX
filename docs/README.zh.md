@@ -26,7 +26,7 @@
 
 > [!NOTE]
 > <b>可以用。</b>1.1.1 版已在真实的白色 PowerPlay 上运行。
-> <b>1.2.0 版是新的：</b>滚轮宏，Auto FX 以固定或随机时间在所选的五个特效之间切换，开机动画不再显示支持信息（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还需要在真机上验证。
+> <b>1.2.1 版是新的：</b>滚轮宏，Auto FX 以固定或随机时间在所选的五个特效之间切换，开机动画不再显示支持信息（[更新记录](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)）。它通过了 CPU 模拟器里的全部测试，还需要在真机上验证。
 
 > [!WARNING]
 > 修改过的固件可能损坏设备。使用风险自负，不提供任何担保。请先完成指南第 2 步的备份，只需三分钟。本项目与 ImmersionRC 公司无关。

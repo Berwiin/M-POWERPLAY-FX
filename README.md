@@ -26,7 +26,7 @@ This is what it is for: the **ImmersionRC PowerPlay**, a small recorder with a s
 
 > [!NOTE]
 > **It works.** Version 1.1.1 runs on a real white PowerPlay.
-> **Version 1.2.0 is new:** macros for the wheel, Auto FX that goes through your five effects with a fixed or random time, start show without the support line ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come.
+> **Version 1.2.1 is new:** macros for the wheel, Auto FX that goes through your five effects with a fixed or random time, start show without the support line ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You use it at your own risk, without any warranty. Make the backup from step 2 of the guide, it takes three minutes. Not affiliated with ImmersionRC.

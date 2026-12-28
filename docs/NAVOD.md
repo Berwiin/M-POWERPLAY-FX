@@ -163,7 +163,7 @@ Soubor umí uložit webový průvodce. Při ručním vytvoření musí ležet p�
 
 * Název efektu se na chvíli ukáže na displeji, do nahrávky se nedostane.
 * Efekty, barvy, rámečky, titulky, rušení i začátky klipů jsou vidět **na displeji i v nahrávce**. Histogram, úroveň zvuku, ikony, REC, časomíra a info o rychlosti jen na displeji.
-* **Kolečko mimo menu.** *Obecné* → *Kolečko mimo menu*. *Efekt 1*: točení prochází efekty, podržení mění sílu. *Efekty na kolečku* určí které, *Pořadí efektů* nastaví, zda jdou po pořadě, nebo na střídačku. *Makra*: otočení doleva, otočení doprava, držení vlevo a držení vpravo spustí každé svůj zvolený efekt, stejný pohyb znovu ho vypne. *Vypnuto*: kolečko tam nic nedělá.
+* **Kolečko mimo menu.** *Obecné* → *Kolečko mimo menu*. Vše k němu je na jedné stránce, kterou otevře OK na tomto řádku. *Efekt 1*: točení prochází efekty, podržení mění sílu. *Efekty na kolečku* určí které, *Pořadí efektů* nastaví, zda jdou po pořadě, nebo na střídačku. *Makra*: otočení doleva, otočení doprava, držení vlevo a držení vpravo spustí každé svůj zvolený efekt, stejný pohyb znovu ho vypne. *Vypnuto*: kolečko tam nic nedělá.
 * **Nastavení zařízení zůstane vždycky:** jazyk, barvy, ikony, zvuky, mikrofon, datový tok a tak dál.
 * **U efektů lze zvolit:** *Obecné* → *Pamatovat efekty*.
   * **Vypnuto** (výchozí): každé zapnutí začíná s čistým obrazem.

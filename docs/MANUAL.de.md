@@ -163,7 +163,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 * Der Name des Effekts erscheint kurz auf dem Bildschirm, er wird nicht aufgenommen.
 * Effekte, Farben, Rahmen, Titel, Störungen und Clip-Blenden sind **auf dem Bildschirm und in der Aufnahme** zu sehen. Histogramm, Tonpegel, Symbole, REC, Zeit und Tempo-Info nur auf dem Bildschirm.
-* **Das Rad außerhalb des Menüs.** *Allgemein* → *Rad ohne Menü*. *Effekt 1*: Drehen geht durch die Effekte, Halten ändert die Stärke. *Effekte am Rad* legt fest, welche es sind, *Reihenfolge*, ob sie der Reihe nach oder gemischt kommen. *Makros*: nach links drehen, nach rechts drehen, links halten und rechts halten starten je einen gewählten Effekt, dieselbe Bewegung schaltet ihn wieder aus. *Aus*: Das Rad hat dort keine Wirkung.
+* **Das Rad außerhalb des Menüs.** *Allgemein* → *Rad ohne Menü*. Alles dazu steht auf einer eigenen Seite, OK auf dieser Zeile öffnet sie. *Effekt 1*: Drehen geht durch die Effekte, Halten ändert die Stärke. *Effekte am Rad* legt fest, welche es sind, *Reihenfolge*, ob sie der Reihe nach oder gemischt kommen. *Makros*: nach links drehen, nach rechts drehen, links halten und rechts halten starten je einen gewählten Effekt, dieselbe Bewegung schaltet ihn wieder aus. *Aus*: Das Rad hat dort keine Wirkung.
 * **Die Einstellungen des Geräts bleiben immer:** Sprache, Farben, Symbole, Töne, Mikrofon, Bitrate und so weiter.
 * **Bei den Effekten entscheidest du:** *Allgemein* → *Effekte merken*.
   * **Aus** (Standard): Jeder Start beginnt mit einem sauberen Bild.

@@ -26,7 +26,7 @@ C’est pour cet appareil : le **ImmersionRC PowerPlay**, un petit enregistreur 
 
 > [!NOTE]
 > **Ça marche.** La version 1.1.1 tourne sur un vrai PowerPlay blanc.
-> **La version 1.2.0 est nouvelle :** macros pour la molette, Auto FX qui parcourt les cinq effets choisis avec une durée fixe ou aléatoire, animation de démarrage sans la ligne de soutien ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> **La version 1.2.1 est nouvelle :** macros pour la molette, Auto FX qui parcourt les cinq effets choisis avec une durée fixe ou aléatoire, animation de démarrage sans la ligne de soutien ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu l’utilises à tes risques, sans garantie. Fais la sauvegarde de l’étape 2 du guide, elle prend trois minutes. Aucun lien avec ImmersionRC.

@@ -163,7 +163,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 * El nombre del efecto aparece un momento en la pantalla, no se graba.
 * Efectos, colores, marcos, títulos, interferencias y transiciones se ven **en la pantalla y en la grabación**. Histograma, nivel de audio, iconos, REC, tiempo y velocidad solo en la pantalla.
-* **La rueda fuera del menú.** *General* → *Rueda sin menú*. *Efecto 1*: girar recorre los efectos, mantener cambia la fuerza. *Efectos en la rueda* elige cuáles, *Orden* decide si van en orden o al azar. *Macros*: girar a la izquierda, girar a la derecha, mantener a la izquierda y mantener a la derecha inician cada uno un efecto a elección, el mismo gesto lo apaga. *No*: la rueda no hace nada allí.
+* **La rueda fuera del menú.** *General* → *Rueda sin menú*. Todo está en una página propia, OK en esta fila la abre. *Efecto 1*: girar recorre los efectos, mantener cambia la fuerza. *Efectos en la rueda* elige cuáles, *Orden* decide si van en orden o al azar. *Macros*: girar a la izquierda, girar a la derecha, mantener a la izquierda y mantener a la derecha inician cada uno un efecto a elección, el mismo gesto lo apaga. *No*: la rueda no hace nada allí.
 * **Los ajustes del aparato se quedan siempre:** idioma, colores, iconos, sonidos, micrófono, bitrate, etc.
 * **Con los efectos decides tú:** *General* → *Recordar efectos*.
   * **No** (por defecto): cada arranque empieza con la imagen limpia.

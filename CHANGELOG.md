@@ -2,6 +2,13 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v1.2.1 (28 December 2026)
+
+**Better**
+* **The wheel outside the menu has a page of its own:** *General*, *Wheel in Live View*, OK. There is *Effect 1* with *Wheel Order* and *Wheel Effects*, or *Macros* with the four moves *Turn Left*, *Turn Right*, *Hold Left* and *Hold Right*. After choosing *Macros* the marker stands on the first of them.
+* Rows that open a page show a small arrow.
+* Demo: an own video can be used as the picture instead of the camera.
+
 ## v1.2.0 (28 December 2026)
 
 **New**

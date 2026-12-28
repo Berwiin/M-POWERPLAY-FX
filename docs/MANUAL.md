@@ -163,7 +163,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 * The name of the effect shows on the screen for a moment, it is not recorded.
 * Effects, colours, frames, titles, disturbance and clip fades are visible **on the screen and in the recording**. Histogram, sound level, icons, REC, time and speed info only on the screen.
-* **Wheel outside the menu.** *General* → *Wheel in Live View*. *Effect 1*: turning goes through the effects, holding changes the strength. *Wheel Effects* chooses which ones, *Wheel Order* sets whether they come in order or shuffled. *Macros*: turning left, turning right, holding left and holding right each start an effect of your choice, the same move again switches it off. *Off*: the wheel does nothing there.
+* **Wheel outside the menu.** *General* → *Wheel in Live View*. One page holds everything about it, OK on this row opens it. *Effect 1*: turning goes through the effects, holding changes the strength. *Wheel Effects* chooses which ones, *Wheel Order* sets whether they come in order or shuffled. *Macros*: turning left, turning right, holding left and holding right each start an effect of your choice, the same move again switches it off. *Off*: the wheel does nothing there.
 * **The settings of the camera always stay:** language, colours, icons, sounds, microphone, bitrate and so on.
 * **For the effects you decide:** *General* → *Remember Effects*.
   * **Off** (default): every start begins with a clean picture.

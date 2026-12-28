@@ -163,7 +163,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 * Le nom de l’effet s’affiche un instant à l’écran, il n’est pas enregistré.
 * Effets, couleurs, cadres, titres, parasites et fondus se voient **à l’écran et dans l’enregistrement**. Histogramme, niveau du son, icônes, REC, durée et vitesse seulement à l’écran.
-* **La molette hors du menu.** *Général* → *Molette hors menu*. *Effet 1* : tourner parcourt les effets, maintenir change la force. *Effets de la molette* choisit lesquels, *Ordre* décide s’ils viennent à la suite ou au hasard. *Macros* : tourner à gauche, tourner à droite, maintenir à gauche et maintenir à droite lancent chacun un effet au choix, le même geste le coupe. *Arrêt* : la molette n’y fait rien.
+* **La molette hors du menu.** *Général* → *Molette hors menu*. Tout se trouve sur une page à part, OK sur cette ligne l’ouvre. *Effet 1* : tourner parcourt les effets, maintenir change la force. *Effets de la molette* choisit lesquels, *Ordre* décide s’ils viennent à la suite ou au hasard. *Macros* : tourner à gauche, tourner à droite, maintenir à gauche et maintenir à droite lancent chacun un effet au choix, le même geste le coupe. *Arrêt* : la molette n’y fait rien.
 * **Les réglages de l’appareil restent toujours :** langue, couleurs, icônes, sons, micro, débit, etc.
 * **Pour les effets, c’est toi qui décides :** *Général* → *Garder les effets*.
   * **Arrêt** (par défaut) : chaque démarrage commence avec une image propre.
