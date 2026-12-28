@@ -9,15 +9,15 @@ Only what was added or fixed. The newest version is on top.
 * **Auto FX goes through the effects in places 1 to 5**, one at a time, each with its own style and strength. The time is fixed (1 to 60 seconds), random between two times, or it changes with every clip. The order is 1 to 5, 5 to 1 or at random.
 
 **Better**
-* The line about support is only on the start picture. The start show, own pictures with effects and own start videos run without it and without the black bar.
-* Web guide: all 70 stickers are always included, the button that makes the firmware stands in the middle, the next open step stands out, and after the installation the screen shows that everything is ready.
+* The line about support is only on the start picture. The start show, own pictures with effects and own start videos run without it. It is written in white letters with a black rim, so it can be read on every picture without a bar behind it.
+* Web guide: all 70 stickers are selected from the start (fewer only when many languages are added), the button that makes the firmware stands in the middle, the next open step stands out, and after the installation the screen shows that everything is ready.
 * Demo: the menu has all eleven languages.
 * Minor fixes.
 
 ## v1.1.1 (28 December 2026)
 
 **New**
-* **Languages of the menu can be added and removed freely**, eleven are there. English is the standard, it can be removed too when there is another one. All 70 stickers are always included.
+* **Languages of the menu can be added and removed freely**, eleven are there. English is the standard, it can be removed too when there is another one. All 70 stickers and a start video now fit together.
 * **One more effect for every title:** glitch, blur, long shadow, outline, glow, wave and shake. It works with all twelve styles.
 * **New effect Echo:** what moves leaves a bright copy in its own colours, also shorter, longer or dark.
 * **The wheel in the live picture** goes only through the effects that are ticked in *Wheel Effects*, in order or shuffled (*Wheel Order*). Shuffled means that every effect comes once before one of them comes again.
