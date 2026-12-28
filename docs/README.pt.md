@@ -26,7 +26,7 @@ Na tela e na gravação, trocados com a roda.
 
 > [!NOTE]
 > **Funciona.** A versão 1.1.1 roda em um PowerPlay branco de verdade.
-> **A versão 1.2.3 é nova:** macros para a roda, Auto FX que percorre os cinco efeitos escolhidos com tempo fixo ou aleatório, animação de abertura sem a linha de apoio ([novidades](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Ela passa em todos os testes no emulador de CPU, falta o teste no aparelho.
+> **A versão 1.2.4 é nova:** macros para a roda, Auto FX que percorre os cinco efeitos escolhidos com tempo fixo ou aleatório, animação de abertura sem a linha de apoio ([novidades](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Ela passa em todos os testes no emulador de CPU, falta o teste no aparelho.
 
 > [!WARNING]
 > Firmware modificado pode danificar o aparelho. Você usa por sua conta e risco, sem nenhuma garantia. Faça o backup do passo 2 do guia, leva três minutos. Sem ligação com a ImmersionRC.

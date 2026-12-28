@@ -28,7 +28,7 @@
 
 | Qué | Por qué |
 |---|---|
-| **PowerPlay cuyo menú dice `0002.0032.0001`** | El blanco funciona. Uno negro con la misma línea también debería, pero **no está probado**, porque no lo tengo. El negro SE (`RS_M860`) y el que lleva HDMI (`RS_M860_HDMI`) **aún no son compatibles**, tienen otro chip y este archivo los estropearía. |
+| **PowerPlay cuyo menú dice `0002.0032.0001`** | El blanco funciona. Uno negro con la misma línea también debería, pero **no está probado**, porque no lo tengo. El negro SE (`RS_M860`) y el que lleva HDMI (`RS_M860_HDMI`) **aún no son compatibles**, tienen otro chip y este archivo los estropearía. Si tiene este modelo y quiere probarlo, póngase en contacto. Le enviaré el código fuente ([Contactar en GitHub](https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=other_model.md)). |
 | **Firmware v2.0032.01 en el PowerPlay** | Lo ves en el menú original: **General → Firmware Version**. |
 | **El `powerplay.bin` original v2.0032.01** | De él se crea el firmware modificado. [Descárgalo del fabricante](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544) o usa el que ya tengas. |
 | **Tarjeta microSD de 32 GB o menos** | Tiene que ser **FAT32**. Al formatearla se borra, así que nada importante dentro. |

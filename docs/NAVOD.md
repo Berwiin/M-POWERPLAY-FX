@@ -28,7 +28,7 @@
 
 | Co | Proč |
 |---|---|
-| **PowerPlay, který má v menu `0002.0032.0001`** | Bílý funguje. Černý se stejným údajem by měl fungovat také, ale **není to odzkoušené**. Černý SE (`RS_M860`) a verze s HDMI (`RS_M860_HDMI`) **zatím nejsou podporované**, mají jiný čip a tento soubor by je zničil. |
+| **PowerPlay, který má v menu `0002.0032.0001`** | Bílý funguje. Černý se stejným údajem by měl fungovat také, ale **není to odzkoušené**. Černý SE (`RS_M860`) a verze s HDMI (`RS_M860_HDMI`) **zatím nejsou podporované**, mají jiný čip a tento soubor by je zničil. Pokud tento model vlastníte a chcete to na něm vyzkoušet, ozvěte se. Zdrojový kód vám pošlu ([Ozvat se na GitHubu](https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=other_model.md)). |
 | **Firmware v2.0032.01 na PowerPlayi** | Verze je uvedena v původním menu: **General → Firmware Version**. |
 | **Originální `powerplay.bin` v2.0032.01** | Z něj se upravený firmware vyrobí. [Ke stažení u výrobce](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544). |
 | **microSD karta, 32 GB nebo menší** | Musí být na **FAT32**. Formátování ji smaže, takže na ní nesmí být nic důležitého. |

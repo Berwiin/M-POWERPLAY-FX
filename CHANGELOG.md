@@ -2,6 +2,16 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v1.2.4 (28 December 2026)
+
+**New**
+* **TV Sign has a page of its own:** the sign, its colour, its *Size* with a slider in ten steps, and *Blink* (off, slow, fast). *Overlays*, *TV Sign*, OK.
+* Owners of the black SE and of the HDMI models can get in touch from the first step of the web guide.
+
+**Better**
+* While the sign is being set it stands above the menu, so it can always be seen.
+* Web guide: the warning about other .bin files is a red line of its own.
+
 ## v1.2.3 (28 December 2026)
 
 **New**

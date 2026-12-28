@@ -26,7 +26,7 @@ Es para este aparato: el **ImmersionRC PowerPlay**, una pequeña grabadora con p
 
 > [!NOTE]
 > **Funciona.** La versión 1.1.1 funciona en un PowerPlay blanco real.
-> **La versión 1.2.3 es nueva:** macros para la rueda, Auto FX que recorre los cinco efectos elegidos con un tiempo fijo o aleatorio, animación de inicio sin la línea de apoyo ([cambios](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera todas las pruebas en el emulador de CPU, falta la prueba en el aparato.
+> **La versión 1.2.4 es nueva:** macros para la rueda, Auto FX que recorre los cinco efectos elegidos con un tiempo fijo o aleatorio, animación de inicio sin la línea de apoyo ([cambios](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera todas las pruebas en el emulador de CPU, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo usas bajo tu responsabilidad y sin garantía. Haz la copia de seguridad del paso 2 de la guía, son tres minutos. Sin relación con ImmersionRC.

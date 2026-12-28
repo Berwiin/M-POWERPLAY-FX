@@ -28,7 +28,7 @@
 
 | 物品 | 用途 |
 |---|---|
-| <b>菜单显示 `0002.0032.0001` 的 PowerPlay</b> | 白色的可以用。显示同一行的黑色机器应该也可以，但<b>没有测试过</b>，因为我没有。黑色 SE（`RS_M860`）和带 HDMI 的（`RS_M860_HDMI`）<b>暂不支持</b>，芯片不同，这个文件会把它们弄坏。 |
+| <b>菜单显示 `0002.0032.0001` 的 PowerPlay</b> | 白色的可以用。显示同一行的黑色机器应该也可以，但<b>没有测试过</b>，因为我没有。黑色 SE（`RS_M860`）和带 HDMI 的（`RS_M860_HDMI`）<b>暂不支持</b>，芯片不同，这个文件会把它们弄坏。如果您拥有该型号并想尝试，欢迎联系。我会把源代码发给您 ([在 GitHub 上联系](https://github.com/TheBerwin/M-POWERPLAY-FX/issues/new?template=other_model.md)). |
 | <b>PowerPlay 上的固件为 v2.0032.01</b> | 在原厂菜单中查看：<b>General → Firmware Version</b>。 |
 | <b>原厂 `powerplay.bin` v2.0032.01</b> | 修改后的固件由它生成。[从厂商处下载](https://orqafpv.freshdesk.com/support/solutions/folders/48000703544)，或使用你已有的文件。 |
 | <b>32 GB 或更小的 microSD 卡</b> | 必须是 <b>FAT32</b>。格式化会清空它，不要存放重要内容。 |
