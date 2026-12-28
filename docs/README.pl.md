@@ -25,8 +25,8 @@ To jest do tego urządzenia: **ImmersionRC PowerPlay**, mały rejestrator z ekra
 > **Język możesz zmienić wszędzie.** Ta strona: linki u góry. Przewodnik w przeglądarce: przycisk u góry. Menu w urządzeniu: *Ogólne* → *Język*. Japoński, koreański, włoski i portugalski dodasz do menu w przewodniku.
 
 > [!NOTE]
-> **To działa.** Wersja 1.0.0 działa na prawdziwym białym PowerPlayu.
-> **Wersja 1.1.1 jest nowa:** glitch, rozmycie, długi cień i inne efekty tytułów, efekt Echo, własny wybór efektów kółka, języki można dowolnie dodawać i usuwać ([lista zmian](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią.
+> **To działa.** Wersja 1.1.1 działa na prawdziwym białym PowerPlayu.
+> **Wersja 1.2.0 jest nowa:** makra kółka, Auto FX przechodzi przez pięć wybranych efektów ze stałym lub losowym czasem, pokaz startowy bez wiersza o wsparciu ([lista zmian](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Używasz go na własne ryzyko i bez gwarancji. Zrób kopię z kroku 2 przewodnika, to trzy minuty. Projekt nie jest związany z firmą ImmersionRC.
@@ -53,7 +53,7 @@ Wszystkie trzy sceny są wymodelowane i wyrenderowane na potrzeby tego projektu 
 
 ![38 efektów, do pięciu naraz](img/pl/effects.webp)
 
-Wybierz od *Efekt 1* do *Efekt 5*, a nałożą się na siebie. Każdy efekt ma własne style i własną siłę na suwaku od 1 do 10. Efekty mogą się też same zmieniać (*Auto efekty*) po kilku sekundach albo z każdym klipem.
+Wybierz od *Efekt 1* do *Efekt 5*, a nałożą się na siebie. Każdy efekt ma własne style i własną siłę na suwaku od 1 do 10. *Auto efekty* samo przechodzi przez te pięć efektów, po stałym lub losowym czasie albo z każdym klipem.
 
 ## Co potrafiły kamery w latach dziewięćdziesiątych
 
@@ -145,7 +145,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Obraz** | 12 stylów, jasność, kontrast, nasycenie, odcień zielony lub fioletowy, czarna lub biała winieta, zoom do 4× |
 | **Na obrazie** | REC, czas, PLAY, przewijanie, wizjer, pasy kinowe, trójpodział |
 | **Dźwięk start** | raz = nagrywa, dwa razy = koniec, albo jak wolisz: raz, dwa razy lub wcale. Ty je słyszysz, film nie |
-| **Kółko** | w obrazie na żywo: obrót = efekt, przytrzymanie = siła |
+| **Kółko** | w obrazie na żywo: obrót = efekt, przytrzymanie = siła, albo cztery makra z wybranymi efektami |
 | **Auto wyłącz.** | po 1 do 60 minut bez sygnału, bez dźwięku i bez przycisków |
 | **Wyłącz wszystko** | czerwony przycisk na końcu zakładki: naraz wyłącza wszystkie efekty lub wszystkie nakładki, obraz wraca do wartości domyślnych |
 

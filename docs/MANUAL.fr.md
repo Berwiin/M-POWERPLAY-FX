@@ -3,7 +3,7 @@
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 1.0.0 tourne sur un vrai PowerPlay blanc.** La 1.1.1 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 1.1.1 tourne sur un vrai PowerPlay blanc.** La 1.2.0 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -163,7 +163,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 * Le nom de l’effet s’affiche un instant à l’écran, il n’est pas enregistré.
 * Effets, couleurs, cadres, titres, parasites et fondus se voient **à l’écran et dans l’enregistrement**. Histogramme, niveau du son, icônes, REC, durée et vitesse seulement à l’écran.
-* La molette parcourt tous les effets. *Général* → *Effets de la molette* choisit lesquels, *Ordre* décide s’ils viennent à la suite ou au hasard, et *Molette hors menu* désactive la fonction.
+* **La molette hors du menu.** *Général* → *Molette hors menu*. *Effet 1* : tourner parcourt les effets, maintenir change la force. *Effets de la molette* choisit lesquels, *Ordre* décide s’ils viennent à la suite ou au hasard. *Macros* : tourner à gauche, tourner à droite, maintenir à gauche et maintenir à droite lancent chacun un effet au choix, le même geste le coupe. *Arrêt* : la molette n’y fait rien.
 * **Les réglages de l’appareil restent toujours :** langue, couleurs, icônes, sons, micro, débit, etc.
 * **Pour les effets, c’est toi qui décides :** *Général* → *Garder les effets*.
   * **Arrêt** (par défaut) : chaque démarrage commence avec une image propre.
@@ -215,6 +215,8 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 **Anti-sautillement.** Une caméra analogique envoie chaque image en deux moitiés, et l’une d’elles va une ligne plus bas. Le firmware d’origine montre les deux à la même hauteur, alors tout tremble de haut en bas. *Enregistrer* → *Anti-sautillement* trouve quelle moitié est laquelle et la remet à sa place. C’est activé d’office et ne concerne que 60 / 50 fps.
 
 **Arrêt automatique.** *Général* → *Arrêt auto*. Après le temps choisi sans signal de caméra, sans son et sans bouton, le PowerPlay s’éteint tout seul. La neige que l’on voit sans caméra ne compte pas comme une image. Il prévient dix secondes avant et ne le fait jamais pendant un enregistrement.
+
+**Auto FX** ne montre qu’un des effets des places 1 à 5 à la fois et en change tout seul. *Intervalle* : une durée fixe de 1 à 60 secondes, une durée aléatoire entre *De* et *À*, ou à chaque clip. *Ordre* : 1 à 5, 5 à 1 ou au hasard. Les places vides sont ignorées.
 
 > [!TIP]
 > Cinq effets à la fois, c’est beaucoup de travail pour la puce. Quand elle ne suit plus, elle calcule moins de lignes ou seulement une image sur deux. **30 / 25 fps** lui donne deux fois plus de temps. *Affichage* → *Info vitesse* montre ce que ça coûte, envoie-moi ces chiffres, s’il te plaît.

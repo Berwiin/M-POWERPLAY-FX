@@ -2,6 +2,18 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v1.2.0 (28 December 2026)
+
+**New**
+* **Macros for the wheel:** outside the menu, turning left, turning right, holding left and holding right can each start an effect of your choice. The same move again switches it off. *General*, *Wheel in Live View*, *Macros*. The other choice, *Effect 1*, works as before.
+* **Auto FX goes through the effects in places 1 to 5**, one at a time, each with its own style and strength. The time is fixed (1 to 60 seconds), random between two times, or it changes with every clip. The order is 1 to 5, 5 to 1 or at random.
+
+**Better**
+* The line about support is only on the start picture. The start show, own pictures with effects and own start videos run without it and without the black bar.
+* Web guide: all 70 stickers are always included, the button that makes the firmware stands in the middle, the next open step stands out, and after the installation the screen shows that everything is ready.
+* Demo: the menu has all eleven languages.
+* Minor fixes.
+
 ## v1.1.1 (28 December 2026)
 
 **New**

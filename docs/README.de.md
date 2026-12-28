@@ -25,8 +25,8 @@ Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschir
 > **Die Sprache kannst du überall ändern.** Diese Seite: die Links oben. Die Web-Anleitung: der Knopf oben. Das Menü im Gerät: *Allgemein* → *Sprache*. Japanisch, Koreanisch, Italienisch und Portugiesisch fügst du in der Anleitung zum Menü hinzu.
 
 > [!NOTE]
-> **Es läuft.** Version 1.0.0 läuft auf einem echten weißen PowerPlay.
-> **Version 1.1.1 ist neu:** Glitch, Unschärfe, langer Schatten und mehr für die Titel, Effekt Echo, eigene Auswahl der Effekte für das Rad, Sprachen frei hinzufügen oder entfernen ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
+> **Es läuft.** Version 1.1.1 läuft auf einem echten weißen PowerPlay.
+> **Version 1.2.0 ist neu:** Makros für das Rad, Auto FX geht durch die fünf gewählten Effekte mit fester oder zufälliger Zeit, Startshow ohne die Zeile zur Unterstützung ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du benutzt sie auf eigenes Risiko und ohne Garantie. Mach das Backup aus Schritt 2 der Anleitung, es dauert drei Minuten. Keine Verbindung zu ImmersionRC.
@@ -53,7 +53,7 @@ Alle drei Szenen sind für dieses Projekt modelliert und gerendert und liefen du
 
 ![38 Effekte, bis zu fünf auf einmal](img/de/effects.webp)
 
-Wähle *Effekt 1* bis *Effekt 5*, sie werden übereinandergelegt. Jeder Effekt hat eigene Stile und eine eigene Stärke auf einem Regler von 1 bis 10. Er kann auch von selbst wechseln (*Auto-Effekte*), nach einigen Sekunden oder mit jedem Clip.
+Wähle *Effekt 1* bis *Effekt 5*, sie werden übereinandergelegt. Jeder Effekt hat eigene Stile und eine eigene Stärke auf einem Regler von 1 bis 10. *Auto-Effekte* geht von selbst durch diese fünf, nach fester oder zufälliger Zeit oder mit jedem Clip.
 
 ## Was Camcorder in den Neunzigern konnten
 
@@ -145,7 +145,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Bild** | 12 Looks, Helligkeit, Kontrast, Sättigung, Farbton nach Grün oder Lila, schwarze oder weiße Vignette, Zoom bis 4× |
 | **Im Bild** | REC, Zeit, PLAY, Rückspulen, Sucher, Kinobalken, Drittel |
 | **Ton Start** | einmal = Aufnahme, zweimal = Stopp, oder wie du willst: ein-, zweimal oder aus. Du hörst sie, das Video nicht |
-| **Rad** | im Livebild: drehen = Effekt, halten = Stärke |
+| **Rad** | im Livebild: drehen = Effekt, halten = Stärke, oder vier Makros mit gewählten Effekten |
 | **Abschaltung** | nach 1 bis 60 Minuten ohne Signal, ohne Ton und ohne Taste |
 | **Alles aus** | ein roter Knopf am Ende des Reiters: alle Effekte oder alle Überlagerungen auf einmal aus, das Bild zurück auf Standard |
 

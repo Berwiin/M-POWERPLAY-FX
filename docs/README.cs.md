@@ -25,8 +25,8 @@ Určeno pro **ImmersionRC PowerPlay**, malý rekordér s displejem pro analogov�
 > **Jazyk lze změnit všude.** Tato stránka: odkazy nahoře. Webový průvodce: tlačítko nahoře. Menu v PowerPlayi: *Obecné* → *Jazyk*. Další jazyky do menu přidá průvodce.
 
 > [!NOTE]
-> **Funguje.** Verze 1.0.0 běží na skutečném bílém PowerPlayi.
-> **Verze 1.1.1 je nová:** glitch, rozmazání, dlouhý stín a další efekty na titulky, efekt Ozvěna, vlastní výběr efektů na kolečku, jazyky lze libovolně přidat i odebrat ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká.
+> **Funguje.** Verze 1.1.1 běží na skutečném bílém PowerPlayi.
+> **Verze 1.2.0 je nová:** makra na kolečku, Auto FX prochází pět zvolených efektů s pevným nebo náhodným časem, úvodní show je bez řádku s podporou ([seznam změn](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Použití je na vlastní riziko a bez záruky. Záloha podle kroku 2 v průvodci zabere tři minuty a nesmí se vynechat. Projekt nemá nic společného s firmou ImmersionRC.
@@ -53,7 +53,7 @@ Všechny tři scény jsou vymodelované a vykreslené pro tento projekt a prošl
 
 ![38 efektů, až pět najednou](img/cs/effects.webp)
 
-*Efekt 1* až *Efekt 5* se skládají na sebe. Každý efekt má své styly a svou sílu na posuvníku od 1 do 10. Efekty se mohou také samy střídat (*Auto efekty*) po několika sekundách nebo s každým klipem.
+*Efekt 1* až *Efekt 5* se skládají na sebe. Každý efekt má své styly a svou sílu na posuvníku od 1 do 10. *Auto efekty* těchto pět efektů samo střídá, po pevném nebo náhodném čase nebo s každým klipem.
 
 ## Co uměly kamery v devadesátkách
 
@@ -145,7 +145,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Obraz** | 12 vzhledů, jas, kontrast, sytost, odstín do zelené nebo fialové, černá nebo bílá vinětace, zoom až 4× |
 | **Na obraze** | REC, čas, PLAY, přetáčení, hledáček, kino pruhy, třetiny |
 | **Pípnutí start** | jednou = nahrává, dvakrát = konec, lze změnit: jednou, dvakrát nebo vůbec. Ve videu slyšet nejsou |
-| **Kolečko** | v živém obraze: otočit = efekt, podržet = síla |
+| **Kolečko** | v živém obraze: otočit = efekt, podržet = síla, nebo čtyři makra s vlastními efekty |
 | **Automat. vypnutí** | po 1 až 60 minutách bez signálu, bez zvuku a bez tlačítek |
 | **Vypnout vše** | červené tlačítko na konci záložky: naráz vypne všechny efekty nebo všechny překryvy, obraz vrátí na výchozí hodnoty |
 

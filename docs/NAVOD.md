@@ -3,7 +3,7 @@
 <b>Jazyk:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <b>Čeština</b> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** vede všemi kroky a v **[demu](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** lze vyzkoušet celé menu. Zde jsou podrobnosti. **Verze 1.0.0 běží na skutečném bílém PowerPlayi.** Verze 1.1.1 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
+> **[Webový průvodce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=cs)** vede všemi kroky a v **[demu](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=cs)** lze vyzkoušet celé menu. Zde jsou podrobnosti. **Verze 1.1.1 běží na skutečném bílém PowerPlayi.** Verze 1.2.0 prošla všemi testy v emulátoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Použití je na vlastní riziko. Projekt nemá nic společného s firmou ImmersionRC.
@@ -163,7 +163,7 @@ Soubor umí uložit webový průvodce. Při ručním vytvoření musí ležet p�
 
 * Název efektu se na chvíli ukáže na displeji, do nahrávky se nedostane.
 * Efekty, barvy, rámečky, titulky, rušení i začátky klipů jsou vidět **na displeji i v nahrávce**. Histogram, úroveň zvuku, ikony, REC, časomíra a info o rychlosti jen na displeji.
-* Kolečko prochází všechny efekty. *Obecné* → *Efekty na kolečku* určí které, *Pořadí efektů* nastaví, zda jdou po pořadě, nebo na střídačku, a *Kolečko mimo menu* funkci vypne.
+* **Kolečko mimo menu.** *Obecné* → *Kolečko mimo menu*. *Efekt 1*: točení prochází efekty, podržení mění sílu. *Efekty na kolečku* určí které, *Pořadí efektů* nastaví, zda jdou po pořadě, nebo na střídačku. *Makra*: otočení doleva, otočení doprava, držení vlevo a držení vpravo spustí každé svůj zvolený efekt, stejný pohyb znovu ho vypne. *Vypnuto*: kolečko tam nic nedělá.
 * **Nastavení zařízení zůstane vždycky:** jazyk, barvy, ikony, zvuky, mikrofon, datový tok a tak dál.
 * **U efektů lze zvolit:** *Obecné* → *Pamatovat efekty*.
   * **Vypnuto** (výchozí): každé zapnutí začíná s čistým obrazem.
@@ -215,6 +215,8 @@ V seznamu je **změna vidět hned v obraze**, ještě před potvrzením. Tečka 
 **Proti poskakování.** Analogová kamera posílá každý snímek ve dvou půlkách a jedna z nich patří o řádek níž. Původní firmware ukazuje obě ve stejné výšce, a obraz se proto chvěje nahoru a dolů. *Nahrávání* → *Proti poskakování* pozná, která půlka je která, a posune ji na místo. Zapnuté je od začátku a týká se jen 60 / 50 fps.
 
 **Automatické vypnutí.** *Obecné* → *Automat. vypnutí*. Po zvolené době bez signálu z kamery, bez zvuku a bez tlačítek se PowerPlay sám vypne. Zrnění bez kamery se za obraz nepočítá. Deset vteřin předtím se zobrazí upozornění a při nahrávání se nevypne nikdy.
+
+**Auto FX** ukazuje vždy jen jeden z efektů na místech 1 až 5 a sám ho mění. *Interval*: pevný čas od 1 do 60 vteřin, náhodný mezi *Od* a *Do*, nebo s každým klipem. *Pořadí*: 1 až 5, 5 až 1 nebo náhodně. Prázdná místa vynechá.
 
 > [!TIP]
 > Pět efektů najednou je pro čip hodně práce. Když nestíhá, počítá méně řádků nebo jen každý druhý snímek. **30 / 25 fps** mu dá dvakrát více času. *Displej* → *Info o rychlosti* ukáže vytížení. Tato čísla jsou užitečná v hlášení.

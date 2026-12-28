@@ -25,8 +25,8 @@ Sullo schermo e nella registrazione, si cambiano con la rotella.
 > **Puoi cambiare la lingua ovunque.** Questa pagina: i link in alto. La guida web: il pulsante in alto. Il menu dell’apparecchio: *Generale* → *Lingua*. L’italiano si aggiunge al menu nella guida.
 
 > [!NOTE]
-> **Funziona.** La versione 1.0.0 gira su un vero PowerPlay bianco.
-> **La versione 1.1.1 è nuova:** glitch, sfocatura, ombra lunga e altro per i titoli, effetto Eco, scelta degli effetti per la rotella, lingue aggiungibili e rimovibili a piacere ([novità](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio.
+> **Funziona.** La versione 1.1.1 gira su un vero PowerPlay bianco.
+> **La versione 1.2.0 è nuova:** macro per la rotella, Auto FX che passa tra i cinque effetti scelti con un tempo fisso o casuale, animazione di avvio senza la riga di sostegno ([novità](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio.
 
 > [!WARNING]
 > Un firmware modificato può danneggiare l’apparecchio. Lo usi a tuo rischio, senza alcuna garanzia. Fai il backup del passo 2 della guida, bastano tre minuti. Nessun legame con ImmersionRC.
@@ -53,7 +53,7 @@ Tutte e tre le scene sono modellate e renderizzate per questo progetto, poi pass
 
 ![38 effetti, fino a cinque insieme](img/it/effects.webp)
 
-Scegli da *Effetto 1* a *Effetto 5* e si sovrappongono. Ogni effetto ha i suoi stili e la sua intensità su un cursore da 1 a 10, e può cambiare da solo (*Effetti auto*) dopo qualche secondo o a ogni clip.
+Scegli da *Effetto 1* a *Effetto 5* e si sovrappongono. Ogni effetto ha i suoi stili e la sua intensità su un cursore da 1 a 10, e *Effetti auto* passa da solo tra questi cinque, dopo un tempo fisso o casuale o a ogni clip.
 
 ## Cosa sapevano fare le videocamere negli anni novanta
 
@@ -145,7 +145,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Immagine** | 12 look, luminosità, contrasto, saturazione, tinta verso verde o viola, vignettatura nera o bianca, zoom fino a 4× |
 | **Sull'immagine** | REC, ora, PLAY, riavvolgimento, mirino, bande cinema, terzi |
 | **Bip inizio** | uno = registra, due = fermo, o come preferisci: uno, due o nessuno. Tu li senti, il video no |
-| **Rotella** | nell’immagine dal vivo: girare = effetto, tenere = intensità |
+| **Rotella** | nell’immagine dal vivo: girare = effetto, tenere = intensità, oppure quattro macro con effetti a scelta |
 | **Spegnim. auto** | dopo 1 fino a 60 minuti senza segnale, senza suono e senza tasti |
 | **Spegni tutto** | un pulsante rosso in fondo alla scheda: spegne insieme tutti gli effetti o tutte le sovrimpressioni, o riporta l’immagine ai valori predefiniti |
 

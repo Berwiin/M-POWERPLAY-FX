@@ -3,7 +3,7 @@
 <b>Wähle deine Sprache:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 1.0.0 läuft auf einem echten weißen PowerPlay.** Version 1.1.1 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
+> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 1.1.1 läuft auf einem echten weißen PowerPlay.** Version 1.2.0 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du machst das auf eigenes Risiko. Keine Verbindung zu ImmersionRC.
@@ -163,7 +163,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 * Der Name des Effekts erscheint kurz auf dem Bildschirm, er wird nicht aufgenommen.
 * Effekte, Farben, Rahmen, Titel, Störungen und Clip-Blenden sind **auf dem Bildschirm und in der Aufnahme** zu sehen. Histogramm, Tonpegel, Symbole, REC, Zeit und Tempo-Info nur auf dem Bildschirm.
-* Das Rad geht durch alle Effekte. *Allgemein* → *Effekte am Rad* legt fest, welche es sind, *Reihenfolge*, ob sie der Reihe nach oder gemischt kommen, und *Rad ohne Menü* schaltet die Funktion ab.
+* **Das Rad außerhalb des Menüs.** *Allgemein* → *Rad ohne Menü*. *Effekt 1*: Drehen geht durch die Effekte, Halten ändert die Stärke. *Effekte am Rad* legt fest, welche es sind, *Reihenfolge*, ob sie der Reihe nach oder gemischt kommen. *Makros*: nach links drehen, nach rechts drehen, links halten und rechts halten starten je einen gewählten Effekt, dieselbe Bewegung schaltet ihn wieder aus. *Aus*: Das Rad hat dort keine Wirkung.
 * **Die Einstellungen des Geräts bleiben immer:** Sprache, Farben, Symbole, Töne, Mikrofon, Bitrate und so weiter.
 * **Bei den Effekten entscheidest du:** *Allgemein* → *Effekte merken*.
   * **Aus** (Standard): Jeder Start beginnt mit einem sauberen Bild.
@@ -215,6 +215,8 @@ In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bes
 **Gegen Springen.** Eine analoge Kamera schickt jedes Bild in zwei Hälften, und eine davon gehört eine Zeile tiefer. Die Original-Firmware zeigt beide auf derselben Höhe, darum zittert alles auf und ab. *Aufnahme* → *Gegen Springen* findet heraus, welche Hälfte welche ist, und schiebt sie an ihren Platz. Es ist von Anfang an eingeschaltet und betrifft nur 60 / 50 fps.
 
 **Automatisch ausschalten.** *Allgemein* → *Abschaltung*. Nach der gewählten Zeit ohne Kamerasignal, ohne Ton und ohne Taste schaltet sich der PowerPlay selbst aus. Das Rauschen ohne Kamera zählt nicht als Bild. Zehn Sekunden vorher warnt er dich, und während einer Aufnahme tut er es nie.
+
+**Auto FX** zeigt immer nur einen der Effekte auf Platz 1 bis 5 und wechselt ihn von selbst. *Intervall*: eine feste Zeit von 1 bis 60 Sekunden, eine zufällige zwischen *Von* und *Bis* oder mit jedem Clip. *Reihenfolge*: 1 bis 5, 5 bis 1 oder zufällig. Leere Plätze werden ausgelassen.
 
 > [!TIP]
 > Fünf Effekte auf einmal sind viel Arbeit für den Chip. Kommt er nicht mit, rechnet er weniger Zeilen oder nur jedes zweite Bild. **30 / 25 fps** gibt ihm doppelt so viel Zeit. *Anzeige* → *Tempo-Info* zeigt, was es kostet, schick mir bitte diese Zahlen.

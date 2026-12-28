@@ -25,8 +25,8 @@ Na tela e na gravação, trocados com a roda.
 > **Você pode trocar o idioma em qualquer lugar.** Esta página: os links no topo. O guia da web: o botão no topo. O menu do aparelho: *Geral* → *Idioma*. O português é adicionado ao menu no guia.
 
 > [!NOTE]
-> **Funciona.** A versão 1.0.0 roda em um PowerPlay branco de verdade.
-> **A versão 1.1.1 é nova:** glitch, desfoque, sombra longa e mais para os títulos, efeito Eco, escolha dos efeitos da roda, idiomas adicionados ou removidos livremente ([novidades](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Ela passa em todos os testes no emulador de CPU, falta o teste no aparelho.
+> **Funciona.** A versão 1.1.1 roda em um PowerPlay branco de verdade.
+> **A versão 1.2.0 é nova:** macros para a roda, Auto FX que percorre os cinco efeitos escolhidos com tempo fixo ou aleatório, animação de abertura sem a linha de apoio ([novidades](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Ela passa em todos os testes no emulador de CPU, falta o teste no aparelho.
 
 > [!WARNING]
 > Firmware modificado pode danificar o aparelho. Você usa por sua conta e risco, sem nenhuma garantia. Faça o backup do passo 2 do guia, leva três minutos. Sem ligação com a ImmersionRC.
@@ -53,7 +53,7 @@ As três cenas foram modeladas e renderizadas para este projeto e depois passada
 
 ![38 efeitos, até cinco ao mesmo tempo](img/pt/effects.webp)
 
-Escolha de *Efeito 1* a *Efeito 5* e eles ficam um sobre o outro. Cada efeito tem seus estilos e sua intensidade em um controle de 1 a 10, e pode mudar sozinho (*Efeitos auto*) depois de alguns segundos ou a cada clipe.
+Escolha de *Efeito 1* a *Efeito 5* e eles ficam um sobre o outro. Cada efeito tem seus estilos e sua intensidade em um controle de 1 a 10, e o *Efeitos auto* percorre os cinco sozinho, após um tempo fixo ou aleatório ou a cada clipe.
 
 ## O que as filmadoras faziam nos anos noventa
 
@@ -145,7 +145,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Imagem** | 12 visuais, brilho, contraste, saturação, tom para verde ou roxo, vinheta preta ou branca, zoom de até 4× |
 | **Na imagem** | REC, hora, PLAY, rebobinar, visor, barras de cinema, terços |
 | **Bipe início** | um = gravando, dois = parado, ou como preferir: um, dois ou nenhum. Você ouve, o vídeo não |
-| **Roda** | na imagem ao vivo: girar = efeito, segurar = intensidade |
+| **Roda** | na imagem ao vivo: girar = efeito, segurar = intensidade, ou quatro macros com efeitos à escolha |
 | **Desligar auto** | depois de 1 a 60 minutos sem sinal, sem som e sem botão |
 | **Desligar tudo** | um botão vermelho no fim da aba: desliga de uma vez todos os efeitos ou todas as sobreposições, ou volta a imagem aos valores padrão |
 

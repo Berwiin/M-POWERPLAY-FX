@@ -3,7 +3,7 @@
 <b>Elige tu idioma:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <b>Español</b> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 1.0.0 funciona en un PowerPlay blanco real.** La 1.1.1 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
+> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 1.1.1 funciona en un PowerPlay blanco real.** La 1.2.0 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo haces bajo tu responsabilidad. Sin relación con ImmersionRC.
@@ -163,7 +163,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 * El nombre del efecto aparece un momento en la pantalla, no se graba.
 * Efectos, colores, marcos, títulos, interferencias y transiciones se ven **en la pantalla y en la grabación**. Histograma, nivel de audio, iconos, REC, tiempo y velocidad solo en la pantalla.
-* La rueda recorre todos los efectos. *General* → *Efectos en la rueda* elige cuáles, *Orden* decide si van en orden o al azar y *Rueda sin menú* desactiva la función.
+* **La rueda fuera del menú.** *General* → *Rueda sin menú*. *Efecto 1*: girar recorre los efectos, mantener cambia la fuerza. *Efectos en la rueda* elige cuáles, *Orden* decide si van en orden o al azar. *Macros*: girar a la izquierda, girar a la derecha, mantener a la izquierda y mantener a la derecha inician cada uno un efecto a elección, el mismo gesto lo apaga. *No*: la rueda no hace nada allí.
 * **Los ajustes del aparato se quedan siempre:** idioma, colores, iconos, sonidos, micrófono, bitrate, etc.
 * **Con los efectos decides tú:** *General* → *Recordar efectos*.
   * **No** (por defecto): cada arranque empieza con la imagen limpia.
@@ -215,6 +215,8 @@ En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El
 **Sin saltos.** Una cámara analógica envía cada imagen en dos mitades, y una de ellas va una línea más abajo. El firmware original muestra las dos a la misma altura y todo tiembla arriba y abajo. *Grabación* → *Sin saltos* averigua cuál es cuál y la coloca en su sitio. Está activado de serie y solo importa en 60 / 50 fps.
 
 **Apagado automático.** *General* → *Autoapagado*. Tras el tiempo elegido sin señal de cámara, sin sonido y sin botones, el PowerPlay se apaga solo. La nieve que se ve sin cámara no cuenta como imagen. Avisa diez segundos antes y nunca lo hace mientras graba.
+
+**Auto FX** muestra solo uno de los efectos de los puestos 1 a 5 y lo cambia solo. *Intervalo*: un tiempo fijo de 1 a 60 segundos, uno aleatorio entre *De* y *A*, o con cada clip. *Orden*: 1 a 5, 5 a 1 o al azar. Los puestos vacíos se omiten.
 
 > [!TIP]
 > Cinco efectos a la vez son mucho trabajo para el chip. Cuando no llega, calcula menos líneas o solo una de cada dos imágenes. **30 / 25 fps** le da el doble de tiempo. *Pantalla LCD* → *Info velocidad* muestra lo que cuesta, envíame esos números, por favor.

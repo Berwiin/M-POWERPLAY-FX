@@ -3,7 +3,7 @@
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 1.0.0 runs on a real white PowerPlay.** Version 1.1.1 passed all tests in the emulator, the device test is still to come.
+> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 1.1.1 runs on a real white PowerPlay.** Version 1.2.0 passed all tests in the emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -163,7 +163,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 * The name of the effect shows on the screen for a moment, it is not recorded.
 * Effects, colours, frames, titles, disturbance and clip fades are visible **on the screen and in the recording**. Histogram, sound level, icons, REC, time and speed info only on the screen.
-* The wheel goes through all effects. *General* → *Wheel Effects* chooses which ones, *Wheel Order* sets whether they come in order or shuffled, and *Wheel in Live View* switches the function off.
+* **Wheel outside the menu.** *General* → *Wheel in Live View*. *Effect 1*: turning goes through the effects, holding changes the strength. *Wheel Effects* chooses which ones, *Wheel Order* sets whether they come in order or shuffled. *Macros*: turning left, turning right, holding left and holding right each start an effect of your choice, the same move again switches it off. *Off*: the wheel does nothing there.
 * **The settings of the camera always stay:** language, colours, icons, sounds, microphone, bitrate and so on.
 * **For the effects you decide:** *General* → *Remember Effects*.
   * **Off** (default): every start begins with a clean picture.
@@ -215,6 +215,8 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 **Bounce fix.** An analog camera sends every picture in two halves, and one of them belongs one row lower. The original firmware shows both at the same height, so everything trembles up and down. *Recording* → *Bounce Fix* finds out which half is which and moves it to its place. It is on by default and only matters for 60 / 50 fps.
 
 **Automatic power off.** *General* → *Auto Power Off*. After the chosen time without a camera signal, without sound and without a button the PowerPlay switches itself off. The noise you see without a camera does not count as a picture. Ten seconds before that it warns you, and it never does so while recording.
+
+**Auto FX** shows only one of the effects in places 1 to 5 at a time and changes it by itself. *Interval*: a fixed time from 1 to 60 seconds, a random one between *From* and *To*, or with every clip. *Order*: 1 to 5, 5 to 1 or at random. Empty places are left out.
 
 > [!TIP]
 > Five effects at once are a lot of work for the chip. When it cannot keep up it calculates fewer rows or only every second picture. **30 / 25 fps** gives it twice the time. *Display* → *Speed Info* shows what it costs, please send me these numbers.

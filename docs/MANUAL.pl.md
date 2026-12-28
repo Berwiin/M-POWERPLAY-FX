@@ -3,7 +3,7 @@
 <b>Wybierz język:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <b>Polski</b> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki, a w **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl)** wypróbujesz całe menu. Tu są szczegóły. **Wersja 1.0.0 działa na prawdziwym białym PowerPlayu.** Wersja 1.1.1 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
+> **[Przewodnik w przeglądarce](https://berwiin.github.io/M-POWERPLAY-FX/?lang=pl)** prowadzi przez wszystkie kroki, a w **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=pl)** wypróbujesz całe menu. Tu są szczegóły. **Wersja 1.1.1 działa na prawdziwym białym PowerPlayu.** Wersja 1.2.0 przeszła wszystkie testy w emulatorze, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Robisz to na własne ryzyko. Projekt nie jest związany z firmą ImmersionRC.
@@ -163,7 +163,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 * Nazwa efektu pojawia się na chwilę na ekranie, nie trafia do nagrania.
 * Efekty, kolory, ramki, tytuły, zakłócenia i początki klipów widać **na ekranie i w nagraniu**. Histogram, poziom dźwięku, ikony, REC, czas i informacja o szybkości tylko na ekranie.
-* Kółko przechodzi przez wszystkie efekty. *Ogólne* → *Efekty na kółku* określa które, *Kolejność* czy idą po kolei, czy losowo, a *Kółko poza menu* wyłącza tę funkcję.
+* **Kółko poza menu.** *Ogólne* → *Kółko poza menu*. *Efekt 1*: obrót przechodzi przez efekty, przytrzymanie zmienia siłę. *Efekty na kółku* określa które, *Kolejność* czy idą po kolei, czy losowo. *Makra*: obrót w lewo, obrót w prawo, przytrzymanie w lewo i przytrzymanie w prawo uruchamiają po jednym wybranym efekcie, ten sam ruch go wyłącza. *Wył.*: kółko nic tam nie robi.
 * **Ustawienia urządzenia zostają zawsze:** język, kolory, ikony, dźwięki, mikrofon, bitrate i tak dalej.
 * **Przy efektach decydujesz sam:** *Ogólne* → *Pamiętaj efekty*.
   * **Wyłączone** (domyślnie): każdy start zaczyna się od czystego obrazu.
@@ -215,6 +215,8 @@ Na liście **widzisz zmianę od razu w obrazie**, zanim ją potwierdzisz. Kropka
 **Bez skakania.** Kamera analogowa wysyła każdy obraz w dwóch połówkach, a jedna z nich powinna być o wiersz niżej. Oryginalny firmware pokazuje obie na tej samej wysokości i wszystko drży w górę i w dół. *Nagrywanie* → *Bez skakania* rozpoznaje połówki i przesuwa jedną na miejsce. Jest włączone od początku i dotyczy tylko 60 / 50 fps.
 
 **Automatyczne wyłączanie.** *Ogólne* → *Auto wyłącz.*. Po wybranym czasie bez sygnału z kamery, bez dźwięku i bez przycisków PowerPlay sam się wyłącza. Szum bez kamery nie liczy się jako obraz. Ostrzega dziesięć sekund wcześniej i nigdy nie robi tego podczas nagrywania.
+
+**Auto FX** pokazuje zawsze tylko jeden z efektów z miejsc 1 do 5 i sam go zmienia. *Odstęp*: stały czas od 1 do 60 sekund, losowy między *Od* a *Do* albo z każdym klipem. *Kolejność*: 1 do 5, 5 do 1 lub losowo. Puste miejsca są pomijane.
 
 > [!TIP]
 > Pięć efektów naraz to dużo pracy dla układu. Gdy nie nadąża, liczy mniej linii albo tylko co drugi obraz. **30 / 25 fps** daje mu dwa razy więcej czasu. *Wyświetlacz* → *Info szybkości* pokazuje, ile to kosztuje, wyślij mi proszę te liczby.

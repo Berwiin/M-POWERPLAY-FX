@@ -25,8 +25,8 @@ Es para este aparato: el **ImmersionRC PowerPlay**, una pequeña grabadora con p
 > **Puedes cambiar el idioma en todas partes.** Esta página: los enlaces de arriba. La guía web: el botón de arriba. El menú del aparato: *General* → *Idioma*. El japonés, el coreano, el italiano y el portugués se añaden al menú en la guía.
 
 > [!NOTE]
-> **Funciona.** La versión 1.0.0 funciona en un PowerPlay blanco real.
-> **La versión 1.1.1 es nueva:** glitch, desenfoque, sombra larga y más para los títulos, efecto Eco, selección propia de efectos para la rueda, idiomas que se añaden o quitan libremente ([cambios](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera todas las pruebas en el emulador de CPU, falta la prueba en el aparato.
+> **Funciona.** La versión 1.1.1 funciona en un PowerPlay blanco real.
+> **La versión 1.2.0 es nueva:** macros para la rueda, Auto FX que recorre los cinco efectos elegidos con un tiempo fijo o aleatorio, animación de inicio sin la línea de apoyo ([cambios](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera todas las pruebas en el emulador de CPU, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo usas bajo tu responsabilidad y sin garantía. Haz la copia de seguridad del paso 2 de la guía, son tres minutos. Sin relación con ImmersionRC.
@@ -53,7 +53,7 @@ Las tres escenas están modeladas y renderizadas para este proyecto y han pasado
 
 ![38 efectos, hasta cinco a la vez](img/es/effects.webp)
 
-Elige de *Efecto 1* a *Efecto 5* y se ponen uno encima de otro. Cada efecto tiene sus estilos y su propia intensidad en un deslizador del 1 al 10, y puede cambiar solo (*Efectos auto*) tras unos segundos o con cada clip.
+Elige de *Efecto 1* a *Efecto 5* y se ponen uno encima de otro. Cada efecto tiene sus estilos y su propia intensidad en un deslizador del 1 al 10, y *Efectos auto* recorre los cinco solo, tras un tiempo fijo o aleatorio o con cada clip.
 
 ## Lo que sabían hacer las videocámaras de los noventa
 
@@ -145,7 +145,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Imagen** | 12 estilos de color, brillo, contraste, saturación, matiz hacia verde o púrpura, viñeta negra o blanca, zoom hasta 4× |
 | **En imagen** | REC, hora, PLAY, rebobinado, visor, barras de cine, tercios |
 | **Pitido inicio** | una vez = graba, dos = fin, o como quieras: uno, dos o ninguno. Tú los oyes, el vídeo no |
-| **Rueda** | en la imagen en vivo: girar = efecto, mantener = intensidad |
+| **Rueda** | en la imagen en vivo: girar = efecto, mantener = intensidad, o cuatro macros con efectos a elección |
 | **Autoapagado** | tras 1 a 60 minutos sin señal, sin sonido y sin botones |
 | **Quitar todo** | un botón rojo al final de la pestaña: apaga de una vez todos los efectos o todas las capas, y la imagen vuelve a sus valores |
 
