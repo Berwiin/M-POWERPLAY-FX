@@ -26,7 +26,7 @@ C’est pour cet appareil : le **ImmersionRC PowerPlay**, un petit enregistreur 
 
 > [!NOTE]
 > **Ça marche.** La version 1.0.0 tourne sur un vrai PowerPlay blanc.
-> **La version 1.1.0 est nouvelle :** trois titres et deux stickers en même temps, 70 stickers, images par seconde avec NTSC et PAL et une valeur au choix de 1 à 60, aide courte à côté du menu ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> **La version 1.1.1 est nouvelle :** glitch, flou, ombre longue et plus pour les titres, effet Écho, choix des effets de la molette, langues à ajouter ou retirer librement ([changements](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Elle passe tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu l’utilises à tes risques, sans garantie. Fais la sauvegarde de l’étape 2 du guide, elle prend trois minutes. Aucun lien avec ImmersionRC.
@@ -49,9 +49,9 @@ Trois clips, douze recettes. Chacune demande quelques tours de molette.
 
 Les trois scènes sont modélisées et rendues pour ce projet, puis passées dans le même moteur que celui de la caméra.
 
-## 37 effets, jusqu’à cinq à la fois
+## 38 effets, jusqu’à cinq à la fois
 
-![37 effets, jusqu’à cinq à la fois](img/fr/effects.webp)
+![38 effets, jusqu’à cinq à la fois](img/fr/effects.webp)
 
 Choisis de *Effet 1* à *Effet 5* et ils se superposent. Chaque effet a ses styles et sa propre force sur un curseur de 1 à 10, et il peut changer tout seul (*Effets auto*) après quelques secondes ou à chaque clip.
 
@@ -129,7 +129,7 @@ Neuf onglets dans l’ordre où tu en as besoin. Les effets ont cinq places côt
 
 ![Un menu fait pour la molette](img/fr/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Sept langues sont toujours là, quatre autres s’ajoutent dans le guide. 18 couleurs pour le menu et pour la ligne choisie.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Onze langues : l’anglais est là dès le départ, le guide ajoute ou retire chacune d’elles. 18 couleurs pour le menu et pour la ligne choisie.
 
 ## Et les choses utiles
 
@@ -144,7 +144,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Signe REC** | REC et la durée, chacun où tu veux |
 | **Image** | 12 looks, luminosité, contraste, saturation, teinte vers le vert ou le violet, vignettage noir ou blanc, zoom jusqu’à 4× |
 | **À l'image** | REC, heure, PLAY, rembobinage, viseur, bandes cinéma, tiers |
-| **Bip début** | une fois = enregistre, deux = fin, ou comme tu veux : un, deux, trois ou aucun. Toi tu les entends, la vidéo non |
+| **Bip début** | une fois = enregistre, deux = fin, ou comme tu veux : un, deux ou aucun. Toi tu les entends, la vidéo non |
 | **Molette** | dans l’image en direct : tourner = effet, maintenir = force |
 | **Arrêt auto** | après 1 à 60 minutes sans signal, sans son et sans bouton |
 | **Tout couper** | un bouton rouge à la fin de l’onglet : tous les effets ou toutes les surimpressions éteints d’un coup, l’image revient à ses valeurs par défaut |

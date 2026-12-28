@@ -26,7 +26,7 @@ Sullo schermo e nella registrazione, si cambiano con la rotella.
 
 > [!NOTE]
 > **Funziona.** La versione 1.0.0 gira su un vero PowerPlay bianco.
-> **La versione 1.1.0 è nuova:** tre titoli e due adesivi insieme, 70 adesivi, fotogrammi con NTSC e PAL e un valore a scelta da 1 a 60, breve aiuto accanto al menu ([novità](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio.
+> **La versione 1.1.1 è nuova:** glitch, sfocatura, ombra lunga e altro per i titoli, effetto Eco, scelta degli effetti per la rotella, lingue aggiungibili e rimovibili a piacere ([novità](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio.
 
 > [!WARNING]
 > Un firmware modificato può danneggiare l’apparecchio. Lo usi a tuo rischio, senza alcuna garanzia. Fai il backup del passo 2 della guida, bastano tre minuti. Nessun legame con ImmersionRC.
@@ -49,9 +49,9 @@ Tre filmati, dodici ricette. Per ognuna basta qualche giro di rotella.
 
 Tutte e tre le scene sono modellate e renderizzate per questo progetto, poi passate nello stesso motore che gira nell’apparecchio.
 
-## 37 effetti, fino a cinque insieme
+## 38 effetti, fino a cinque insieme
 
-![37 effetti, fino a cinque insieme](img/it/effects.webp)
+![38 effetti, fino a cinque insieme](img/it/effects.webp)
 
 Scegli da *Effetto 1* a *Effetto 5* e si sovrappongono. Ogni effetto ha i suoi stili e la sua intensità su un cursore da 1 a 10, e può cambiare da solo (*Effetti auto*) dopo qualche secondo o a ogni clip.
 
@@ -129,7 +129,7 @@ Nove schede nell’ordine in cui ti servono. Gli effetti hanno cinque posti affi
 
 ![Un menu fatto per la rotella](img/it/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Sette lingue sono sempre presenti, altre quattro si aggiungono nella guida. 18 colori per il menu e per la riga scelta.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Undici lingue: l’inglese c’è dall’inizio, la guida aggiunge o toglie ognuna. 18 colori per il menu e per la riga scelta.
 
 ## E le cose utili
 
@@ -144,7 +144,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Scritta REC** | REC e il tempo di registrazione, ognuno dove vuoi |
 | **Immagine** | 12 look, luminosità, contrasto, saturazione, tinta verso verde o viola, vignettatura nera o bianca, zoom fino a 4× |
 | **Sull'immagine** | REC, ora, PLAY, riavvolgimento, mirino, bande cinema, terzi |
-| **Bip inizio** | uno = registra, due = fermo, o come preferisci: uno, due, tre o nessuno. Tu li senti, il video no |
+| **Bip inizio** | uno = registra, due = fermo, o come preferisci: uno, due o nessuno. Tu li senti, il video no |
 | **Rotella** | nell’immagine dal vivo: girare = effetto, tenere = intensità |
 | **Spegnim. auto** | dopo 1 fino a 60 minuti senza segnale, senza suono e senza tasti |
 | **Spegni tutto** | un pulsante rosso in fondo alla scheda: spegne insieme tutti gli effetti o tutte le sovrimpressioni, o riporta l’immagine ai valori predefiniti |

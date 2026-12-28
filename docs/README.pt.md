@@ -26,7 +26,7 @@ Na tela e na gravação, trocados com a roda.
 
 > [!NOTE]
 > **Funciona.** A versão 1.0.0 roda em um PowerPlay branco de verdade.
-> **A versão 1.1.0 é nova:** três títulos e dois adesivos ao mesmo tempo, 70 adesivos, quadros por segundo com NTSC e PAL e um valor próprio de 1 a 60, ajuda curta ao lado do menu ([novidades](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Ela passa em todos os testes no emulador de CPU, falta o teste no aparelho.
+> **A versão 1.1.1 é nova:** glitch, desfoque, sombra longa e mais para os títulos, efeito Eco, escolha dos efeitos da roda, idiomas adicionados ou removidos livremente ([novidades](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Ela passa em todos os testes no emulador de CPU, falta o teste no aparelho.
 
 > [!WARNING]
 > Firmware modificado pode danificar o aparelho. Você usa por sua conta e risco, sem nenhuma garantia. Faça o backup do passo 2 do guia, leva três minutos. Sem ligação com a ImmersionRC.
@@ -49,9 +49,9 @@ Três vídeos, doze receitas. Cada uma leva poucos giros da roda.
 
 As três cenas foram modeladas e renderizadas para este projeto e depois passadas pelo mesmo motor que roda no aparelho.
 
-## 37 efeitos, até cinco ao mesmo tempo
+## 38 efeitos, até cinco ao mesmo tempo
 
-![37 efeitos, até cinco ao mesmo tempo](img/pt/effects.webp)
+![38 efeitos, até cinco ao mesmo tempo](img/pt/effects.webp)
 
 Escolha de *Efeito 1* a *Efeito 5* e eles ficam um sobre o outro. Cada efeito tem seus estilos e sua intensidade em um controle de 1 a 10, e pode mudar sozinho (*Efeitos auto*) depois de alguns segundos ou a cada clipe.
 
@@ -129,7 +129,7 @@ Nove abas na ordem em que você precisa. Os efeitos têm cinco lugares lado a la
 
 ![Um menu feito para a roda](img/pt/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Sete idiomas estão sempre dentro, outros quatro são adicionados no guia. 18 cores para o menu e para a linha escolhida.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Onze idiomas: o inglês está desde o início, o guia adiciona ou remove qualquer um. 18 cores para o menu e para a linha escolhida.
 
 ## E as coisas úteis
 
@@ -144,7 +144,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Sinal REC** | REC e o tempo de gravação, cada um onde você quiser |
 | **Imagem** | 12 visuais, brilho, contraste, saturação, tom para verde ou roxo, vinheta preta ou branca, zoom de até 4× |
 | **Na imagem** | REC, hora, PLAY, rebobinar, visor, barras de cinema, terços |
-| **Bipe início** | um = gravando, dois = parado, ou como preferir: um, dois, três ou nenhum. Você ouve, o vídeo não |
+| **Bipe início** | um = gravando, dois = parado, ou como preferir: um, dois ou nenhum. Você ouve, o vídeo não |
 | **Roda** | na imagem ao vivo: girar = efeito, segurar = intensidade |
 | **Desligar auto** | depois de 1 a 60 minutos sem sinal, sem som e sem botão |
 | **Desligar tudo** | um botão vermelho no fim da aba: desliga de uma vez todos os efeitos ou todas as sobreposições, ou volta a imagem aos valores padrão |

@@ -26,7 +26,7 @@ Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschir
 
 > [!NOTE]
 > **Es läuft.** Version 1.0.0 läuft auf einem echten weißen PowerPlay.
-> **Version 1.1.0 ist neu:** drei Titel und zwei Sticker gleichzeitig, 70 Sticker zur Auswahl, Bildraten mit NTSC und PAL und eine eigene von 1 bis 60, kurze Hilfe neben dem Menü ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
+> **Version 1.1.1 ist neu:** Glitch, Unschärfe, langer Schatten und mehr für die Titel, Effekt Echo, eigene Auswahl der Effekte für das Rad, Sprachen frei hinzufügen oder entfernen ([Änderungen](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du benutzt sie auf eigenes Risiko und ohne Garantie. Mach das Backup aus Schritt 2 der Anleitung, es dauert drei Minuten. Keine Verbindung zu ImmersionRC.
@@ -49,9 +49,9 @@ Drei Clips, zwölf Rezepte. Jedes braucht nur ein paar Drehungen am Rad.
 
 Alle drei Szenen sind für dieses Projekt modelliert und gerendert und liefen durch dieselbe Engine, die im Gerät arbeitet.
 
-## 37 Effekte, bis zu fünf auf einmal
+## 38 Effekte, bis zu fünf auf einmal
 
-![37 Effekte, bis zu fünf auf einmal](img/de/effects.webp)
+![38 Effekte, bis zu fünf auf einmal](img/de/effects.webp)
 
 Wähle *Effekt 1* bis *Effekt 5*, sie werden übereinandergelegt. Jeder Effekt hat eigene Stile und eine eigene Stärke auf einem Regler von 1 bis 10. Er kann auch von selbst wechseln (*Auto-Effekte*), nach einigen Sekunden oder mit jedem Clip.
 
@@ -129,7 +129,7 @@ Neun Reiter in der Reihenfolge, in der du sie brauchst. Effekte haben fünf Plä
 
 ![Ein Menü für das Rad](img/de/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Sieben Sprachen sind immer dabei, vier weitere fügst du in der Anleitung hinzu. 18 Farben für das Menü und für die gewählte Zeile.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Elf Sprachen: Englisch ist von Anfang an dabei, die Anleitung fügt jede hinzu oder entfernt sie. 18 Farben für das Menü und für die gewählte Zeile.
 
 ## Und die nützlichen Dinge
 
@@ -144,7 +144,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **REC-Zeichen** | REC und die Aufnahmezeit, jedes dort, wo du es willst |
 | **Bild** | 12 Looks, Helligkeit, Kontrast, Sättigung, Farbton nach Grün oder Lila, schwarze oder weiße Vignette, Zoom bis 4× |
 | **Im Bild** | REC, Zeit, PLAY, Rückspulen, Sucher, Kinobalken, Drittel |
-| **Ton Start** | einmal = Aufnahme, zweimal = Stopp, oder wie du willst: ein-, zwei-, dreimal oder aus. Du hörst sie, das Video nicht |
+| **Ton Start** | einmal = Aufnahme, zweimal = Stopp, oder wie du willst: ein-, zweimal oder aus. Du hörst sie, das Video nicht |
 | **Rad** | im Livebild: drehen = Effekt, halten = Stärke |
 | **Abschaltung** | nach 1 bis 60 Minuten ohne Signal, ohne Ton und ohne Taste |
 | **Alles aus** | ein roter Knopf am Ende des Reiters: alle Effekte oder alle Überlagerungen auf einmal aus, das Bild zurück auf Standard |

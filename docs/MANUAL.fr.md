@@ -3,7 +3,7 @@
 <b>Choisis ta langue:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <b>Français</b> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 1.0.0 tourne sur un vrai PowerPlay blanc.** La 1.1.0 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
+> Le **[guide web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=fr)** te fait passer par toutes les étapes, et dans la **[démo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=fr)** tu essaies tout le menu. Cette page donne les détails. **La version 1.0.0 tourne sur un vrai PowerPlay blanc.** La 1.1.1 a passé tous les tests dans l’émulateur, l’essai sur l’appareil reste à faire.
 
 > [!WARNING]
 > Un firmware modifié peut endommager l’appareil. Tu le fais à tes risques. Aucun lien avec ImmersionRC.
@@ -110,9 +110,9 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 ## 4. Crée le firmware modifié
 
 1. Étape du firmware d’origine : dépose le `powerplay.bin` d’origine v2.0032.01. Si la page dit que c’est un autre fichier, tu as une autre version ou un fichier modifié. Si le téléchargement ne marche pas, clique sur **Utiliser la sauvegarde** : ta sauvegarde du chapitre 2 contient le même firmware et le guide le prend là.
-2. Étape **Langue du menu** : sept langues sont toujours là. Coche le japonais, le coréen, l’italien ou le portugais si tu en veux aussi, et choisis la langue du PowerPlay à l’allumage. La ligne en bas de l’écran de démarrage l’utilise aussi.
+2. Étape **Langue du menu** : l’anglais est là dès le départ. Chacune des dix autres langues peut être ajoutée ou retirée, l’anglais aussi s’il en reste une autre. La langue à l’allumage se choisit en dessous, la ligne en bas de l’écran de démarrage l’utilise aussi.
 2. Étape **Titres** : cinq places, les mêmes que sur le PowerPlay. *Titres 1* sont dans la langue du menu, *Titres 2* en anglais, *Titres 3* sont vides pour tes 15 lignes. Chaque ligne et chaque langue peut être changée, et tu choisis la police. Les deux dernières places sont pour les stickers : un clic active ou désactive chacun des 70. L’espace pour la vidéo de démarrage est toujours réservé.
-3. Étape **Démarrage** : ce que tu vois à l’allumage. Garde notre animation avec le laser, ou dépose ta propre image ou vidéo. Une vidéo peut durer 3 secondes : déplace le cadre sur le passage voulu et règle la durée. Le guide la fait tenir dans la mémoire tout seul, les passages courts et calmes sont les plus beaux.
+3. À l’étape **Créer le firmware**, le bouton **Écran de démarrage** ouvre une partie facultative : ce qui apparaît à l’allumage. Sans changement, c’est l’animation avec le laser. Une image ou une vidéo personnelle peut la remplacer. Une vidéo peut durer 3 secondes : il suffit de déplacer le cadre et de régler la durée. Le guide la fait tenir dans la mémoire, les passages courts et calmes sont les plus beaux.
 4. Dernière étape : un clic et le nouveau `powerplay.bin` est enregistré.
 
 > [!NOTE]
@@ -163,7 +163,7 @@ Le guide web peut enregistrer ce fichier pour toi. À la main : il doit être di
 
 * Le nom de l’effet s’affiche un instant à l’écran, il n’est pas enregistré.
 * Effets, couleurs, cadres, titres, parasites et fondus se voient **à l’écran et dans l’enregistrement**. Histogramme, niveau du son, icônes, REC, durée et vitesse seulement à l’écran.
-* Si la molette te gêne : *Général* → *Molette*.
+* La molette parcourt tous les effets. *Général* → *Effets de la molette* choisit lesquels, *Ordre* décide s’ils viennent à la suite ou au hasard, et *Molette hors menu* désactive la fonction.
 * **Les réglages de l’appareil restent toujours :** langue, couleurs, icônes, sons, micro, débit, etc.
 * **Pour les effets, c’est toi qui décides :** *Général* → *Garder les effets*.
   * **Arrêt** (par défaut) : chaque démarrage commence avec une image propre.
@@ -191,8 +191,8 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 | Onglet | Ce qu’il contient |
 |---|---|
 | **Fichiers** | tes vidéos avec aperçu : lire, verrouiller, supprimer. Le lecteur d’origine, tout supprimer, formater, espace libre |
-| **Effets** | cinq places côte à côte pour cinq effets superposés. Appuie sur une place et son effet, son style et sa force s’ouvrent dessous, retour la ferme et la place montre l’icône. En dessous, le changement automatique et un grand bouton rouge qui éteint tous les effets |
 | **Image** | couleurs, luminosité, contraste, saturation, teinte du vert au violet, vignettage noir ou blanc, zoom. Le bouton rouge à la fin remet les valeurs par défaut |
+| **Effets** | cinq places côte à côte pour cinq effets superposés. Appuie sur une place et son effet, son style et sa force s’ouvrent dessous, retour la ferme et la place montre l’icône. En dessous, le changement automatique et un grand bouton rouge qui éteint tous les effets |
 | **Habillages** | cadre et son zoom, écran de télé par-dessus tout, signes sur l’image, parasites au hasard, début et fin du clip. Le bouton rouge à la fin les éteint tous |
 | **Titres** | cinq places côte à côte : trois titres avec style et position, deux stickers avec taille et position. Tous peuvent être dans la vidéo en même temps. Le bouton rouge les éteint |
 | **Enregistrer** | mode, qualité, débit, images par seconde (60, 30 NTSC, 50, 25 PAL, 24 cinéma ou au choix de 1 à 60), anti-sautillement, durée du clip, time lapse. Débit et images par seconde valent dès le prochain enregistrement |
@@ -200,9 +200,9 @@ Dans une liste, **tu vois le changement aussitôt dans l’image**, avant de con
 | **Affichage** | icônes, histogramme (aussi en RGB), niveau du son en dB, place de REC et de la durée, info vitesse |
 | **Général** | sens des icônes, langue, couleurs et transparence du menu, aide à côté du menu, molette, garder les effets, intro, arrêt automatique, horloge, version avec code QR, soutiens-moi, réinitialiser |
 
-**Fichiers.** La vidéo la plus récente est en haut. Appuie sur la molette et choisis *Lire*, *Verrouiller* ou *Supprimer*. Une vidéo verrouillée survit à *Tout supprimer*. En quittant le lecteur tu reviens à la liste.
+**Fichiers.** La vidéo la plus récente est en haut. Un appui sur la molette propose *Lire*, *Verrouiller* et *Supprimer*. Une vidéo verrouillée survit à *Tout supprimer*. *Tout supprimer* et *Formater SD* ne peuvent être confirmés qu’après cinq secondes, puis la question revient une seconde fois. La barre du bas montre le remplissage de la carte. En quittant le lecteur, on revient à la liste.
 
-**Bips.** Un signifie début, deux signifient fin. Dans l’onglet *Son* tu choisis un, deux, trois ou aucun pour chacun et tu l’entends tout de suite. Ils sonnent avant le début et après la fin de l’enregistrement, ils ne sont donc pas dans la vidéo. D’autres longueurs ou tons ne sont pas possibles, le PowerPlay ne sait faire que ceux-là.
+**Bips.** Un signifie début, deux signifient fin. Dans l’onglet *Son*, chacun peut être un, deux ou aucun, et on l’entend tout de suite. Ils sonnent avant le début et après la fin de l’enregistrement, ils ne sont donc pas dans la vidéo. D’autres longueurs, tons ou nombres ne sont pas possibles, le PowerPlay ne connaît que ces deux signaux.
 
 **Parasites.** Des défauts numériques ou du bruit de bande arrivent tout seuls, chaque fois différents. *Fréquence* va de quelques secondes à quelques minutes, par exemple toutes les 5 à 15 s, et *Force* est un curseur.
 

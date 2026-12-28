@@ -26,7 +26,7 @@ To jest do tego urządzenia: **ImmersionRC PowerPlay**, mały rejestrator z ekra
 
 > [!NOTE]
 > **To działa.** Wersja 1.0.0 działa na prawdziwym białym PowerPlayu.
-> **Wersja 1.1.0 jest nowa:** trzy tytuły i dwie naklejki naraz, 70 naklejek do wyboru, klatki na sekundę z NTSC i PAL oraz własna wartość od 1 do 60, krótka pomoc obok menu ([lista zmian](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią.
+> **Wersja 1.1.1 jest nowa:** glitch, rozmycie, długi cień i inne efekty tytułów, efekt Echo, własny wybór efektów kółka, języki można dowolnie dodawać i usuwać ([lista zmian](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Używasz go na własne ryzyko i bez gwarancji. Zrób kopię z kroku 2 przewodnika, to trzy minuty. Projekt nie jest związany z firmą ImmersionRC.
@@ -49,9 +49,9 @@ Trzy klipy, dwanaście przepisów. Każdy to kilka obrotów kółkiem.
 
 Wszystkie trzy sceny są wymodelowane i wyrenderowane na potrzeby tego projektu i przeszły przez ten sam silnik, który działa w kamerze.
 
-## 37 efektów, do pięciu naraz
+## 38 efektów, do pięciu naraz
 
-![37 efektów, do pięciu naraz](img/pl/effects.webp)
+![38 efektów, do pięciu naraz](img/pl/effects.webp)
 
 Wybierz od *Efekt 1* do *Efekt 5*, a nałożą się na siebie. Każdy efekt ma własne style i własną siłę na suwaku od 1 do 10. Efekty mogą się też same zmieniać (*Auto efekty*) po kilku sekundach albo z każdym klipem.
 
@@ -129,7 +129,7 @@ Dziewięć zakładek w kolejności, w jakiej ich potrzebujesz. Efekty mają pię
 
 ![Menu stworzone dla kółka](img/pl/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Siedem języków jest zawsze w środku, cztery kolejne dodasz w przewodniku. 18 kolorów menu i wybranego wiersza.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Jedenaście języków: angielski jest od początku, przewodnik dodaje lub usuwa dowolny. 18 kolorów menu i wybranego wiersza.
 
 ## I przydatne rzeczy
 
@@ -144,7 +144,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Znak REC** | REC i czas nagrania, każde tam, gdzie chcesz |
 | **Obraz** | 12 stylów, jasność, kontrast, nasycenie, odcień zielony lub fioletowy, czarna lub biała winieta, zoom do 4× |
 | **Na obrazie** | REC, czas, PLAY, przewijanie, wizjer, pasy kinowe, trójpodział |
-| **Dźwięk start** | raz = nagrywa, dwa razy = koniec, albo jak wolisz: raz, dwa, trzy razy lub wcale. Ty je słyszysz, film nie |
+| **Dźwięk start** | raz = nagrywa, dwa razy = koniec, albo jak wolisz: raz, dwa razy lub wcale. Ty je słyszysz, film nie |
 | **Kółko** | w obrazie na żywo: obrót = efekt, przytrzymanie = siła |
 | **Auto wyłącz.** | po 1 do 60 minut bez sygnału, bez dźwięku i bez przycisków |
 | **Wyłącz wszystko** | czerwony przycisk na końcu zakładki: naraz wyłącza wszystkie efekty lub wszystkie nakładki, obraz wraca do wartości domyślnych |

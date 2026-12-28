@@ -3,7 +3,7 @@
 <b>Wähle deine Sprache:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <b>Deutsch</b> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 1.0.0 läuft auf einem echten weißen PowerPlay.** Version 1.1.0 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
+> Die **[Web-Anleitung](https://berwiin.github.io/M-POWERPLAY-FX/?lang=de)** führt dich durch alle Schritte, und in der **[Demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=de)** probierst du das ganze Menü aus. Hier stehen die Einzelheiten. **Version 1.0.0 läuft auf einem echten weißen PowerPlay.** Version 1.1.1 hat alle Tests im Emulator bestanden, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du machst das auf eigenes Risiko. Keine Verbindung zu ImmersionRC.
@@ -110,9 +110,9 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 ## 4. Geänderte Firmware erzeugen
 
 1. Schritt zur originalen Firmware: Zieh die originale `powerplay.bin` v2.0032.01 hinein. Meldet die Seite eine andere Datei, hast du eine andere Version oder eine geänderte. Geht der Download nicht, klick auf **Sicherung verwenden**: Deine Sicherung aus Kapitel 2 enthält dieselbe Firmware und die Anleitung nimmt sie daraus.
-2. Schritt **Menüsprache**: Sieben Sprachen sind immer dabei. Hak Japanisch, Koreanisch, Italienisch oder Portugiesisch an, wenn du sie auch willst, und wähle die Sprache nach dem Einschalten. Auch die Zeile unten auf dem Startbild benutzt sie.
+2. Schritt **Menüsprache**: Englisch ist von Anfang an dabei. Jede der zehn anderen Sprachen lässt sich hinzufügen oder entfernen, auch Englisch, solange eine andere bleibt. Darunter wird die Sprache nach dem Einschalten gewählt, auch die Zeile unten auf dem Startbildschirm benutzt sie.
 2. Schritt **Titel**: fünf Plätze, genau wie auf dem PowerPlay. *Titel 1* sind in der Sprache des Menüs, *Titel 2* auf Englisch, *Titel 3* sind leer für deine eigenen 15 Zeilen. Jede Zeile und jede Sprache lässt sich ändern, und du wählst die Schrift. Die letzten zwei Plätze sind für Sticker: Ein Klick schaltet jeden der 70 ein oder aus. Platz für das Startvideo ist immer reserviert.
-3. Schritt **Startbild**: was du nach dem Einschalten siehst. Behalte unsere Show mit dem Laser oder zieh ein eigenes Bild oder Video hinein. Ein Video darf 3 Sekunden haben: Schieb den Rahmen auf die gewünschte Stelle und stell die Länge ein. Die Anleitung macht es passend für den Speicher, kurze und ruhige Stellen sehen am besten aus.
+3. Im Schritt **Firmware erstellen** öffnet die Schaltfläche **Startbildschirm** einen optionalen Teil: was nach dem Einschalten erscheint. Ohne Änderung ist es die Show mit dem Laser. Stattdessen kann ein eigenes Bild oder Video eingesetzt werden. Ein Video darf 3 Sekunden haben: Rahmen auf die gewünschte Stelle schieben und Länge einstellen. Die Anleitung macht es passend für den Speicher, kurze und ruhige Stellen sehen am besten aus.
 4. Letzter Schritt: ein Klick und die neue `powerplay.bin` wird gespeichert.
 
 > [!NOTE]
@@ -163,7 +163,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 * Der Name des Effekts erscheint kurz auf dem Bildschirm, er wird nicht aufgenommen.
 * Effekte, Farben, Rahmen, Titel, Störungen und Clip-Blenden sind **auf dem Bildschirm und in der Aufnahme** zu sehen. Histogramm, Tonpegel, Symbole, REC, Zeit und Tempo-Info nur auf dem Bildschirm.
-* Wenn dich das Rad stört: *Allgemein* → *Rad*.
+* Das Rad geht durch alle Effekte. *Allgemein* → *Effekte am Rad* legt fest, welche es sind, *Reihenfolge*, ob sie der Reihe nach oder gemischt kommen, und *Rad ohne Menü* schaltet die Funktion ab.
 * **Die Einstellungen des Geräts bleiben immer:** Sprache, Farben, Symbole, Töne, Mikrofon, Bitrate und so weiter.
 * **Bei den Effekten entscheidest du:** *Allgemein* → *Effekte merken*.
   * **Aus** (Standard): Jeder Start beginnt mit einem sauberen Bild.
@@ -191,8 +191,8 @@ In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bes
 | Reiter | Was drin ist |
 |---|---|
 | **Dateien** | deine Videos mit Vorschau: abspielen, sperren, löschen. Der Original-Player, alles löschen, formatieren, freier Platz |
-| **Effekte** | fünf Plätze nebeneinander für fünf Effekte übereinander. Drück einen Platz, und darunter klappen Effekt, Stil und Stärke auf, zurück schließt ihn und der Platz zeigt das Symbol. Darunter der automatische Wechsel und ein großer roter Knopf, der alle Effekte ausschaltet |
 | **Bild** | Farben, Helligkeit, Kontrast, Sättigung, Farbton von Grün bis Lila, Vignette in Schwarz oder Weiß, Zoom. Der rote Knopf am Ende stellt die Standardwerte her |
+| **Effekte** | fünf Plätze nebeneinander für fünf Effekte übereinander. Drück einen Platz, und darunter klappen Effekt, Stil und Stärke auf, zurück schließt ihn und der Platz zeigt das Symbol. Darunter der automatische Wechsel und ein großer roter Knopf, der alle Effekte ausschaltet |
 | **Einblendungen** | Rahmen und sein Zoom, Bildschirm eines Fernsehers über allem, Zeichen im Bild, zufällige Störungen, Anfang und Ende eines Clips. Der rote Knopf am Ende schaltet alle aus |
 | **Titel** | fünf Plätze nebeneinander: drei Titel mit Stil und Position, zwei Sticker mit Größe und Position. Alle können gleichzeitig im Video sein. Der rote Knopf schaltet sie aus |
 | **Aufnahme** | Modus, Qualität, Bitrate, Bildrate (60, 30 NTSC, 50, 25 PAL, 24 Kino oder eigene von 1 bis 60), gegen Springen, Cliplänge, Zeitraffer. Bitrate und Bildrate gelten ab der nächsten Aufnahme |
@@ -200,9 +200,9 @@ In einer Liste **siehst du die Änderung sofort im Bild**, noch bevor du sie bes
 | **Anzeige** | Symbole, Histogramm (auch in RGB), Tonpegel in dB, Platz für REC und Aufnahmezeit, Tempo-Info |
 | **Allgemein** | Symbolerklärung, Sprache, Farben und Transparenz des Menüs, Hilfe neben dem Menü, Rad, Effekte merken, Startshow, automatisches Ausschalten, Uhr, Version mit QR-Code, unterstütze mich, zurücksetzen |
 
-**Dateien.** Das neueste Video steht oben. Drück das Rad auf einem Video und wähle *Abspielen*, *Sperren* oder *Löschen*. Ein gesperrtes Video übersteht *Alle löschen*. Verlässt du den Player, bist du wieder in der Liste.
+**Dateien.** Das neueste Video steht oben. Ein Druck auf das Rad bietet *Abspielen*, *Sperren* und *Löschen*. Ein gesperrtes Video übersteht *Alle löschen*. *Alle löschen* und *SD formatieren* lassen sich erst nach fünf Sekunden bestätigen, danach kommt die Frage ein zweites Mal. Der Balken unten zeigt, wie voll die Karte ist. Vom Player geht es zurück zur Liste.
 
-**Pieptöne.** Einer bedeutet Start, zwei Stopp. Im Reiter *Ton* wählst du für beides einen, zwei, drei oder keinen und hörst es sofort. Sie klingen vor dem Beginn und nach dem Ende der Aufnahme, sind also nicht im Video. Andere Längen oder Töne gehen nicht, der Piepser im PowerPlay kann nur diese.
+**Pieptöne.** Einer bedeutet Start, zwei Stopp. Im Reiter *Ton* sind für beides einer, zwei oder keiner möglich, zu hören ist es sofort. Sie klingen vor dem Beginn und nach dem Ende der Aufnahme, sind also nicht im Video. Andere Längen, Töne oder Anzahlen gehen nicht, der Piepser im PowerPlay kennt nur diese beiden Signale.
 
 **Störungen.** Digitale Fehler oder Bandrauschen kommen von selbst und sehen jedes Mal anders aus. *Wie oft* reicht von wenigen Sekunden bis zu einigen Minuten, zum Beispiel alle 5 bis 15 s, und *Wie stark* ist ein Regler.
 

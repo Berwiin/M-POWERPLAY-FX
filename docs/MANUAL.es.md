@@ -3,7 +3,7 @@
 <b>Elige tu idioma:</b> &nbsp;<a href="MANUAL.md">English</a> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <b>Español</b> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 1.0.0 funciona en un PowerPlay blanco real.** La 1.1.0 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
+> La **[guía web](https://berwiin.github.io/M-POWERPLAY-FX/?lang=es)** te lleva por todos los pasos y en la **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=es)** pruebas todo el menú. Aquí están los detalles. **La versión 1.0.0 funciona en un PowerPlay blanco real.** La 1.1.1 pasó todas las pruebas en el emulador, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo haces bajo tu responsabilidad. Sin relación con ImmersionRC.
@@ -110,9 +110,9 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 ## 4. Crea el firmware modificado
 
 1. Paso del firmware original: arrastra el `powerplay.bin` original v2.0032.01. Si la página dice que es otro archivo, tienes otra versión o uno modificado. Si la descarga no funciona, pulsa **Usar la copia**: tu copia del capítulo 2 contiene el mismo firmware y la guía lo saca de ahí.
-2. Paso **Idioma del menú**: siete idiomas están siempre dentro. Marca japonés, coreano, italiano o portugués si también quieres alguno, y elige el idioma que habla el PowerPlay al encender. También lo usa la línea de abajo en la pantalla de inicio.
+2. Paso **Idioma del menú**: el inglés está desde el principio. Cualquiera de los otros diez idiomas se puede añadir o quitar, también el inglés si queda otro. Debajo se elige el idioma al encender, que también usa la línea de la pantalla de inicio.
 2. Paso **Títulos**: cinco lugares, los mismos que en el PowerPlay. *Títulos 1* están en el idioma del menú, *Títulos 2* en inglés y *Títulos 3* vacíos para tus 15 líneas. Puedes cambiar cada línea y cada idioma, y eliges la letra. Los dos últimos lugares son para pegatinas: un clic activa o desactiva cada una de las 70. El espacio para el vídeo de inicio está siempre reservado.
-3. Paso **Inicio**: lo que ves al encender. Deja nuestro espectáculo con el láser o suelta tu propia imagen o vídeo. Un vídeo puede durar 3 segundos: mueve el marco a la parte que quieras y ajusta la duración. La guía hace que quepa en la memoria, los trozos cortos y tranquilos se ven mejor.
+3. En el paso **Crear el firmware** el botón **Pantalla de inicio** abre una parte opcional: lo que aparece al encender. Sin cambios es el espectáculo con el láser. En su lugar se puede poner una imagen o un vídeo propio. Un vídeo puede durar 3 segundos: se mueve el marco a la parte deseada y se ajusta la duración. La guía hace que quepa en la memoria, los trozos cortos y tranquilos se ven mejor.
 4. Último paso: un clic y se guarda el nuevo `powerplay.bin`.
 
 > [!NOTE]
@@ -163,7 +163,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 * El nombre del efecto aparece un momento en la pantalla, no se graba.
 * Efectos, colores, marcos, títulos, interferencias y transiciones se ven **en la pantalla y en la grabación**. Histograma, nivel de audio, iconos, REC, tiempo y velocidad solo en la pantalla.
-* Si la rueda te molesta: *General* → *Rueda*.
+* La rueda recorre todos los efectos. *General* → *Efectos en la rueda* elige cuáles, *Orden* decide si van en orden o al azar y *Rueda sin menú* desactiva la función.
 * **Los ajustes del aparato se quedan siempre:** idioma, colores, iconos, sonidos, micrófono, bitrate, etc.
 * **Con los efectos decides tú:** *General* → *Recordar efectos*.
   * **No** (por defecto): cada arranque empieza con la imagen limpia.
@@ -191,8 +191,8 @@ En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El
 | Pestaña | Qué contiene |
 |---|---|
 | **Archivos** | tus vídeos con vista previa: reproducir, bloquear, borrar. El reproductor original, borrar todo, formatear, espacio libre |
-| **Efectos** | cinco puestos en fila para cinco efectos superpuestos. Pulsa un puesto y debajo se abren su efecto, estilo y fuerza, atrás lo cierra y el puesto muestra el icono. Debajo, el cambio automático y un gran botón rojo que apaga todos los efectos |
 | **Imagen** | colores, brillo, contraste, saturación, matiz de verde a púrpura, viñeta negra o blanca, zoom. El botón rojo del final devuelve los valores iniciales |
+| **Efectos** | cinco puestos en fila para cinco efectos superpuestos. Pulsa un puesto y debajo se abren su efecto, estilo y fuerza, atrás lo cierra y el puesto muestra el icono. Debajo, el cambio automático y un gran botón rojo que apaga todos los efectos |
 | **Superposición** | marco y su zoom, pantalla de tele sobre todo, señales en la imagen, interferencias al azar, inicio y fin del clip. El botón rojo del final los apaga todos |
 | **Títulos** | cinco lugares uno al lado del otro: tres títulos con estilo y lugar, dos pegatinas con tamaño y lugar. Pueden estar todos a la vez en el vídeo. El botón rojo los apaga |
 | **Grabación** | modo, calidad, bitrate, fotogramas (60, 30 NTSC, 50, 25 PAL, 24 cine o propio de 1 a 60), sin saltos, duración del clip, time lapse. Bitrate e imágenes por segundo cuentan desde la siguiente grabación |
@@ -200,9 +200,9 @@ En una lista **ves el cambio al momento en la imagen**, antes de confirmarlo. El
 | **Pantalla LCD** | iconos, histograma (también en RGB), nivel de audio en dB, lugar de REC y del tiempo, información de velocidad |
 | **General** | guía de iconos, idioma, colores y transparencia del menú, ayuda junto al menú, rueda, recordar efectos, intro, apagado automático, reloj, versión con código QR, apóyame, restablecer |
 
-**Archivos.** El vídeo más nuevo está arriba. Pulsa la rueda sobre un vídeo y elige *Reproducir*, *Bloquear* o *Borrar*. Un vídeo bloqueado sobrevive a *Borrar todo*. Al salir del reproductor vuelves a la lista.
+**Archivos.** El vídeo más nuevo está arriba. Al pulsar la rueda sobre un vídeo aparecen *Reproducir*, *Bloquear* y *Borrar*. Un vídeo bloqueado sobrevive a *Borrar todo*. *Borrar todo* y *Formatear SD* solo se pueden confirmar tras cinco segundos, y después la pregunta se repite. La barra de abajo muestra lo llena que está la tarjeta. Al salir del reproductor se vuelve a la lista.
 
-**Pitidos.** Uno significa inicio, dos fin. En la pestaña *Sonido* eliges uno, dos, tres o ninguno para cada caso y lo oyes al momento. Suenan antes de empezar a grabar y después de terminar, así que no están en el vídeo. Otra duración u otro tono no son posibles, el PowerPlay solo sabe estos.
+**Pitidos.** Uno significa inicio, dos fin. En la pestaña *Sonido* cada uno puede ser uno, dos o ninguno, y suena al momento. Suenan antes de empezar a grabar y después de terminar, así que no están en el vídeo. Otra duración, tono o número no es posible, el PowerPlay solo conoce estas dos señales.
 
 **Interferencias.** Fallos digitales o ruido de cinta llegan solos y cada vez son distintos. *Frecuencia* va de pocos segundos a varios minutos, por ejemplo cada 5 a 15 s, y *Fuerza* es un deslizador.
 

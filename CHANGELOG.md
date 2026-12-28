@@ -2,6 +2,29 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v1.1.1 (28 December 2026)
+
+**New**
+* **Languages of the menu can be added and removed freely**, eleven are there. English is the standard, it can be removed too when there is another one. All 70 stickers and a start video now fit together.
+* **One more effect for every title:** glitch, blur, long shadow, outline, glow, wave and shake. It works with all twelve styles.
+* **New effect Echo:** what moves leaves a bright copy in its own colours, also shorter, longer or dark.
+* **The wheel in the live picture** goes only through the effects that are ticked in *Wheel Effects*, in order or shuffled (*Wheel Order*). Shuffled means that every effect comes once before one of them comes again.
+* **Date and time** are set on a page in the style of the menu.
+* **Files** shows how full the card is, with a bar and in percent.
+* When the PowerPlay is switched off, the code for the support page is shown while everything is closed.
+
+**Better**
+* *Delete All* and *Format SD* can only be confirmed after five seconds, and then the question comes a second time.
+* *Picture* is the second tab, *Effects* the third one. The red buttons that switch a tab off are the same everywhere and stand at the very bottom.
+* The help beside the menu is only as big as its text.
+* A set of titles without any text says that nothing has been added.
+* The first sticker starts in the top left corner, the second one in the top right corner.
+* The line at the bottom of the start screen stands in white letters on a black bar, so it can be read on every picture and video.
+* Web guide: nine steps, the start screen is an optional part of the last step before flashing. Installing is shown on the camera, stickers get bigger under the mouse, own titles can be filled with random texts, all clips run without a seam.
+
+**Removed**
+* Three beeps: the beeper of the PowerPlay always made two long ones of them. One, two and none remain.
+
 ## v1.1.0 (28 December 2026)
 
 **New**

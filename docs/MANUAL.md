@@ -3,7 +3,7 @@
 <b>Choose your language:</b> &nbsp;<b>English</b> &nbsp;|&nbsp; <a href="NAVOD.md">Čeština</a> &nbsp;|&nbsp; <a href="MANUAL.es.md">Español</a> &nbsp;|&nbsp; <a href="MANUAL.de.md">Deutsch</a> &nbsp;|&nbsp; <a href="MANUAL.fr.md">Français</a> &nbsp;|&nbsp; <a href="MANUAL.pl.md">Polski</a> &nbsp;|&nbsp; <a href="MANUAL.zh.md">中文</a>
 
 > [!NOTE]
-> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 1.0.0 runs on a real white PowerPlay.** Version 1.1.0 passed all tests in the emulator, the device test is still to come.
+> The **[web guide](https://berwiin.github.io/M-POWERPLAY-FX/?lang=en)** takes you through all steps, and in the **[demo](https://berwiin.github.io/M-POWERPLAY-FX/demo.html?lang=en)** you can try the whole menu. This page has the details. **Version 1.0.0 runs on a real white PowerPlay.** Version 1.1.1 passed all tests in the emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You do this at your own risk. Not affiliated with ImmersionRC.
@@ -110,9 +110,9 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 ## 4. Make the modified firmware
 
 1. Step **Original firmware**: drop the original `powerplay.bin` v2.0032.01. If the page says it is a different file, you have another version or a modified one. If the download does not work, click **Use the backup**: your backup from chapter 2 contains the same firmware and the guide takes it from there.
-2. Step **Menu language**: seven languages are always inside. Tick Japanese, Korean, Italian or Portuguese when you want one of them too, and choose the language the PowerPlay speaks after switching on. The line at the bottom of the start screen uses it as well.
+2. Step **Menu language**: English is there from the start. Any of the other ten languages can be added or removed, English too when another one is left. The language after switching on is chosen below, the line at the bottom of the start screen uses it as well.
 2. Step **Titles**: five places, the same as on the PowerPlay. *Titles 1* are in the language of the menu, *Titles 2* in English, *Titles 3* are empty for your own 15 lines. Every line and every language can be changed, and you choose the lettering. The last two places are for stickers: a click switches each of the 70 on or off. Space for the start video is always reserved.
-3. Step **Start screen**: what you see when you switch the camera on. Keep our show with the laser, or drop your own picture or video there. A video may have 3 seconds: move the frame to the part you want and set the length. The guide makes it fit into the memory by itself, short and calm parts look best.
+3. In the step **Make the firmware** the button **Start screen** opens an optional part: what is shown after switching on. Without a change it is the show with the laser. An own picture or video can be put there instead. A video may have 3 seconds: move the frame to the wanted part and set the length. The guide makes it fit into the memory by itself, short and calm parts look best.
 4. Step **Make the firmware**: one click and the new `powerplay.bin` is saved.
 
 > [!NOTE]
@@ -163,7 +163,7 @@ The web guide can save this file for you. By hand: it must be directly on the ca
 
 * The name of the effect shows on the screen for a moment, it is not recorded.
 * Effects, colours, frames, titles, disturbance and clip fades are visible **on the screen and in the recording**. Histogram, sound level, icons, REC, time and speed info only on the screen.
-* To switch the wheel function off: *General* → *Wheel*.
+* The wheel goes through all effects. *General* → *Wheel Effects* chooses which ones, *Wheel Order* sets whether they come in order or shuffled, and *Wheel in Live View* switches the function off.
 * **The settings of the camera always stay:** language, colours, icons, sounds, microphone, bitrate and so on.
 * **For the effects you decide:** *General* → *Remember Effects*.
   * **Off** (default): every start begins with a clean picture.
@@ -191,8 +191,8 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 | Tab | What is in it |
 |---|---|
 | **Files** | your videos with a preview: play, lock, delete. The original player, delete all, format, free space |
-| **Effects** | five places side by side for five effects on top of each other. Press a place and its effect, style and strength unfold below it, back closes it and the place shows the icon. Below them automatic changes, and a big red button that switches all effects off |
 | **Picture** | colours, brightness, contrast, saturation, tint from green to purple, vignette in black or white, zoom. The red button at the end brings back the default values |
+| **Effects** | five places side by side for five effects on top of each other. Press a place and its effect, style and strength unfold below it, back closes it and the place shows the icon. Below them automatic changes, and a big red button that switches all effects off |
 | **Overlays** | frame and its zoom, screen of a TV over everything, signs on the picture, random disturbance, start and end of a clip. The red button at the end switches all of them off |
 | **Titles** | five places side by side: three titles with style and place, two stickers with size and place. All of them can be in the video at once. The red button switches them off |
 | **Recording** | mode, quality, bitrate, frame rate (60, 30 NTSC, 50, 25 PAL, 24 cinema or your own from 1 to 60), bounce fix, clip time, time lapse. Bitrate and frame rate count from the next recording |
@@ -200,9 +200,9 @@ In a list **you see the change in the picture at once**, before you confirm it. 
 | **Display** | icons, histogram (also in RGB), sound level in dB, place of REC and of the recording time, speed info |
 | **General** | a guide to all icons, language, colours and transparency of the menu, hints beside the menu, wheel, remember effects, start show, automatic power off, clock, version with a QR code, support me, reset |
 
-**Files.** The newest video is on top. Press the wheel on a video and choose *Play*, *Lock* or *Delete*. A locked video survives *Delete All*. When you leave the player you are back in the list.
+**Files.** The newest video is on top. Pressing the wheel on a video offers *Play*, *Lock* and *Delete*. A locked video survives *Delete All*. *Delete All* and *Format SD* can only be confirmed after five seconds, and then the question comes a second time. The line at the bottom shows how full the card is. Leaving the player leads back to the list.
 
-**Beeps.** One means start, two mean stop. In the tab *Sound* you choose one, two, three or none for each of them and hear it at once. They sound before the recording begins and after it ends, so they are not in the video. Other lengths or tones are not possible, the beeper of the PowerPlay knows only these.
+**Beeps.** One means start, two mean stop. In the tab *Sound* each of them can be one, two or none, and it sounds at once. They sound before the recording begins and after it ends, so they are not in the video. Other lengths, tones or numbers are not possible, the beeper of the PowerPlay knows only these two.
 
 **Disturbance.** Digital glitches or noise from a tape come by themselves, every time different. *How Often* goes from every few seconds to every few minutes, for example every 5 to 15 s, and *How Strong* is a slider.
 

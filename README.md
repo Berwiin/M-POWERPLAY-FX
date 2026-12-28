@@ -26,7 +26,7 @@ This is what it is for: the **ImmersionRC PowerPlay**, a small recorder with a s
 
 > [!NOTE]
 > **It works.** Version 1.0.0 runs on a real white PowerPlay.
-> **Version 1.1.0 is new:** three titles and two stickers at the same time, 70 stickers, frame rates with NTSC and PAL and an own one from 1 to 60, short help beside the menu ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come.
+> **Version 1.1.1 is new:** glitch, blur, long shadow and more for the titles, effect Echo, own choice of effects for the wheel, any language can be added or removed ([changelog](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). It passes all tests in the CPU emulator, the device test is still to come.
 
 > [!WARNING]
 > Modified firmware can damage the device. You use it at your own risk, without any warranty. Make the backup from step 2 of the guide, it takes three minutes. Not affiliated with ImmersionRC.
@@ -49,9 +49,9 @@ Three clips, twelve recipes. Every one takes a few turns of the wheel.
 
 All three scenes are modelled and rendered for this project, then sent through the same engine that runs in the camera.
 
-## 37 effects, up to five at once
+## 38 effects, up to five at once
 
-![37 effects, up to five at once](docs/img/en/effects.webp)
+![38 effects, up to five at once](docs/img/en/effects.webp)
 
 Choose *Effect 1* to *Effect 5* and they are put on top of each other. Every effect has its own styles and its own strength on a slider from 1 to 10, and it can change by itself (*Auto FX*) after some seconds or with every clip.
 
@@ -129,7 +129,7 @@ Nine tabs in the order you need them. Effects have five places side by side: pre
 
 ![A menu made for the wheel](docs/img/en/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Seven languages are always inside, four more are added in the guide. 18 colours for the menu and for the selected row.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Eleven languages: English is inside from the start, the guide adds or removes any of them. 18 colours for the menu and for the selected row.
 
 ## And the useful things
 
@@ -144,7 +144,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **REC Sign** | REC and the recording time, each where you want it |
 | **Picture** | 12 looks, brightness, contrast, saturation, tint to green or purple, black or white vignette, zoom up to 4× |
 | **On Picture** | REC, time, PLAY, rewind, viewfinder, cinema bars, thirds |
-| **Start Beep** | once = recording, twice = stopped, or as you like it: one, two, three times or off. You hear them, the video does not |
+| **Start Beep** | once = recording, twice = stopped, or as you like it: one, two or none. You hear them, the video does not |
 | **Wheel** | in the live picture: turn = effect, hold = strength |
 | **Auto Power Off** | after 1 to 60 minutes without a signal, without sound and without a button |
 | **Turn All Off** | a red button at the end of the tab: all effects or all overlays off at once, picture back to its default values |

@@ -26,7 +26,7 @@ Es para este aparato: el **ImmersionRC PowerPlay**, una pequeña grabadora con p
 
 > [!NOTE]
 > **Funciona.** La versión 1.0.0 funciona en un PowerPlay blanco real.
-> **La versión 1.1.0 es nueva:** tres títulos y dos pegatinas a la vez, 70 pegatinas, fotogramas con NTSC y PAL y un valor propio de 1 a 60, ayuda breve junto al menú ([cambios](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera todas las pruebas en el emulador de CPU, falta la prueba en el aparato.
+> **La versión 1.1.1 es nueva:** glitch, desenfoque, sombra larga y más para los títulos, efecto Eco, selección propia de efectos para la rueda, idiomas que se añaden o quitan libremente ([cambios](https://github.com/Berwiin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera todas las pruebas en el emulador de CPU, falta la prueba en el aparato.
 
 > [!WARNING]
 > Un firmware modificado puede dañar el aparato. Lo usas bajo tu responsabilidad y sin garantía. Haz la copia de seguridad del paso 2 de la guía, son tres minutos. Sin relación con ImmersionRC.
@@ -49,9 +49,9 @@ Tres clips, doce recetas. Cada una son unas pocas vueltas de rueda.
 
 Las tres escenas están modeladas y renderizadas para este proyecto y han pasado por el mismo motor que funciona en el aparato.
 
-## 37 efectos, hasta cinco a la vez
+## 38 efectos, hasta cinco a la vez
 
-![37 efectos, hasta cinco a la vez](img/es/effects.webp)
+![38 efectos, hasta cinco a la vez](img/es/effects.webp)
 
 Elige de *Efecto 1* a *Efecto 5* y se ponen uno encima de otro. Cada efecto tiene sus estilos y su propia intensidad en un deslizador del 1 al 10, y puede cambiar solo (*Efectos auto*) tras unos segundos o con cada clip.
 
@@ -129,7 +129,7 @@ Nueve pestañas en el orden en que las necesitas. Los efectos tienen cinco puest
 
 ![Un menú hecho para la rueda](img/es/menu.webp)
 
-English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Siete idiomas están siempre dentro, otros cuatro se añaden en la guía. 18 colores para el menú y para la fila elegida.
+English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한국어, Italiano, Português. Once idiomas: el inglés está desde el principio, la guía añade o quita cualquiera. 18 colores para el menú y para la fila elegida.
 
 ## Y las cosas útiles
 
@@ -144,7 +144,7 @@ English, Čeština, Español, Deutsch, Français, Polski, 中文, 日本語, 한
 | **Señal REC** | REC y el tiempo de grabación, cada uno donde quieras |
 | **Imagen** | 12 estilos de color, brillo, contraste, saturación, matiz hacia verde o púrpura, viñeta negra o blanca, zoom hasta 4× |
 | **En imagen** | REC, hora, PLAY, rebobinado, visor, barras de cine, tercios |
-| **Pitido inicio** | una vez = graba, dos = fin, o como quieras: uno, dos, tres o ninguno. Tú los oyes, el vídeo no |
+| **Pitido inicio** | una vez = graba, dos = fin, o como quieras: uno, dos o ninguno. Tú los oyes, el vídeo no |
 | **Rueda** | en la imagen en vivo: girar = efecto, mantener = intensidad |
 | **Autoapagado** | tras 1 a 60 minutos sin señal, sin sonido y sin botones |
 | **Quitar todo** | un botón rojo al final de la pestaña: apaga de una vez todos los efectos o todas las capas, y la imagen vuelve a sus valores |
