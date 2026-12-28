@@ -49,7 +49,7 @@ PowerPlay má skrytou funkci, která zkopíruje **celou svou paměť** na SD kar
 
 ### 2.1 Příprava karty
 
-1. Naformátovat kartu na FAT32 ([příloha](#s8)).
+1. Karta musí být ve formátu FAT32 ([příloha](#s8)). Pokud už je, nic se mazat nemusí: `DCIM` (videa) a `IndexData.txt` (číslo posledního videa) mohou zůstat. Nic jiného na ní být nesmí, hlavně ne `powerplay.bin`.
 2. Na kartě **nesmí být** soubor `powerplay.bin`. Jinak by PowerPlay místo zálohy začal aktualizovat.
 
 ### 2.2 Prázdný soubor `DumpNor2SD.bin`
@@ -129,7 +129,7 @@ Soubor umí uložit webový průvodce. Při ručním vytvoření musí ležet p�
 1. **Kapitoly 2 a 3 musí být hotové:** záloha na dvou místech a kontrola s výsledkem Sedí.
 2. PowerPlay **plně nabít** a nechat připojenou nabíječku.
 3. Karta musí být na FAT32. Kartu, která v PowerPlayi již funguje, není potřeba formátovat.
-4. Na kartu nakopírovat upravený `powerplay.bin`. `DCIM` a `IndexData.txt` na ní mohou zůstat, nic se nemusí mazat:
+4. Na kartu nakopírovat upravený `powerplay.bin`. `DCIM` a `IndexData.txt` na ní mohou zůstat, nic se nemusí mazat. Na kartě smí být jen jeden soubor `.bin`:
    * přímo na kartu, ne do složky,
    * název přesně `powerplay.bin`,
    * na kartě **nesmí být** `mcu.bin` ani `DumpNor2SD.bin`.
@@ -163,7 +163,7 @@ Soubor umí uložit webový průvodce. Při ručním vytvoření musí ležet p�
 
 * Název efektu se na chvíli ukáže na displeji, do nahrávky se nedostane.
 * Efekty, barvy, rámečky, titulky, rušení i začátky klipů jsou vidět **na displeji i v nahrávce**. Histogram, úroveň zvuku, ikony, REC, časomíra a info o rychlosti jen na displeji.
-* **Kolečko mimo menu.** *Obecné* → *Kolečko mimo menu*. Vše k němu je na jedné stránce, kterou otevře OK na tomto řádku. *Efekt 1*: točení prochází efekty, podržení mění sílu. *Efekty na kolečku* určí které, *Pořadí efektů* nastaví, zda jdou po pořadě, nebo na střídačku. *Makra*: otočení doleva, otočení doprava, držení vlevo a držení vpravo spustí každé svůj zvolený efekt, stejný pohyb znovu ho vypne. *Vypnuto*: kolečko tam nic nedělá.
+* **Kolečko mimo menu.** *Obecné* → *Kolečko mimo menu*. Vše k němu je na jedné stránce, kterou otevře OK na tomto řádku. *Efekt 1*: točení prochází efekty, podržení mění sílu. *Efekty na kolečku* určí které, *Pořadí efektů* nastaví, zda jdou po pořadě, nebo na střídačku. *Makra*: otočení doleva, otočení doprava, držení vlevo a držení vpravo spustí každé svůj zvolený efekt, stejný pohyb znovu ho vypne. *Vypnuto*: kolečko tam nic nedělá. Jde o experimentální funkci, která nemusí na každém zařízení fungovat.
 * **Nastavení zařízení zůstane vždycky:** jazyk, barvy, ikony, zvuky, mikrofon, datový tok a tak dál.
 * **U efektů lze zvolit:** *Obecné* → *Pamatovat efekty*.
   * **Vypnuto** (výchozí): každé zapnutí začíná s čistým obrazem.

@@ -26,7 +26,7 @@ To jest do tego urządzenia: **ImmersionRC PowerPlay**, mały rejestrator z ekra
 
 > [!NOTE]
 > **To działa.** Wersja 1.1.1 działa na prawdziwym białym PowerPlayu.
-> **Wersja 1.2.2 jest nowa:** makra kółka, Auto FX przechodzi przez pięć wybranych efektów ze stałym lub losowym czasem, pokaz startowy bez wiersza o wsparciu ([lista zmian](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią.
+> **Wersja 1.2.3 jest nowa:** makra kółka, Auto FX przechodzi przez pięć wybranych efektów ze stałym lub losowym czasem, pokaz startowy bez wiersza o wsparciu ([lista zmian](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Przechodzi wszystkie testy w emulatorze procesora, próba na urządzeniu dopiero przed nią.
 
 > [!WARNING]
 > Zmieniony firmware może uszkodzić urządzenie. Używasz go na własne ryzyko i bez gwarancji. Zrób kopię z kroku 2 przewodnika, to trzy minuty. Projekt nie jest związany z firmą ImmersionRC.

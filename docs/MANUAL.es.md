@@ -49,7 +49,7 @@ El PowerPlay tiene una función oculta que copia **toda su memoria** a la tarjet
 
 ### 2.1 Prepara la tarjeta
 
-1. Formatea la tarjeta en FAT32 ([anexo](#s8)).
+1. La tarjeta debe estar en FAT32 ([anexo](#s8)). Si ya lo está, `DCIM` (vídeos) e `IndexData.txt` (número del último vídeo) pueden quedarse. Nada más, sobre todo ningún `powerplay.bin`.
 2. En la tarjeta **no** puede haber ningún `powerplay.bin`, o el PowerPlay empezará una actualización.
 
 ### 2.2 Crea un archivo vacío `DumpNor2SD.bin`
@@ -129,7 +129,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 1. **¿Has hecho los capítulos 2 y 3?** ¿Copia en dos sitios y la comprobación dice que coincide? Si no, vuelve atrás.
 2. **Carga del todo** el PowerPlay y deja el cargador conectado.
 3. La tarjeta debe ser FAT32. Una tarjeta que ya funciona en el PowerPlay no hace falta formatearla.
-4. Copia a la tarjeta el `powerplay.bin` modificado. `DCIM` e `IndexData.txt` pueden quedarse, no hay que borrar nada:
+4. Copia a la tarjeta el `powerplay.bin` modificado. `DCIM` e `IndexData.txt` pueden quedarse, no hay que borrar nada. Solo puede haber un archivo `.bin` en la tarjeta:
    * directamente en la tarjeta, no en una carpeta,
    * con el nombre exacto `powerplay.bin`,
    * **sin** `mcu.bin` ni `DumpNor2SD.bin` en la tarjeta.
@@ -163,7 +163,7 @@ La guía web puede guardar este archivo por ti. A mano: tiene que estar directam
 
 * El nombre del efecto aparece un momento en la pantalla, no se graba.
 * Efectos, colores, marcos, títulos, interferencias y transiciones se ven **en la pantalla y en la grabación**. Histograma, nivel de audio, iconos, REC, tiempo y velocidad solo en la pantalla.
-* **La rueda fuera del menú.** *General* → *Rueda sin menú*. Todo está en una página propia, OK en esta fila la abre. *Efecto 1*: girar recorre los efectos, mantener cambia la fuerza. *Efectos en la rueda* elige cuáles, *Orden* decide si van en orden o al azar. *Macros*: girar a la izquierda, girar a la derecha, mantener a la izquierda y mantener a la derecha inician cada uno un efecto a elección, el mismo gesto lo apaga. *No*: la rueda no hace nada allí.
+* **La rueda fuera del menú.** *General* → *Rueda sin menú*. Todo está en una página propia, OK en esta fila la abre. *Efecto 1*: girar recorre los efectos, mantener cambia la fuerza. *Efectos en la rueda* elige cuáles, *Orden* decide si van en orden o al azar. *Macros*: girar a la izquierda, girar a la derecha, mantener a la izquierda y mantener a la derecha inician cada uno un efecto a elección, el mismo gesto lo apaga. *No*: la rueda no hace nada allí. Es una función experimental y puede no funcionar en todos los aparatos.
 * **Los ajustes del aparato se quedan siempre:** idioma, colores, iconos, sonidos, micrófono, bitrate, etc.
 * **Con los efectos decides tú:** *General* → *Recordar efectos*.
   * **No** (por defecto): cada arranque empieza con la imagen limpia.

@@ -2,6 +2,20 @@
 
 Only what was added or fixed. The newest version is on top.
 
+## v1.2.3 (28 December 2026)
+
+**New**
+* **TV Sign:** the words an old TV and its video recorder wrote into the picture. VIDEO, AV, CH 03, PLAY, STOP, PAUSE, REW, FF, SLOW, REC, EJECT, SP, LP, STEREO, TRACKING, VOLUME, MUTE, NO SIGNAL, in green, white, yellow or cyan. *Overlays*, *TV Sign*.
+
+**Better**
+* The countdown before switching off is a small panel in the look of the menu, top right, with a line that gets shorter.
+* *Speed Info* also shows the codes of the last four buttons.
+* Web guide and manual: the SD card does not have to be empty. *DCIM* and *IndexData.txt* may stay, but there must be no second .bin file.
+
+**Fixed**
+* **Any button stops the countdown** before switching off, and does nothing else at that moment.
+* **The wheel outside the menu** listened to codes that the buttons never send. Now it knows the real ones. It is marked as experimental until it is confirmed on the device.
+
 ## v1.2.2 (28 December 2026)
 
 **Better**

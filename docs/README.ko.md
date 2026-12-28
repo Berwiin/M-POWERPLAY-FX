@@ -26,7 +26,7 @@
 
 > [!NOTE]
 > <b>잘 작동합니다.</b> 1.1.1 버전은 실제 흰색 PowerPlay에서 돌아갑니다.
-> <b>1.2.2 버전이 새로 나왔습니다:</b> 휠 매크로, 고른 다섯 효과를 고정 또는 무작위 시간으로 돌리는 Auto FX, 후원 문구 없는 시작 애니메이션 ([변경 내역](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). CPU 에뮬레이터의 모든 시험을 통과했으며 실제 기기 시험은 아직 남아 있습니다.
+> <b>1.2.3 버전이 새로 나왔습니다:</b> 휠 매크로, 고른 다섯 효과를 고정 또는 무작위 시간으로 돌리는 Auto FX, 후원 문구 없는 시작 애니메이션 ([변경 내역](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). CPU 에뮬레이터의 모든 시험을 통과했으며 실제 기기 시험은 아직 남아 있습니다.
 
 > [!WARNING]
 > 수정한 펌웨어는 기기를 망가뜨릴 수 있습니다. 아무런 보증 없이 본인 책임으로 사용합니다. 안내의 2단계에서 백업하세요. 3분이면 됩니다. ImmersionRC와는 관계가 없습니다.

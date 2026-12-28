@@ -26,7 +26,7 @@ Dafür ist es: der **ImmersionRC PowerPlay**, ein kleiner Rekorder mit Bildschir
 
 > [!NOTE]
 > **Es läuft.** Version 1.1.1 läuft auf einem echten weißen PowerPlay.
-> **Version 1.2.2 ist neu:** Makros für das Rad, Auto FX geht durch die fünf gewählten Effekte mit fester oder zufälliger Zeit, Startshow ohne die Zeile zur Unterstützung ([Änderungen](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
+> **Version 1.2.3 ist neu:** Makros für das Rad, Auto FX geht durch die fünf gewählten Effekte mit fester oder zufälliger Zeit, Startshow ohne die Zeile zur Unterstützung ([Änderungen](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Sie besteht alle Tests im CPU-Emulator, der Test am Gerät steht noch aus.
 
 > [!WARNING]
 > Geänderte Firmware kann das Gerät beschädigen. Du benutzt sie auf eigenes Risiko und ohne Garantie. Mach das Backup aus Schritt 2 der Anleitung, es dauert drei Minuten. Keine Verbindung zu ImmersionRC.

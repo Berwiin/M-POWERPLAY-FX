@@ -49,7 +49,7 @@ Der PowerPlay hat eine versteckte Funktion, die seinen **ganzen Speicher** auf d
 
 ### 2.1 Karte vorbereiten
 
-1. Formatiere die Karte als FAT32 ([Anhang](#s8)).
+1. Die Karte muss FAT32 haben ([Anhang](#s8)). Ist das schon so, dürfen `DCIM` (Videos) und `IndexData.txt` (Nummer des letzten Videos) bleiben. Sonst nichts, vor allem keine `powerplay.bin`.
 2. Auf der Karte darf **keine** `powerplay.bin` liegen, sonst startet der PowerPlay stattdessen ein Update.
 
 ### 2.2 Leere Datei `DumpNor2SD.bin` anlegen
@@ -129,7 +129,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 1. **Hast du Kapitel 2 und 3 gemacht?** Backup an zwei Orten und die Prüfung sagt, dass es passt? Wenn nicht, geh zurück.
 2. Lade den PowerPlay **ganz auf** und lass das Ladegerät angeschlossen.
 3. Die Karte muss FAT32 sein. Eine Karte, die im PowerPlay schon funktioniert, musst du nicht formatieren.
-4. Kopiere die geänderte `powerplay.bin` auf die Karte. `DCIM` und `IndexData.txt` dürfen bleiben, nichts muss gelöscht werden:
+4. Kopiere die geänderte `powerplay.bin` auf die Karte. `DCIM` und `IndexData.txt` dürfen bleiben, nichts muss gelöscht werden. Auf der Karte darf nur eine `.bin`-Datei sein:
    * direkt auf die Karte, nicht in einen Ordner,
    * genau mit dem Namen `powerplay.bin`,
    * **keine** `mcu.bin` und keine `DumpNor2SD.bin` auf der Karte.
@@ -163,7 +163,7 @@ Die Web-Anleitung kann diese Datei für dich speichern. Von Hand: Sie muss direk
 
 * Der Name des Effekts erscheint kurz auf dem Bildschirm, er wird nicht aufgenommen.
 * Effekte, Farben, Rahmen, Titel, Störungen und Clip-Blenden sind **auf dem Bildschirm und in der Aufnahme** zu sehen. Histogramm, Tonpegel, Symbole, REC, Zeit und Tempo-Info nur auf dem Bildschirm.
-* **Das Rad außerhalb des Menüs.** *Allgemein* → *Rad ohne Menü*. Alles dazu steht auf einer eigenen Seite, OK auf dieser Zeile öffnet sie. *Effekt 1*: Drehen geht durch die Effekte, Halten ändert die Stärke. *Effekte am Rad* legt fest, welche es sind, *Reihenfolge*, ob sie der Reihe nach oder gemischt kommen. *Makros*: nach links drehen, nach rechts drehen, links halten und rechts halten starten je einen gewählten Effekt, dieselbe Bewegung schaltet ihn wieder aus. *Aus*: Das Rad hat dort keine Wirkung.
+* **Das Rad außerhalb des Menüs.** *Allgemein* → *Rad ohne Menü*. Alles dazu steht auf einer eigenen Seite, OK auf dieser Zeile öffnet sie. *Effekt 1*: Drehen geht durch die Effekte, Halten ändert die Stärke. *Effekte am Rad* legt fest, welche es sind, *Reihenfolge*, ob sie der Reihe nach oder gemischt kommen. *Makros*: nach links drehen, nach rechts drehen, links halten und rechts halten starten je einen gewählten Effekt, dieselbe Bewegung schaltet ihn wieder aus. *Aus*: Das Rad hat dort keine Wirkung. Die Funktion ist experimentell und geht vielleicht nicht auf jedem Gerät.
 * **Die Einstellungen des Geräts bleiben immer:** Sprache, Farben, Symbole, Töne, Mikrofon, Bitrate und so weiter.
 * **Bei den Effekten entscheidest du:** *Allgemein* → *Effekte merken*.
   * **Aus** (Standard): Jeder Start beginnt mit einem sauberen Bild.

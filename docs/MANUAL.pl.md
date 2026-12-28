@@ -49,7 +49,7 @@ PowerPlay ma ukrytą funkcję, która kopiuje **całą swoją pamięć** na kart
 
 ### 2.1 Przygotuj kartę
 
-1. Sformatuj kartę w FAT32 ([dodatek](#s8)).
+1. Karta musi mieć FAT32 ([dodatek](#s8)). Jeśli już ma, `DCIM` (filmy) i `IndexData.txt` (numer ostatniego filmu) mogą zostać. Nic więcej, zwłaszcza żaden `powerplay.bin`.
 2. Na karcie **nie może** być pliku `powerplay.bin`, bo zamiast kopii ruszy aktualizacja.
 
 ### 2.2 Utwórz pusty plik `DumpNor2SD.bin`
@@ -129,7 +129,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 1. **Masz za sobą rozdziały 2 i 3?** Kopia w dwóch miejscach i sprawdzenie mówi, że pasuje? Jeśli nie, wróć.
 2. **Naładuj do pełna** PowerPlaya i zostaw podłączoną ładowarkę.
 3. Karta musi mieć FAT32. Karty, która już działa w PowerPlayu, nie trzeba formatować.
-4. Skopiuj na kartę zmieniony `powerplay.bin`. `DCIM` i `IndexData.txt` mogą zostać, nic nie trzeba kasować:
+4. Skopiuj na kartę zmieniony `powerplay.bin`. `DCIM` i `IndexData.txt` mogą zostać, nic nie trzeba kasować. Na karcie może być tylko jeden plik `.bin`:
    * bezpośrednio na kartę, nie do folderu,
    * z dokładną nazwą `powerplay.bin`,
    * **bez** `mcu.bin` i bez `DumpNor2SD.bin` na karcie.
@@ -163,7 +163,7 @@ Przewodnik może zapisać ten plik za ciebie. Ręcznie: musi leżeć bezpośredn
 
 * Nazwa efektu pojawia się na chwilę na ekranie, nie trafia do nagrania.
 * Efekty, kolory, ramki, tytuły, zakłócenia i początki klipów widać **na ekranie i w nagraniu**. Histogram, poziom dźwięku, ikony, REC, czas i informacja o szybkości tylko na ekranie.
-* **Kółko poza menu.** *Ogólne* → *Kółko poza menu*. Wszystko jest na osobnej stronie, otwiera ją OK w tym wierszu. *Efekt 1*: obrót przechodzi przez efekty, przytrzymanie zmienia siłę. *Efekty na kółku* określa które, *Kolejność* czy idą po kolei, czy losowo. *Makra*: obrót w lewo, obrót w prawo, przytrzymanie w lewo i przytrzymanie w prawo uruchamiają po jednym wybranym efekcie, ten sam ruch go wyłącza. *Wył.*: kółko nic tam nie robi.
+* **Kółko poza menu.** *Ogólne* → *Kółko poza menu*. Wszystko jest na osobnej stronie, otwiera ją OK w tym wierszu. *Efekt 1*: obrót przechodzi przez efekty, przytrzymanie zmienia siłę. *Efekty na kółku* określa które, *Kolejność* czy idą po kolei, czy losowo. *Makra*: obrót w lewo, obrót w prawo, przytrzymanie w lewo i przytrzymanie w prawo uruchamiają po jednym wybranym efekcie, ten sam ruch go wyłącza. *Wył.*: kółko nic tam nie robi. To funkcja eksperymentalna i może nie działać na każdym urządzeniu.
 * **Ustawienia urządzenia zostają zawsze:** język, kolory, ikony, dźwięki, mikrofon, bitrate i tak dalej.
 * **Przy efektach decydujesz sam:** *Ogólne* → *Pamiętaj efekty*.
   * **Wyłączone** (domyślnie): każdy start zaczyna się od czystego obrazu.

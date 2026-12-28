@@ -26,7 +26,7 @@ Určeno pro **ImmersionRC PowerPlay**, malý rekordér s displejem pro analogov�
 
 > [!NOTE]
 > **Funguje.** Verze 1.1.1 běží na skutečném bílém PowerPlayi.
-> **Verze 1.2.2 je nová:** makra na kolečku, Auto FX prochází pět zvolených efektů s pevným nebo náhodným časem, úvodní show je bez řádku s podporou ([seznam změn](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká.
+> **Verze 1.2.3 je nová:** makra na kolečku, Auto FX prochází pět zvolených efektů s pevným nebo náhodným časem, úvodní show je bez řádku s podporou ([seznam změn](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Prošla všemi testy v emulátoru procesoru, zkouška na zařízení ji teprve čeká.
 
 > [!WARNING]
 > Upravený firmware může zařízení poškodit. Použití je na vlastní riziko a bez záruky. Záloha podle kroku 2 v průvodci zabere tři minuty a nesmí se vynechat. Projekt nemá nic společného s firmou ImmersionRC.

@@ -26,7 +26,7 @@ Sullo schermo e nella registrazione, si cambiano con la rotella.
 
 > [!NOTE]
 > **Funziona.** La versione 1.1.1 gira su un vero PowerPlay bianco.
-> **La versione 1.2.2 è nuova:** macro per la rotella, Auto FX che passa tra i cinque effetti scelti con un tempo fisso o casuale, animazione di avvio senza la riga di sostegno ([novità](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio.
+> **La versione 1.2.3 è nuova:** macro per la rotella, Auto FX che passa tra i cinque effetti scelti con un tempo fisso o casuale, animazione di avvio senza la riga di sostegno ([novità](https://github.com/TheBerwin/M-POWERPLAY-FX/blob/main/CHANGELOG.md)). Supera tutti i test nell’emulatore della CPU, manca ancora la prova sull’apparecchio.
 
 > [!WARNING]
 > Un firmware modificato può danneggiare l’apparecchio. Lo usi a tuo rischio, senza alcuna garanzia. Fai il backup del passo 2 della guida, bastano tre minuti. Nessun legame con ImmersionRC.
