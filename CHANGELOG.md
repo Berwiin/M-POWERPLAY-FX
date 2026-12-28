@@ -5,7 +5,7 @@ Only what was added or fixed. The newest version is on top.
 ## v1.1.1 (28 December 2026)
 
 **New**
-* **Languages of the menu can be added and removed freely**, eleven are there. English is the standard, it can be removed too when there is another one. All 70 stickers and a start video now fit together.
+* **Languages of the menu can be added and removed freely**, eleven are there. English is the standard, it can be removed too when there is another one. All 70 stickers are always included.
 * **One more effect for every title:** glitch, blur, long shadow, outline, glow, wave and shake. It works with all twelve styles.
 * **New effect Echo:** what moves leaves a bright copy in its own colours, also shorter, longer or dark.
 * **The wheel in the live picture** goes only through the effects that are ticked in *Wheel Effects*, in order or shuffled (*Wheel Order*). Shuffled means that every effect comes once before one of them comes again.

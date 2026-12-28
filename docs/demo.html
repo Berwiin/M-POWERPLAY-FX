@@ -142,11 +142,13 @@ function words() {
 }
 const setLang = langMenu($('lang'), l => { lang = l; mem.lang = l; try { localStorage.setItem('mpfx', JSON.stringify(mem)); } catch (e) { } words(); speak(); });
 /* English is in the program, the others are added when they are wanted, like in the guide */
-const have = {}; async function speak() { const l = lang; if (!E) return; if (l !== 'en' && !have[l]) try { const r = await fetch('web/lang-' + l + '.dat', { cache: 'no-cache' }), b = new Uint8Array(await r.arrayBuffer()); if (!r.ok) throw l; const p = E.alloc(b.length); new Uint8Array(E.memory.buffer, p, b.length).set(b); if (!E.pack(p, b.length)) throw l; have[l] = 1; } catch (e) { console.warn(e); } if (l === lang) E.language(L.indexOf(l)); }
+/* the menu of the demo has all languages, in the same order as the button at the top. The button sets the page and the menu, the menu can be set on its own too */
+const speak = () => { if (E) E.language(L.indexOf(lang)); }, PACKS = Promise.all(L.filter(l => l !== 'en').map(l => fetch('web/lang-' + l + '.dat', { cache: 'no-cache' }).then(r => { if (!r.ok) throw l; return r.arrayBuffer(); }).catch(e => { console.warn('language', e); return null; })));
+function teach(e, all) { for (const b of all) if (b) { const p = e.alloc(b.byteLength); if (!p) return; new Uint8Array(e.memory.buffer, p, b.byteLength).set(new Uint8Array(b)); if (!e.pack(p, b.byteLength)) console.warn('language'); } }
 words(); source(0);
 (async () => {
   note(T().load); try {
-    const [w, d] = await Promise.all(['demo.wasm', 'web/demo.dat'].map(u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw u; return r.arrayBuffer(); }))); const e = (await WebAssembly.instantiate(w, { js: env })).instance.exports, p = e.alloc(d.byteLength); new Uint8Array(e.memory.buffer, p, d.byteLength).set(new Uint8Array(d)); e.start(p, d.byteLength, L.indexOf(lang)); E = e; if (lang !== 'en') await speak(); note(''); requestAnimationFrame(loop);
+    const [w, d] = await Promise.all(['demo.wasm', 'web/demo.dat'].map(u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw u; return r.arrayBuffer(); }))); const e = (await WebAssembly.instantiate(w, { js: env })).instance.exports, p = e.alloc(d.byteLength); new Uint8Array(e.memory.buffer, p, d.byteLength).set(new Uint8Array(d)); e.start(p, d.byteLength, L.indexOf(lang)); teach(e, await PACKS); E = e; speak(); note(''); requestAnimationFrame(loop);
   } catch (x) { console.error(x); note(T().bad); }
 })();
 </script>

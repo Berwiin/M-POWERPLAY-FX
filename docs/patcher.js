@@ -117,8 +117,6 @@
     o.set(all.subarray(16 + 8 * n, 16 + 8 * n + F), at); at += F;               /* F: the first guesses, the same for all pictures (engine/device/photo.h) */
     k.forEach((i, j) => { w.setUint16(16 + 8 * j, i, true); w.setUint16(18 + 8 * j, len(i), true); w.setUint32(20 + 8 * j, at, true); const p = d.getUint32(20 + 8 * i, true); o.set(all.subarray(p, p + len(i)), at); at += len(i) + 3 & ~3; }); return o;
   }
-  /* bytes that every sticker takes, and what the list needs before the first one */
-  function stickSizes() { const all = stockStick(), d = new DataView(all.buffer, all.byteOffset, all.length); return Array.from({ length: d.getUint32(4, true) }, (_, i) => 8 + (d.getUint16(18 + 8 * i, true) + 3 & ~3)); }
   /* stock file -> patched file, or throws. o.titles: three results of titleChunk() or nothing. Only together with them: o.stickers: result of stickChunk(), o.packs: all languages except English, o.noEnglish: it is not in the list, o.video: result of startVideo().data.
      o.picture: result of startPicture(), o.ours: our own start picture in another language, o.lang: number of the language after switching on */
   async function patch(stock, o = {}) {
@@ -268,9 +266,8 @@
     return out;
   }
 
-  /* about how much is left for added languages: titles of 28 KB each */
-/* how much is there for stickers: everything behind the titles, without the added languages and without what is kept for a start video */
-  function stickRoom(titles, packs) { const v = DATA.main, free = v.pack_room - 0x8000 - LDIR - v.titles_at - titles - packs; return free - Math.max(25000, Math.min(66000, free >> 1)) - 16 - 1364; }
+/* how much is there for added languages: three sets of titles, all stickers and a short start video have their place */
+  function packRoom() { const v = DATA.main; return v.pack_room - 0x8000 - LDIR - v.titles_at - 84000 - stockStick().length - 25000; }
 
-  root.PPFX = { patch, stickRoom, stickSizes, stickChunk, checkPack, checkStock, stockFromBackup, titleChunk, startPicture, startVideo, videoRoom, jpeg, unbase64, checkDump, restoreFromDump, md5, sha256, sha256js, DATA };
+  root.PPFX = { patch, packRoom, stickChunk, checkPack, checkStock, stockFromBackup, titleChunk, startPicture, startVideo, videoRoom, jpeg, unbase64, checkDump, restoreFromDump, md5, sha256, sha256js, DATA };
 })(typeof window !== 'undefined' ? window : globalThis);
